@@ -1,0 +1,3437 @@
+{
+ "events": {
+  "basf-G267001": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "e7d904d7c04d",
+   "snap": {
+    "title": "Annual Membership Luncheon - 2026",
+    "start": "2026-12-09T12:00",
+    "end": "2026-12-09T14:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "Hyatt Embarcadero 5 Embarcadero Center (Street Level Entrance off Drumm St.) San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-09"
+  },
+  "basf-G260920": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "4c97d2389f02",
+   "snap": {
+    "title": "Family Law Annual Holiday Party",
+    "start": "2026-12-09T17:30",
+    "end": "2026-12-09T19:30",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "Hyatt Regency San Francisco 5 Embarcadero Center San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-09"
+  },
+  "basf-G262205": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "e5f9497fc29d",
+   "snap": {
+    "title": "In-House Counsel Section's Annual Holiday Reception",
+    "start": "2026-12-09T17:30",
+    "end": "2026-12-09T19:30",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "Osha Thai 4 Embarcadero Center San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-09"
+  },
+  "basf-G261633": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "a72e3cbf0529",
+   "snap": {
+    "title": "Conflict of Interest, Joint Representation & Advance Waivers",
+    "start": "2026-12-10T12:00",
+    "end": "2026-12-10T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-B260212": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "5d1c60ab2d02",
+   "snap": {
+    "title": "Barristers Diversity Awards and Conference - 2026",
+    "start": "2026-12-10T13:30",
+    "end": "2026-12-10T19:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G261628R": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "689f52bd8900",
+   "snap": {
+    "title": "AI Legal Tools: Promise and Pitfalls",
+    "start": "2026-12-14T15:30",
+    "end": "2026-12-14T16:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G261618": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "d46dec59a3e3",
+   "snap": {
+    "title": "Why the Other Side Won’t Settle and What You Can Do About It",
+    "start": "2026-12-15T10:00",
+    "end": "2026-12-15T11:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G262805L": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "31421719b3a0",
+   "snap": {
+    "title": "Solo and Small Firm Roundtable Discussion",
+    "start": "2026-12-15T12:00",
+    "end": "2026-12-15T13:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Board Room 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G267022L": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "6191e8eb05e2",
+   "snap": {
+    "title": "Custody Cases with Care: A Trauma-Informed Approach",
+    "start": "2026-12-21T12:00",
+    "end": "2026-12-21T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271612": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "bb12fb230e5f",
+   "snap": {
+    "title": "Patent Litigation in the European Union",
+    "start": "2027-01-06T12:00",
+    "end": "2027-01-06T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271602": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "f9e5ad4e9ec8",
+   "snap": {
+    "title": "The View from the Bench",
+    "start": "2027-01-06T15:00",
+    "end": "2027-01-06T16:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271606": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "c78baa639b57",
+   "snap": {
+    "title": "Discovery Practice in Trust and Estate Litigation",
+    "start": "2027-01-07T09:30",
+    "end": "2027-01-07T10:45",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271604": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "b0d4e88ad1da",
+   "snap": {
+    "title": "Burdensome and Oppressive",
+    "start": "2027-01-07T12:00",
+    "end": "2027-01-07T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271605": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "df9ad737f43f",
+   "snap": {
+    "title": "Navigating PFAS in Environmental Due Diligence",
+    "start": "2027-01-07T15:00",
+    "end": "2027-01-07T16:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271608": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "ce8dcd96fc07",
+   "snap": {
+    "title": "Navigating CA's Newest Consumer Privacy Act Requirements",
+    "start": "2027-01-11T09:30",
+    "end": "2027-01-11T10:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271603": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "cdace4536d3c",
+   "snap": {
+    "title": "CTAPP Compliance Reviews",
+    "start": "2027-01-11T12:00",
+    "end": "2027-01-11T13:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271628R": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "bc590d144f48",
+   "snap": {
+    "title": "AI Legal Tools: Promise and Pitfalls",
+    "start": "2027-01-11T12:00",
+    "end": "2027-01-11T13:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271608A": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "b980ec5f9096",
+   "snap": {
+    "title": "Protecting Kids Online",
+    "start": "2027-01-11T15:30",
+    "end": "2027-01-11T16:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271608B": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "7842c4b3d316",
+   "snap": {
+    "title": "Guardrails and Gavels: Where Privacy Meets AI",
+    "start": "2027-01-12T09:30",
+    "end": "2027-01-12T10:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G270901": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "8a0a7cdce1d3",
+   "snap": {
+    "title": "Beyond the Hype: AI in Family Law Practice",
+    "start": "2027-01-12T12:00",
+    "end": "2027-01-12T13:15",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271618": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "33747d5e10e4",
+   "snap": {
+    "title": "Professionalism Under Pressure",
+    "start": "2027-01-13T09:30",
+    "end": "2027-01-13T10:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G272901": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "cd4e23d7b165",
+   "snap": {
+    "title": "Packaging EPR",
+    "start": "2027-01-13T17:00",
+    "end": "2027-01-13T18:15",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "Farella Braun + Martel One Bush Street, Suite 900 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271624": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "2b30fb04009c",
+   "snap": {
+    "title": "Intellectual Property Year-in-Review",
+    "start": "2027-01-14T12:00",
+    "end": "2027-01-14T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271624A": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "9c9b7e60ddb7",
+   "snap": {
+    "title": "The Application of DMCA to Data Scraping Litigation",
+    "start": "2027-01-14T14:00",
+    "end": "2027-01-14T15:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271624B": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "b7e3a8ecc223",
+   "snap": {
+    "title": "Candor in the Age of AI",
+    "start": "2027-01-14T15:00",
+    "end": "2027-01-14T16:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-ADR272034": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "4cdfc238beba",
+   "snap": {
+    "title": "Under One Roof - Housing Mediation Training",
+    "start": "2027-01-20T10:00",
+    "end": "2027-01-20T15:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271619": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "59bfaab641c6",
+   "snap": {
+    "title": "Legal Ethics Lessons Learned from Fictional Attorneys - 2026",
+    "start": "2027-01-20T12:00",
+    "end": "2027-01-20T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271622": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "93b6d03dbf02",
+   "snap": {
+    "title": "California Dreamin’",
+    "start": "2027-01-20T12:00",
+    "end": "2027-01-20T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271701": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "c5f5b0434f24",
+   "snap": {
+    "title": "Survey of Significant 2026 Real Estate Cases and Laws",
+    "start": "2027-01-20T12:00",
+    "end": "2027-01-20T13:30",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G272201": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "dcff794c42c5",
+   "snap": {
+    "title": "In-House Counsel Conference - 2027",
+    "start": "2027-01-21T12:00",
+    "end": "2027-01-21T17:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G273501": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "dad36a39253b",
+   "snap": {
+    "title": "Paralegal Legal Tech Lab Symposium",
+    "start": "2027-01-22T13:00",
+    "end": "2027-01-22T15:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271620": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "18078efc73bb",
+   "snap": {
+    "title": "Trial by Jury Series",
+    "start": "2027-01-25T00:00",
+    "end": "2027-01-25T00:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G277022A": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "9adeababe8e4",
+   "snap": {
+    "title": "Navigating Turbulence",
+    "start": "2027-01-25T12:00",
+    "end": "2027-01-25T13:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271620A": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "5f544407c284",
+   "snap": {
+    "title": "Trial by Jury Series: Jury Selection",
+    "start": "2027-01-25T16:00",
+    "end": "2027-01-25T17:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G270909": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "6072031a5f7c",
+   "snap": {
+    "title": "BASF's Family Law Executive Committee Meeting",
+    "start": "2027-01-25T17:00",
+    "end": "2027-01-25T18:00",
+    "format": "hybrid",
+    "city": "San Francisco",
+    "venue": "Unified Family Court Superior County of San Francisco 400 McAllister Street San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271616": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "663217f9c7d6",
+   "snap": {
+    "title": "BASF’s Legal Ethics Committee Meeting",
+    "start": "2027-01-26T12:00",
+    "end": "2027-01-26T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G273902": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "0cd3e7b9722f",
+   "snap": {
+    "title": "SEC Enforcement Year in Review - 2026",
+    "start": "2027-01-26T16:00",
+    "end": "2027-01-26T17:15",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-X277212": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "a6b7e91a1e9f",
+   "snap": {
+    "title": "Mock Trial Competition Round 1",
+    "start": "2027-01-26T17:30",
+    "end": "2027-01-26T20:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "San Francisco Superior Courthouse 400 McAllister Street San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G270501": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "49243db707b5",
+   "snap": {
+    "title": "Don’t Do That! Avoiding Pitfalls",
+    "start": "2027-01-27T12:00",
+    "end": "2027-01-27T13:30",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G270501A": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "4161b75f0c3a",
+   "snap": {
+    "title": "Avoiding Pitfalls in Trust and Estate Planning",
+    "start": "2027-01-27T12:00",
+    "end": "2027-01-27T13:15",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271626": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "38e0ba33c448",
+   "snap": {
+    "title": "Navigating Tenant Buyouts",
+    "start": "2027-01-27T15:00",
+    "end": "2027-01-27T16:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271614": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "bc93138b9ac8",
+   "snap": {
+    "title": "Annual Section Leadership Orientation Reception",
+    "start": "2027-01-27T17:00",
+    "end": "2027-01-27T19:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271627": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "db61813edff9",
+   "snap": {
+    "title": "Legal Malpractice and Ethics - 2026 in Review",
+    "start": "2027-01-28T12:00",
+    "end": "2027-01-28T13:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-X277213": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "4f42a7576abb",
+   "snap": {
+    "title": "Mock Trial Competition Round 2",
+    "start": "2027-01-28T17:30",
+    "end": "2027-01-28T20:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "San Francisco Superior Courthouse 400 McAllister Street San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271620B": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "e8e013f9a5d9",
+   "snap": {
+    "title": "Trial by Jury Series - Opening Statements",
+    "start": "2027-02-01T16:00",
+    "end": "2027-02-01T17:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-X277214": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "6d0237ef9866",
+   "snap": {
+    "title": "Mock Trial Competition Round 3",
+    "start": "2027-02-02T17:30",
+    "end": "2027-02-02T20:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "San Francisco Superior Courthouse 400 McAllister Street San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G270502": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "d06fcf675195",
+   "snap": {
+    "title": "Annual Review of Recent Developments in Trusts and Estates",
+    "start": "2027-02-03T12:00",
+    "end": "2027-02-03T13:15",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271613": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "327a641c3784",
+   "snap": {
+    "title": "How to Complete Your Annual CTAPP Compliance Reporting",
+    "start": "2027-02-03T12:00",
+    "end": "2027-02-03T13:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-X277215": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "7c272edc4288",
+   "snap": {
+    "title": "Mock Trial Competition Round 4",
+    "start": "2027-02-04T17:30",
+    "end": "2027-02-04T20:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "San Francisco Superior Courthouse 400 McAllister Street San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G270301": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "f482734324a8",
+   "snap": {
+    "title": "Labor and Employment Law Conference - 2027",
+    "start": "2027-02-05T00:00",
+    "end": "2027-02-05T00:00",
+    "format": "in_person",
+    "city": "",
+    "venue": "Yosemite Lodge Yosemite",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271620C": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "ed5d6ba7c0a4",
+   "snap": {
+    "title": "Trial by Jury Series - Direct and Cross Examination",
+    "start": "2027-02-08T16:00",
+    "end": "2027-02-08T17:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-X277216": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "4c1ec68d8f14",
+   "snap": {
+    "title": "Mock Trial Competition Semifinals",
+    "start": "2027-02-09T17:30",
+    "end": "2027-02-09T20:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G270501B": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "aec9a94f0dbf",
+   "snap": {
+    "title": "Avoiding Pitfalls in Trust Administration",
+    "start": "2027-02-10T12:00",
+    "end": "2027-02-10T13:15",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-X277217": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "b2b315b01df6",
+   "snap": {
+    "title": "Mock Trial Competition Championship",
+    "start": "2027-02-11T17:30",
+    "end": "2027-02-11T20:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "Phillip Burton Federal Building 450 Golden Gate Avenue San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G277022B": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "f87b46765361",
+   "snap": {
+    "title": "CA Trust Accounting and CTAPP Compliance",
+    "start": "2027-02-22T12:00",
+    "end": "2027-02-22T13:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271620D": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "e58852d08052",
+   "snap": {
+    "title": "Trial by Jury Series - Closing Arguments",
+    "start": "2027-02-22T16:00",
+    "end": "2027-02-22T17:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G270909A": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "810cbd77eb18",
+   "snap": {
+    "title": "BASF's Family Law Executive Committee Meeting",
+    "start": "2027-02-22T17:00",
+    "end": "2027-02-22T18:00",
+    "format": "hybrid",
+    "city": "San Francisco",
+    "venue": "Unified Family Court Superior County of San Francisco 400 McAllister Street San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271616A": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "0909c73d11fa",
+   "snap": {
+    "title": "BASF’s Legal Ethics Committee Meeting",
+    "start": "2027-02-23T12:00",
+    "end": "2027-02-23T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271634": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "131fa0c41e3c",
+   "snap": {
+    "title": "BASF's Wellness Wednesday Membership Meetups",
+    "start": "2027-02-24T10:00",
+    "end": "2027-02-24T11:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "Avotoasty 101 California Street, Suite 125 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G270501C": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "57776bb635dc",
+   "snap": {
+    "title": "Avoiding Pitfalls in Litigation",
+    "start": "2027-02-24T12:00",
+    "end": "2027-02-24T13:15",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-ADR272039": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "799ad4402cb0",
+   "snap": {
+    "title": "The Brilliance of Bracketing - Advanced Mediation Training",
+    "start": "2027-02-24T17:30",
+    "end": "2027-02-24T18:30",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-ADR272049": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "9d7229b8d2f6",
+   "snap": {
+    "title": "Mediator Certificate Training – 40 Hours – 2027",
+    "start": "2027-02-25T09:00",
+    "end": "2027-02-25T18:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Conference Center 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271628": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "47690d2276dd",
+   "snap": {
+    "title": "2026 Frontiers in Law: Cannabis, Psychedelics & Technology",
+    "start": "2027-02-25T12:00",
+    "end": "2027-02-25T15:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271619A": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "687d76aab3ad",
+   "snap": {
+    "title": "Legal Ethics Lessons Learned from Fictional Attorneys - 2026",
+    "start": "2027-03-01T12:00",
+    "end": "2027-03-01T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271626A": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "bc1e5a333e4b",
+   "snap": {
+    "title": "Navigating Tenant Buyouts",
+    "start": "2027-03-01T15:00",
+    "end": "2027-03-01T16:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G272203": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "7e99aa241892",
+   "snap": {
+    "title": "In-House Counsel Section Mixer",
+    "start": "2027-03-04T17:30",
+    "end": "2027-03-04T19:30",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G271613R": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "3431957fb902",
+   "snap": {
+    "title": "How to Complete Your Annual CTAPP Compliance Reporting",
+    "start": "2027-03-08T12:00",
+    "end": "2027-03-08T13:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "smcba-358539": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "8b658c8cc076",
+   "snap": {
+    "title": "Family Law Section - Holiday Luncheon",
+    "start": "2026-12-09T12:00",
+    "end": "2026-12-09T14:00",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-09"
+  },
+  "smcba-356585": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "9f8cc2c1eb9c",
+   "snap": {
+    "title": "Women Lawyers' Section - Holiday Judges’ Luncheon",
+    "start": "2026-12-15T12:00",
+    "end": "2026-12-15T13:30",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "smcba-358953": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "87a64f13577e",
+   "snap": {
+    "title": "Estate Planning & Probate Section: Updates from the bench with Judge Novak",
+    "start": "2026-12-17T11:50",
+    "end": "2026-12-17T13:15",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "smcba-356604": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "ac4a8a2392dc",
+   "snap": {
+    "title": "Barristers Section: LifeMoves Holiday Dinner",
+    "start": "2026-12-17T17:30",
+    "end": "2026-12-17T20:00",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "smcba-358056": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "52b9ed394efd",
+   "snap": {
+    "title": "2027 Bay Area Women Lawyers' Network: Annual Retreat",
+    "start": "2027-03-04T00:00",
+    "end": "2027-03-07T00:00",
+    "format": "unknown",
+    "city": "Napa",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-18964": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "ed5539402544",
+   "snap": {
+    "title": "Build It Where? The Legal and Environmental Challenges of Data Center Development",
+    "start": "2026-12-14T12:00",
+    "end": "",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-18965": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "e7922f303bc5",
+   "snap": {
+    "title": "Applying Systems Thinking to Family Business Succession",
+    "start": "2027-01-13T12:00",
+    "end": "",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-19004": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "0a708a963c8a",
+   "snap": {
+    "title": "CAAP MCLE – Felony Sentencing Workshop",
+    "start": "2027-01-14T12:15",
+    "end": "",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-19023": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "7d0024fc1b1b",
+   "snap": {
+    "title": "Recognizing the Male Survivor in Family Law Practice",
+    "start": "2027-01-20T12:00",
+    "end": "",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-18966": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "b23c7653d489",
+   "snap": {
+    "title": "Call Detail Records: Testing Timelines, Location Claims, and Witness Accounts",
+    "start": "2027-01-26T12:00",
+    "end": "",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-18967": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "006a6bb2ce36",
+   "snap": {
+    "title": "Associational Disability Discrimination Claims",
+    "start": "2027-01-27T12:00",
+    "end": "",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-19055": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "09255b413c47",
+   "snap": {
+    "title": "What You Need to Know About New State Bar Mediator Certification Requirements",
+    "start": "2027-02-02T12:00",
+    "end": "",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-19056": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "69a52850c751",
+   "snap": {
+    "title": "Death, Debt & Deadlines: Creditor’s Claims in Probate",
+    "start": "2027-02-04T12:00",
+    "end": "",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-18972": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "0c18faf13c78",
+   "snap": {
+    "title": "7th Annual Domestic Violence Updates",
+    "start": "2027-02-08T12:00",
+    "end": "",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-19057": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "4540a0c25a17",
+   "snap": {
+    "title": "Discrimination and the First Amendment: A Review of Recent Supreme Court Decisions",
+    "start": "2027-02-11T12:00",
+    "end": "",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-18921": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "5bbd3708b475",
+   "snap": {
+    "title": "2027 Installation and Distinguished Service Awards Gala",
+    "start": "2027-02-18T17:30",
+    "end": "",
+    "format": "in_person",
+    "city": "Oakland",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-18973": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "6e41ba32e2b3",
+   "snap": {
+    "title": "Case Studies in Attorney Discipline: Understanding The State Bar’s Disciplinary System 2027",
+    "start": "2027-02-24T12:00",
+    "end": "",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cccba-353527": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "50d682aa55dd",
+   "snap": {
+    "title": "2026 CCCBA HOLIDAY PARTY",
+    "start": "2026-12-10T17:30",
+    "end": "2026-12-10T20:00",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cccba-357875": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "5c5924a001d8",
+   "snap": {
+    "title": "Family Law Section Holiday Party",
+    "start": "2026-12-15T17:30",
+    "end": "2026-12-15T20:00",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cccba-360158": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "1fdb6eb30d8d",
+   "snap": {
+    "title": "Bankruptcy Law Section Annual Meeting",
+    "start": "2026-12-16T12:00",
+    "end": "2026-12-16T13:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cccba-357874": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "020be5d75201",
+   "snap": {
+    "title": "Solo & Small Firm Section Holiday Party",
+    "start": "2026-12-16T18:00",
+    "end": "2026-12-16T20:00",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cccba-359837": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "7e599df7e352",
+   "snap": {
+    "title": "*** CCCBA OFFICE CLOSED *** HAPPY HOLIDAYS ***",
+    "start": "2026-12-24T00:00",
+    "end": "2027-01-01T00:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cccba-357993": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "0557a3798b4a",
+   "snap": {
+    "title": "Annual Afterglow Social",
+    "start": "2027-01-14T17:30",
+    "end": "2027-01-14T20:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cccba-357944": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "36fc8a1da343",
+   "snap": {
+    "title": "Annual Probate Luncheon",
+    "start": "2027-01-21T11:30",
+    "end": "2027-01-21T13:30",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cccba-357991": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "ec1c26538015",
+   "snap": {
+    "title": "Annual Lafayette Reservoir Walk",
+    "start": "2027-01-23T09:30",
+    "end": "2027-01-23T11:30",
+    "format": "unknown",
+    "city": "Lafayette",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cccba-357948": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "6efc723b3d7e",
+   "snap": {
+    "title": "Annual Installation and Diversity Awards Luncheon",
+    "start": "2027-01-29T11:30",
+    "end": "2027-01-29T13:30",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cccba-357998": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "e96af2874ef1",
+   "snap": {
+    "title": "10th Annual Lunar New Year Celebration",
+    "start": "2027-02-11T17:30",
+    "end": "2027-02-11T20:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cccba-358000": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "423922326084",
+   "snap": {
+    "title": "Bridging the Gap 2027",
+    "start": "2027-02-26T09:30",
+    "end": "2027-02-26T16:30",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "marin-732": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "8b08ebff606b",
+   "snap": {
+    "title": "Family Law Section Party (in person)",
+    "start": "2026-12-15T17:30",
+    "end": "2026-12-15T19:30",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "marin-740": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "d5df6bf3a4ab",
+   "snap": {
+    "title": "Fair Housing Law and Practice",
+    "start": "2026-12-17T12:00",
+    "end": "2026-12-17T13:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "marin-742": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "bd2682733af6",
+   "snap": {
+    "title": "Under New Management—Congressman Jared Huffman on what the blue wave means for Congress, for the White House, and you.",
+    "start": "2026-12-18T12:00",
+    "end": "2026-12-18T13:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-351171": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "b79aa9c6b177",
+   "snap": {
+    "title": "SFTLA Annual Holiday Party",
+    "start": "2026-12-10T18:00",
+    "end": "",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-28959": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "773aa6e93c82",
+   "snap": {
+    "title": "Trauma-Informed Litigation Practices",
+    "start": "2026-12-11T12:00",
+    "end": "2026-12-11T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-28960": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "eb0ba2ac23b6",
+   "snap": {
+    "title": "AI Tools, Work Product Privilege, and the AI-Assisted Expert",
+    "start": "2026-12-15T12:00",
+    "end": "2026-12-15T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-318000": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "557335debfe6",
+   "snap": {
+    "title": "War Room Wednesdays",
+    "start": "2026-12-16T12:00",
+    "end": "2026-12-16T13:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-29339": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "3597194be74f",
+   "snap": {
+    "title": "Medical Records and HIPAA in 2027",
+    "start": "2026-12-17T12:00",
+    "end": "2026-12-17T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-29249": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "0b23e90e66f0",
+   "snap": {
+    "title": "Personal Injury Nuts and Bolts I: Intake and Pre-litigation",
+    "start": "2027-01-06T12:00",
+    "end": "2027-01-06T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-359185": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "3a7ada266be5",
+   "snap": {
+    "title": "Joint Employment Program",
+    "start": "2027-01-13T11:00",
+    "end": "",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-29250": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "1037b1f503ae",
+   "snap": {
+    "title": "Personal Injury Nuts and Bolts II: The litigation process",
+    "start": "2027-01-13T12:00",
+    "end": "2027-01-13T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-29243": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "69ffcbfcdf2f",
+   "snap": {
+    "title": "Winning Through Negotiation",
+    "start": "2027-01-14T12:00",
+    "end": "2027-01-14T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-359036": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "5ba9fe073e7e",
+   "snap": {
+    "title": "Past Presidents Reception 2027",
+    "start": "2027-01-14T18:00",
+    "end": "",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-29248": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "06e71d0b7809",
+   "snap": {
+    "title": "The Business of the Contingency Fee",
+    "start": "2027-01-19T12:00",
+    "end": "2027-01-19T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-359068": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "97d800351dfd",
+   "snap": {
+    "title": "War Room Wednesdays",
+    "start": "2027-01-20T12:00",
+    "end": "",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-29256": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "be1d3530c2b6",
+   "snap": {
+    "title": "Personal Injury Nuts and Bolts III: Trial",
+    "start": "2027-01-20T12:00",
+    "end": "2027-01-20T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-29306": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "ff038e93ffb1",
+   "snap": {
+    "title": "Cross Examining the Defense Medical Expert",
+    "start": "2027-01-21T12:00",
+    "end": "2027-01-21T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-29246": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "90c473a93917",
+   "snap": {
+    "title": "AI, Human Judgment and the Personal Injury Claim",
+    "start": "2027-01-26T12:00",
+    "end": "2027-01-26T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-359186": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "248bd58d7479",
+   "snap": {
+    "title": "What's New in Tort & Trial: 2026 a Year in Review",
+    "start": "2027-01-27T14:45",
+    "end": "",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-359189": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "5938c8ea7b1e",
+   "snap": {
+    "title": "Board Dinner Meeting",
+    "start": "2027-01-28T18:00",
+    "end": "",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-359187": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "b0c27d154a5a",
+   "snap": {
+    "title": "SFTLA SKI & CLE 2027",
+    "start": "2027-02-04T00:00",
+    "end": "2027-02-07T00:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sftla-359192": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "d2a6366edaab",
+   "snap": {
+    "title": "Diversity Committee Game Night + Poker Tournament 2027",
+    "start": "2027-02-11T17:30",
+    "end": "",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-358538": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "e69c0d5da63d",
+   "snap": {
+    "title": "CAOIE Holiday Party - 2026",
+    "start": "2026-12-11T18:00",
+    "end": "2026-12-11T22:00",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-319555": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "3ca5aeb3978c",
+   "snap": {
+    "title": "CAOC Grassroots Committee Meeting",
+    "start": "2026-12-15T17:00",
+    "end": "2026-12-15T18:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-353745": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "0185582b73e6",
+   "snap": {
+    "title": "LSSG Lunch and Learn - December 2026",
+    "start": "2026-12-16T12:00",
+    "end": "2026-12-16T13:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-358939": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "2fa95a0ce36b",
+   "snap": {
+    "title": "LSSG 2027 Planning Meeting",
+    "start": "2027-01-08T11:00",
+    "end": "2027-01-08T12:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-360137": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "ba308daf0c76",
+   "snap": {
+    "title": "NLD Board Meeting",
+    "start": "2027-01-08T12:00",
+    "end": "2027-01-08T13:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-359742": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "efe8ddc1670c",
+   "snap": {
+    "title": "Tort and Trial Seminar - 2027",
+    "start": "2027-01-27T14:45",
+    "end": "2027-01-27T18:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-359766": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "e61a7eef1ccb",
+   "snap": {
+    "title": "Tort and Trial Seminar - CAOC 2027",
+    "start": "2027-01-27T14:45",
+    "end": "2027-01-27T18:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-359767": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "3bd561752706",
+   "snap": {
+    "title": "Tort and Trial Seminar - Central Valley 2027",
+    "start": "2027-01-27T14:45",
+    "end": "2027-01-27T18:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-359769": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "4f8e455b7fa5",
+   "snap": {
+    "title": "Tort and Trial Seminar - Inland Empire 2027",
+    "start": "2027-01-27T14:45",
+    "end": "2027-01-27T18:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-359772": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "60bde494421c",
+   "snap": {
+    "title": "Tort and Trial Seminar - San Joaquin County 2027",
+    "start": "2027-01-27T14:45",
+    "end": "2027-01-27T18:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-359773": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "0efe55530a2b",
+   "snap": {
+    "title": "Tort and Trial Seminar - San Mateo County 2027",
+    "start": "2027-01-27T14:45",
+    "end": "2027-01-27T18:00",
+    "format": "unknown",
+    "city": "San Mateo",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-360138": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "b3fffc24010b",
+   "snap": {
+    "title": "NLD Board Meeting",
+    "start": "2027-02-05T12:00",
+    "end": "2027-02-05T13:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "caoc-360139": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "8ccf3bb4a670",
+   "snap": {
+    "title": "NLD Board Meeting",
+    "start": "2027-03-05T12:00",
+    "end": "2027-03-05T13:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acctla-11053": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "fe8716a845d5",
+   "snap": {
+    "title": "56th Annual Judges’ Night Gala – Sponsorships",
+    "start": "2027-01-21T17:30",
+    "end": "2027-01-21T20:30",
+    "format": "in_person",
+    "city": "Oakland",
+    "venue": "Bloc15",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acctla-11421": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "b8b9c9af8537",
+   "snap": {
+    "title": "56th Annual Judges’ Night Gala",
+    "start": "2027-01-21T17:30",
+    "end": "2027-01-21T20:30",
+    "format": "in_person",
+    "city": "Oakland",
+    "venue": "Bloc15",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acctla-11949": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "6d21e959e280",
+   "snap": {
+    "title": "45th Annual What’s New in Tort & Trial: 2026 in Review",
+    "start": "2027-01-27T14:45",
+    "end": "2027-01-27T18:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "Zoom",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acctla-10284": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "4ef456aa5d91",
+   "snap": {
+    "title": "AI Can Assist, But it Can’t Lawyer: The new AI Requirements of SB 574",
+    "start": "2027-02-10T12:00",
+    "end": "2027-02-10T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "Zoom",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "queensbench-6918097": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "6c01ce90268e",
+   "snap": {
+    "title": "AFFILIATE EVENT: SMCBA Women Lawyers 50th Anniversary Holiday Luncheon",
+    "start": "2026-12-15T12:00",
+    "end": "",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "queensbench-6775255": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "7608110f1745",
+   "snap": {
+    "title": "2026 Mentorship Committee Meeting",
+    "start": "2026-12-17T17:30",
+    "end": "",
+    "format": "hybrid",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "queensbench-6685678": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "3061cbb2eada",
+   "snap": {
+    "title": "MCLE: Storytelling with Digital Evidence",
+    "start": "2027-01-20T12:00",
+    "end": "",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "queensbench-6922126": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "058c72bec1ec",
+   "snap": {
+    "title": "2027 Induction Ceremony & Dinner",
+    "start": "2027-02-02T17:30",
+    "end": "",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "calbar-564": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "6f9e4a7085cb",
+   "snap": {
+    "title": "Public Hearing on Procedures for Discipline, Attorney Competency, and Admissions",
+    "start": "2026-12-09T10:00",
+    "end": "",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-09"
+  },
+  "calbar-561": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "718d7403104b",
+   "snap": {
+    "title": "Committee of State Bar Accredited and Registered Schools",
+    "start": "2026-12-09T13:00",
+    "end": "",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-09"
+  },
+  "calbar-563": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "d71bec91092b",
+   "snap": {
+    "title": "Lawyer Assistance Program Oversight Committee",
+    "start": "2026-12-11T14:00",
+    "end": "",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "calbar-565": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "2936035fb712",
+   "snap": {
+    "title": "Public Hearing on Procedures for Discipline, Attorney Competency, and Admissions",
+    "start": "2026-12-15T10:00",
+    "end": "",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "calbar-567": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "07b599fa4247",
+   "snap": {
+    "title": "Board of Trustees",
+    "start": "2026-12-17T14:00",
+    "end": "",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "calbar-528": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "a0688aaf454e",
+   "snap": {
+    "title": "California Board of Legal Specialization",
+    "start": "2026-12-18T10:00",
+    "end": "",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "berkeley-781593": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "cfaeacdd3c0d",
+   "snap": {
+    "title": "Private Tour of the Fisher Collection at SFMOMA",
+    "start": "2026-12-10T17:00",
+    "end": "2026-12-10T18:30",
+    "format": "unknown",
+    "city": "",
+    "venue": "SFMOMA",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "berkeley-783087": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "774b03e503d5",
+   "snap": {
+    "title": "The Workforce and Economic Impacts of Scaling Nature-Based Solutions in California | Report Release Webinar",
+    "start": "2026-12-14T14:30",
+    "end": "2026-12-14T16:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "Webinar",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "berkeley-784176": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "055dd99db371",
+   "snap": {
+    "title": "Barbara Lee Lecture Series Featuring Renowned Civil Rights Attorney Benjamin Crump",
+    "start": "2027-01-13T19:00",
+    "end": "2027-01-13T21:00",
+    "format": "in_person",
+    "city": "Oakland",
+    "venue": "Allen Temple Bapist Church",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "berkeley-781241": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "a4a6851afb5c",
+   "snap": {
+    "title": "Uncertain Futures: Immigration Law and Detention in the U.S. Today",
+    "start": "2027-01-27T09:00",
+    "end": "2027-01-27T16:30",
+    "format": "in_person",
+    "city": "Berkeley",
+    "venue": "International House",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "berkeley-782385": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "04a1732fea93",
+   "snap": {
+    "title": "Combating Public Corruption Symposium (Washington, D.C.)",
+    "start": "2027-01-28T08:30",
+    "end": "2027-01-28T14:30",
+    "format": "in_person",
+    "city": "Washington",
+    "venue": "National Union Building",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-594083": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "45065a76f91f",
+   "snap": {
+    "title": "AI Initiative Speaker Series – The Case for Administrative Regulation of Frontier AI with Ketan Ramakrishnan, Yale Law School",
+    "start": "2027-01-07T12:45",
+    "end": "2027-01-07T14:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 270",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-592362": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "44d973a02fad",
+   "snap": {
+    "title": "How to Win Trials for Plaintiffs: A Conversation with Jason Itkin",
+    "start": "2027-01-14T12:45",
+    "end": "2027-01-14T14:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 180",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-594085": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "18635802a149",
+   "snap": {
+    "title": "AI Initiative Speaker Series – Lawyers and Machines: Trust at the Frontier with Jon Palmer, Microsoft",
+    "start": "2027-01-14T12:45",
+    "end": "2027-01-14T14:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 270",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-593655": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "e210dd047e4e",
+   "snap": {
+    "title": "Reimagining American Institutions",
+    "start": "2027-01-15T08:00",
+    "end": "2027-01-15T17:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ Stanford: Paul Brest Hall",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-594087": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "18d2816a4b93",
+   "snap": {
+    "title": "AI Initiative Speaker Series – AI, Work Redesign, and Reskilling in Law Firms with Arvind Karunakaran, Stanford University",
+    "start": "2027-01-21T12:45",
+    "end": "2027-01-21T14:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 270",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-591057": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "8f7833c02435",
+   "snap": {
+    "title": "Corporate Ordering: How Corporations Navigate Social Conflict – A Conversation with Stavros Gadinis",
+    "start": "2027-01-25T12:45",
+    "end": "2027-01-25T14:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 190",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-594091": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "f418dff0a822",
+   "snap": {
+    "title": "AI Initiative Speaker Series – Inside Meta: Law and Policy at the AI Frontier with C.J. Mahoney, Meta",
+    "start": "2027-01-28T12:45",
+    "end": "2027-01-28T14:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 270",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-592358": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "ff6c9486c2d6",
+   "snap": {
+    "title": "SLLSA Panel",
+    "start": "2027-01-29T13:00",
+    "end": "2027-01-29T14:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 85",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-592254": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "bf364a58dbcd",
+   "snap": {
+    "title": "Marion Rice Kirkwood Moot Court Competition – Semifinal Rounds",
+    "start": "2027-01-29T16:00",
+    "end": "2027-01-29T18:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 80 Moot Courtroom",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-594089": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "938097babe26",
+   "snap": {
+    "title": "AI Initiative Speaker Series – The Past and Future of Legal AI Benchmarking with Neel Guha, Columbia Law School",
+    "start": "2027-02-04T12:45",
+    "end": "2027-02-04T14:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 270",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-593137": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "14969359fa14",
+   "snap": {
+    "title": "Practice Area Spotlight: Trial Law, Appellate Law, and Supreme Courts",
+    "start": "2027-02-05T12:45",
+    "end": "2027-02-05T14:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 190",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-592256": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "85c988346113",
+   "snap": {
+    "title": "Marion Rice Kirkwood Moot Court Competition – Final Rounds",
+    "start": "2027-02-05T16:00",
+    "end": "2027-02-05T17:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 80 Moot Courtroom",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-592978": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "ee292fd74517",
+   "snap": {
+    "title": "Publius Symposium with Professor Justin Driver",
+    "start": "2027-02-17T17:00",
+    "end": "2027-02-17T18:30",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 290",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-594093": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "6dd10b8314c6",
+   "snap": {
+    "title": "AI Initiative Speaker Series – Liability and the Use of AI in War with Beth George, Freshfields",
+    "start": "2027-02-18T12:45",
+    "end": "2027-02-18T14:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 270",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-556859": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "2ac08478ff64",
+   "snap": {
+    "title": "Historians in Robes: History and Tradition in Modern Constitutional Law",
+    "start": "2027-02-19T11:30",
+    "end": "2027-02-19T23:45",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Multiple Rooms",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "stanford-556860": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "81f07a06a5db",
+   "snap": {
+    "title": "Judges as Historians?: History and Tradition in Modern Constitutional Law",
+    "start": "2027-02-20T00:00",
+    "end": "2027-02-20T15:00",
+    "format": "in_person",
+    "city": "Stanford",
+    "venue": "@ SLS: Room 290",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "uclawsf-139248": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "164ce969bdb3",
+   "snap": {
+    "title": "Reflective Mediation Practice Group",
+    "start": "2026-12-09T17:30",
+    "end": "2026-12-09T19:30",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "198 McAllister St.",
+    "price": ""
+   },
+   "last_seen": "2026-12-09"
+  },
+  "uclawsf-149248": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "bcffd3ad52ad",
+   "snap": {
+    "title": "The Court We Need: What’s Really Wrong With the Supreme Court and How To Fix It featuring Stephen Vladeck",
+    "start": "2027-01-25T16:00",
+    "end": "2027-01-25T17:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "333 Deb Colloquium and Sky Deck, 5th Floor Cotchett Law Center",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "uclawsf-149359": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "a3f326e832dc",
+   "snap": {
+    "title": "The Next Two Years featuring Harold Hongju Koh",
+    "start": "2027-01-26T12:30",
+    "end": "2027-01-26T13:30",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "333 Deb Colloquium and Sky Deck, 5th Floor Cotchett Law Center",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "uclawsf-148381": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "21ca06d9dd33",
+   "snap": {
+    "title": "Housed, Healthy, and Home: Bringing Together the People and Ideas That Can End Homelessness",
+    "start": "2027-02-04T08:00",
+    "end": "2027-02-04T17:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "198 Auditorium",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "uclawsf-148250": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "67e4af3b7093",
+   "snap": {
+    "title": "Symposium: The First Year Curriculum on Trial",
+    "start": "2027-02-05T09:00",
+    "end": "2027-02-05T15:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "333 Deb Colloquium and Sky Deck, 5th Floor Cotchett Law Center",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "uclawsf-146534": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "600b89e7834c",
+   "snap": {
+    "title": "The Vincent Chin Trial, 45 Years Later",
+    "start": "2027-02-11T17:45",
+    "end": "2027-02-11T20:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "198 Auditorium",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "uclawsf-146530": {
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "fp": "664f918bb8b2",
+   "snap": {
+    "title": "Legacies of Vincent Chin: 45 Years Fighting Against Hate Crime",
+    "start": "2027-02-12T09:00",
+    "end": "2027-02-12T15:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "198 Auditorium",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "basf-G270501D": {
+   "first_seen": "2026-12-10",
+   "baseline": false,
+   "fp": "0ff95022eca8",
+   "snap": {
+    "title": "Avoiding Pitfalls in Settlement",
+    "start": "2027-03-10T12:00",
+    "end": "2027-03-10T13:15",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-19065": {
+   "first_seen": "2026-12-10",
+   "baseline": false,
+   "fp": "c618a6322b00",
+   "snap": {
+    "title": "Packaging EPR – Lessons Learned and How to Prepare for What Lies Ahead",
+    "start": "2027-01-13T17:00",
+    "end": "",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-19063": {
+   "first_seen": "2026-12-10",
+   "baseline": false,
+   "fp": "f494481b84cc",
+   "snap": {
+    "title": "Packaging EPR – Lessons Learned and How to Prepare for What Lies Ahead",
+    "start": "2027-01-13T17:00",
+    "end": "",
+    "format": "unknown",
+    "city": "San Francisco",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-19064": {
+   "first_seen": "2026-12-10",
+   "baseline": false,
+   "fp": "8a75f7fb8b45",
+   "snap": {
+    "title": "Barbara Lee Lecture Series featuring Civil Rights Attorney Ben Crump",
+    "start": "2027-01-13T19:00",
+    "end": "",
+    "format": "unknown",
+    "city": "Oakland",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "acba-19066": {
+   "first_seen": "2026-12-10",
+   "baseline": false,
+   "fp": "65d2efde7060",
+   "snap": {
+    "title": "ACBA Virtual MCLE Compliance Countdown Day 2",
+    "start": "2027-02-05T09:00",
+    "end": "",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1295693": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "a2c7e2ab80b3",
+   "snap": {
+    "title": "Webinar: Global Wealth, Local Consequences: Emerging International Trust and Estate Tax Issues for California Practitioners",
+    "start": "2026-12-10T10:00",
+    "end": "2026-12-10T11:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1297971": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "42d564001180",
+   "snap": {
+    "title": "Free Webinar: Legislative Lens",
+    "start": "2026-12-10T12:00",
+    "end": "2026-12-10T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1296096": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "9d6405ed81f6",
+   "snap": {
+    "title": "Free Webinar: EsquireSleep: How Lawyers Can Unlock the Power of Sleep to Thrive in Work and Life",
+    "start": "2026-12-10T12:15",
+    "end": "2026-12-10T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1298965": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "754b75fe61cd",
+   "snap": {
+    "title": "New Lawyers Section Virtual Swearing-in Ceremony",
+    "start": "2026-12-14T04:00",
+    "end": "2026-12-14T16:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1290969": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "b4e8b435d6ff",
+   "snap": {
+    "title": "Webinar: David vs. Goliath: Adaptive Negotiation Tools for Solo/Small Firm Practitioners – Part 1",
+    "start": "2026-12-16T12:00",
+    "end": "2026-12-16T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1295806": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "ac6559be94e8",
+   "snap": {
+    "title": "Webinar: Life Insurance is Living Insurance: How to Keep it Alive – No Beneficiaries Left Behind",
+    "start": "2026-12-16T12:00",
+    "end": "2026-12-16T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1295696": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "14149668808f",
+   "snap": {
+    "title": "Webinar: 2026 Legislation: New Laws That Trust and Estate Practitioners Should Know",
+    "start": "2026-12-17T12:00",
+    "end": "2026-12-17T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1297729": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "d8082757d2b3",
+   "snap": {
+    "title": "Free Webinar: What It Means To Do Business in California",
+    "start": "2026-12-17T12:00",
+    "end": "2026-12-17T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1298880": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "c115b6edcc33",
+   "snap": {
+    "title": "Free Webinar: What’s Up With Us!",
+    "start": "2026-12-17T12:00",
+    "end": "2026-12-17T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1296059": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "f3c77828708c",
+   "snap": {
+    "title": "Webinar: Criminal Law New Laws",
+    "start": "2027-01-06T12:00",
+    "end": "2027-01-06T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1294508": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "0af85d91807f",
+   "snap": {
+    "title": "Webinar: Why You’re Still the Bottleneck in Your Law Firm, and the F1 Model That Fixes It",
+    "start": "2027-01-08T12:00",
+    "end": "2027-01-08T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1290081": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "240879824399",
+   "snap": {
+    "title": "Webinar: Legal Issues re Agribusiness Use of Automated Technologies and AI",
+    "start": "2027-01-12T12:00",
+    "end": "2027-01-12T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1297881": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "cef6134a8dd7",
+   "snap": {
+    "title": "Free Webinar: Navigating Recent Changes in Marketing and Advertising Legal Services",
+    "start": "2027-01-12T12:00",
+    "end": "2027-01-12T13:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1295970": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "7d18c2015744",
+   "snap": {
+    "title": "Webinar: Cybersecurity for Legal Professionals – What to Watch for and What to Do",
+    "start": "2027-01-13T12:00",
+    "end": "2027-01-13T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1298347": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "1f2ec2ac036c",
+   "snap": {
+    "title": "2027 How to Get Your Walk-Through Settlement Approved",
+    "start": "2027-01-14T11:00",
+    "end": "2027-01-14T13:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1295941": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "e4285481fee7",
+   "snap": {
+    "title": "Webinar: California Retirement Exemption Planning Benefits and Land Mines: Do’s, Don’ts, and Definitely Do nots in PRP Planning with Retirement Purpose.",
+    "start": "2027-01-14T12:00",
+    "end": "2027-01-14T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1299212": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "80357c7d24dd",
+   "snap": {
+    "title": "Webinar: Tap into Your Nervous System’s Hidden Off Switch – Skills for High-Performing Lawyers",
+    "start": "2027-01-19T12:15",
+    "end": "2027-01-19T13:15",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1294635": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "add89823e364",
+   "snap": {
+    "title": "Free Webinar: AI for Law Firms: Implementation, Not Just Tools",
+    "start": "2027-01-20T12:00",
+    "end": "2027-01-20T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1290970": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "1ccd4fd9a178",
+   "snap": {
+    "title": "Webinar: David vs. Goliath: Adaptive Negotiation Tools for Solo/Small Firm Practitioners – Part 2",
+    "start": "2027-01-27T12:00",
+    "end": "2027-01-27T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1284866": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "054c7db336b3",
+   "snap": {
+    "title": "Webinar: The Post Purdue Landscape: A Global Perspective",
+    "start": "2027-01-27T16:00",
+    "end": "2027-01-27T17:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1294961": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "42cb8081ebd7",
+   "snap": {
+    "title": "2027 Employment Law Practitioner Conference",
+    "start": "2027-01-28T08:00",
+    "end": "2027-01-29T13:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1286424": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "ad00407dea05",
+   "snap": {
+    "title": "Fifth Annual Consumer and Unfair Competition Law Institute",
+    "start": "2027-01-29T00:00",
+    "end": "2027-01-29T23:59",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1294513": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "25b8e4002a0e",
+   "snap": {
+    "title": "2027 Construction Law Update, Year in Review",
+    "start": "2027-02-03T15:00",
+    "end": "2027-02-03T16:30",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1296099": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "d49e16b7c211",
+   "snap": {
+    "title": "Webinar: Air, Light, and View Rights in California Property Law",
+    "start": "2027-02-04T12:00",
+    "end": "2027-02-04T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1294377": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "4efac6723bd5",
+   "snap": {
+    "title": "Webinar: Recent Developments re Prop 65 Food Claims",
+    "start": "2027-02-09T12:00",
+    "end": "2027-02-09T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1298782": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "90e57fba679c",
+   "snap": {
+    "title": "Free Webinar: International Service in California Family Court: From the First Filing to Proof of Service",
+    "start": "2027-02-10T12:00",
+    "end": "2027-02-10T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1298753": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "0e360d597c2b",
+   "snap": {
+    "title": "Webinar: Who Pays for Your Client’s Case? Third-Party Funding Updates and Rules from California and Abroad",
+    "start": "2027-02-11T10:00",
+    "end": "2027-02-11T11:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1291332": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "29eba8c64fdb",
+   "snap": {
+    "title": "2027 Annual Privacy + AI Summit",
+    "start": "2027-02-18T00:00",
+    "end": "2027-02-19T23:59",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1297511": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "2245d64f0ba7",
+   "snap": {
+    "title": "Webinar: Public Speaking for Bankruptcy (and other) Lawyers, Inside and Outside of Court",
+    "start": "2027-02-24T12:00",
+    "end": "2027-02-24T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "cla-1289604": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "f50e7aeae9ae",
+   "snap": {
+    "title": "RICS & CLA Real Property Law Section Conference: Data Centers, Energy, & Digital Expansion",
+    "start": "2027-02-25T00:00",
+    "end": "2027-02-25T23:59",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "sfabota-annual-holiday-gala-2": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "0d4079f13ec8",
+   "snap": {
+    "title": "Annual Holiday Gala",
+    "start": "2026-12-11T18:00",
+    "end": "2026-12-11T23:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "Westin St. Francis Hotel, 335 Powell St, San Francisco",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "abota-2027-01-20-2027-National-ABOTA-Annual-Meeting-Lea": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "a9d79a65c8e9",
+   "snap": {
+    "title": "2027 National ABOTA Annual Meeting & Leadership Conference",
+    "start": "2027-01-20T00:00",
+    "end": "2027-01-24T00:00",
+    "format": "in_person",
+    "city": "San Francisco",
+    "venue": "the Ritz-Carlton, San Francisco, 600 Stockton at California Street, San Francisco, California 94108, US",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "abota-2027-02-26-2027-Professional-Education-Program-in-J": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "83a84659a41d",
+   "snap": {
+    "title": "2027 Professional Education Program in Jamaica",
+    "start": "2027-02-26T00:00",
+    "end": "2027-02-28T00:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "ascdc-104-20261210": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "86b814743718",
+   "snap": {
+    "title": "The Distance That Decides the Case: Attacking Nighttime Sight-Distance Opinions",
+    "start": "2026-12-10T12:00",
+    "end": "2026-12-10T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "ascdc-96-20261215": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "ae5ed458e54e",
+   "snap": {
+    "title": "Usual Suspects Seminar | Judicial and New Member Reception",
+    "start": "2026-12-15T14:30",
+    "end": "2026-12-15T19:00",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "ascdc-105-20270121": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "2e3af081d4bd",
+   "snap": {
+    "title": "SAVE THE DATE - Perfecting Your Fee Agreement So it Protects You",
+    "start": "2027-01-21T12:00",
+    "end": "2027-01-21T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "ascdc-91-20270129": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "b8d6fb9bb9b2",
+   "snap": {
+    "title": "Installation Dinner & Awards Gala",
+    "start": "2027-01-29T18:00",
+    "end": "2027-01-29T22:00",
+    "format": "in_person",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "ascdc-99-20270203": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "d7c777664694",
+   "snap": {
+    "title": "ASCDC Panel at Loyola Law School",
+    "start": "2027-02-03T12:00",
+    "end": "2027-02-03T13:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "b140045208f3",
+   "snap": {
+    "title": "From Clause to Courtroom: Drafting Choices and Litigation Risk in Entertainment Deals",
+    "start": "2027-01-06T00:00",
+    "end": "",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "adcnc-304-20261216": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "85e74710a71c",
+   "snap": {
+    "title": "Useful Biomechanics Analyses in Transportation and Slip/Trip and Fall Cases",
+    "start": "2026-12-16T12:00",
+    "end": "2026-12-16T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "adcnc-307-20270120": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "5547e240d801",
+   "snap": {
+    "title": "2027 Webinar Series: Strategic Leadership for Law Firm Sustainability",
+    "start": "2027-01-20T12:00",
+    "end": "2027-01-20T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "adcnc-308-20270127": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "980c20fdeb10",
+   "snap": {
+    "title": "2027 Webinar Series: Strategic Leadership for Law Firm Sustainability",
+    "start": "2027-01-27T12:00",
+    "end": "2027-01-27T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "adcnc-309-20270203": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "31d413b07deb",
+   "snap": {
+    "title": "2027 Webinar Series: Strategic Leadership for Law Firm Sustainability",
+    "start": "2027-02-03T12:00",
+    "end": "2027-02-03T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "adcnc-310-20270210": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "10cffc1510ea",
+   "snap": {
+    "title": "2027 Webinar Series: Strategic Leadership for Law Firm Sustainability",
+    "start": "2027-02-10T12:00",
+    "end": "2027-02-10T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "adcnc-311-20270217": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "657f56abbbfa",
+   "snap": {
+    "title": "2027 Webinar Series: Strategic Leadership for Law Firm Sustainability",
+    "start": "2027-02-17T12:00",
+    "end": "2027-02-17T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "adcnc-312-20270224": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "fb217da2de4e",
+   "snap": {
+    "title": "2027 Webinar Series: Strategic Leadership for Law Firm Sustainability",
+    "start": "2027-02-24T12:00",
+    "end": "2027-02-24T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "adcnc-313-20270303": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "f84030be1ee1",
+   "snap": {
+    "title": "2027 Webinar Series: Strategic Leadership for Law Firm Sustainability",
+    "start": "2027-03-03T12:00",
+    "end": "2027-03-03T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "adcnc-314-20270310": {
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "fp": "ed05c72dbb63",
+   "snap": {
+    "title": "2027 Webinar Series: Strategic Leadership for Law Firm Sustainability",
+    "start": "2027-03-10T12:00",
+    "end": "2027-03-10T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  }
+ },
+ "basf_location": {
+  "basf-G267001": "Hyatt Embarcadero 5 Embarcadero Center (Street Level Entrance off Drumm St.) San Francisco, CA",
+  "basf-G260920": "Hyatt Regency San Francisco 5 Embarcadero Center San Francisco, CA",
+  "basf-G262205": "Osha Thai 4 Embarcadero Center San Francisco, CA",
+  "basf-B260212": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-G262805L": "BASF Board Room 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-G270901": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-G272901": "Farella Braun + Martel One Bush Street, Suite 900 San Francisco, CA",
+  "basf-G271701": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-G272201": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-G273501": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-G270909": "Unified Family Court Superior County of San Francisco 400 McAllister Street San Francisco, CA",
+  "basf-G273902": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-X277212": "San Francisco Superior Courthouse 400 McAllister Street San Francisco, CA",
+  "basf-G270501": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-G270501A": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-G271614": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-X277213": "San Francisco Superior Courthouse 400 McAllister Street San Francisco, CA",
+  "basf-X277214": "San Francisco Superior Courthouse 400 McAllister Street San Francisco, CA",
+  "basf-G270502": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-X277215": "San Francisco Superior Courthouse 400 McAllister Street San Francisco, CA",
+  "basf-G270301": "Yosemite Lodge Yosemite, CA",
+  "basf-X277216": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-G270501B": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-X277217": "Phillip Burton Federal Building 450 Golden Gate Avenue San Francisco, CA",
+  "basf-G270909A": "Unified Family Court Superior County of San Francisco 400 McAllister Street San Francisco, CA",
+  "basf-G271634": "Avotoasty 101 California Street, Suite 125 San Francisco, CA",
+  "basf-G270501C": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-ADR272039": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-ADR272049": "BASF Conference Center 50 Fremont Street, Suite 1700 San Francisco, CA",
+  "basf-G272203": "",
+  "basf-G270501D": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco, CA"
+ },
+ "sources_seen": [
+  "abota",
+  "abtl",
+  "abtlla",
+  "abtloc",
+  "abtlsd",
+  "abtlsjv",
+  "acba",
+  "acctla",
+  "adcnc",
+  "ascdc",
+  "basf",
+  "berkeley",
+  "calbar",
+  "caoc",
+  "cccba",
+  "cla",
+  "marin",
+  "queensbench",
+  "sfabota",
+  "sftla",
+  "smcba",
+  "stanford",
+  "uclawsf"
+ ]
+}

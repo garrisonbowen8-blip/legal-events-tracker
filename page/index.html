@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Legal Events Tracker</title>
+<meta name="claude:search" content="A tracker of upcoming lawyer events in the San Francisco Bay Area for the next 90 days, gathered daily from bar associations, trial and defense lawyer groups and law schools. Pick a day on the month calendar or scan the full list, filter by in person or online and by Bay Area, like events, add them to Google Calendar and open the event page. Also called an events calendar, bar association events list or conference tracker.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one quiet line of filters, then a month grid beside the picked day's events. Each event is one row: when, what and where, then three small actions. */
+:root{
+  color-scheme:light;
+  --bg:#ffffff; --surface:#ffffff; --soft:#f2f4f9; --ink:#10162a; --muted:#4a5368; --line:#d3d9e5;
+  --accent:#2536b8; --accent-soft:#e6e9fb;
+  --inperson:#075f40; --inperson-soft:#d8f0e4;
+  --warn:#7a4500; --warn-soft:#fbefd9; --like:#c2255c; --bad:#a3262f; --bad-soft:#fbe4e5;
+  --display:"Bricolage Grotesque","Avenir Next","Segoe UI",sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --r:10px;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.45 var(--body);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 20px 72px;display:flex;flex-direction:column;gap:16px}
+h1{font:700 28px/1.1 var(--display);margin:0;letter-spacing:-.01em;text-wrap:balance}
+h2{font:700 20px/1.2 var(--display);margin:0;text-wrap:balance}
+h3{font:600 12px/1.2 var(--body);margin:0;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+a{color:var(--accent)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.head p{margin:6px 0 0;color:var(--muted);max-width:70ch}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;padding:10px 14px;font-weight:600;color:var(--muted);cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.seg{display:inline-flex;background:var(--soft);border:1px solid var(--line);border-radius:9px;padding:3px}
+.seg button{border:0;background:none;padding:6px 12px;border-radius:6px;cursor:pointer;font-weight:500;font-size:14px;color:var(--muted);white-space:nowrap}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.field{border:1px solid var(--line);background:var(--surface);border-radius:9px;padding:8px 12px;font-size:14px;height:38px}
+.search{flex:1 1 170px;min-width:140px;max-width:260px}
+.spacer{flex:1 1 0}
+.count{color:var(--muted);font-size:13.5px;font-variant-numeric:tabular-nums;margin:0}
+.linkbtn{background:none;border:0;padding:0;color:var(--accent);cursor:pointer;font-size:13.5px;text-decoration:underline}
+.list{display:flex;flex-direction:column;gap:8px}
+.month-label{margin:16px 0 2px}
+.month-label:first-child{margin-top:0}
+.card{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:4px 14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;box-shadow:0 1px 2px rgba(16,22,42,.05)}
+.when{text-align:center;font-variant-numeric:tabular-nums;border-right:1px solid var(--line);padding-right:12px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.when .dow{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.when .day{font:700 22px/1.05 var(--display)}
+.when .mon{font-size:12px;color:var(--muted)}
+.when .time{font:700 15px/1.15 var(--display)}
+.when .ampm{font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+.main{min-width:0;display:flex;flex-direction:column;gap:4px}
+.title{font-weight:600;font-size:15.5px;line-height:1.3;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+a.title:hover{text-decoration:underline}
+.meta{color:var(--muted);font-size:13.5px;overflow-wrap:anywhere}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.tag{font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;border:1px solid transparent;white-space:nowrap}
+.tag.in{background:var(--inperson-soft);color:var(--inperson)}
+.tag.web{border-color:var(--line);color:var(--muted)}
+.tag.hyb{background:var(--inperson-soft);color:var(--inperson);border-color:var(--inperson)}
+.tag.unk{border:1px dashed var(--muted);color:var(--muted)}
+.tag.new{background:var(--accent);color:#fff}
+.tag.upd{background:var(--warn-soft);color:var(--warn)}
+.acts{display:flex;gap:6px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:0 11px;height:36px;font-size:13.5px;font-weight:500;color:var(--ink);text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.add{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.btn.add:hover{background:var(--ink);border-color:var(--ink)}
+.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.like{width:36px;justify-content:center;padding:0}
+.like svg{width:18px;height:18px;stroke:var(--muted)}
+.like[aria-pressed="true"]{border-color:var(--like)}
+.like[aria-pressed="true"] svg{fill:var(--like);stroke:var(--like)}
+.cal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px;align-items:start}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.calhead{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.calhead h2{flex:1;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.grid .dowh{font-size:11.5px;text-align:center;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;padding:2px 0}
+.cell{min-height:54px;border:1px solid transparent;border-radius:8px;background:none;padding:5px 6px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;cursor:pointer;font-variant-numeric:tabular-nums}
+.cell:hover:not(:disabled){border-color:var(--accent)}
+.cell:disabled{opacity:.35;cursor:default}
+.cell .n{font-weight:500;font-size:13.5px;color:var(--muted)}
+.cell .c{font-size:12px;font-weight:600;display:flex;align-items:center;gap:4px;min-height:14px}
+.cell .dot{width:7px;height:7px;border-radius:50%;background:var(--inperson);flex:none}
+.cell .dot.w{background:transparent;border:1.5px solid var(--muted)}
+.cell.has{background:var(--soft);border-color:var(--line)}
+.cell.has .n{color:var(--ink);font-weight:600}
+.cell.today .n{color:var(--accent);font-weight:700}
+.cell[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.cell.blank{visibility:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:12.5px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend .dot{width:8px;height:8px;border-radius:50%;background:var(--inperson)}
+.legend .dot.w{background:transparent;border:1.5px solid var(--muted)}
+.day{display:flex;flex-direction:column;gap:12px;min-width:0}
+.dayhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.day .card{grid-template-columns:58px minmax(0,1fr)}
+.day .acts{grid-column:2;flex-wrap:wrap;margin-top:6px}
+details.check{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:13.5px}
+details.check summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details.check ul{margin:6px 0 8px;padding-left:18px;display:flex;flex-direction:column;gap:3px}
+details.check p{margin:8px 0 0}
+.note{color:var(--muted);font-size:13.5px;margin:0}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:22px 16px;color:var(--muted);text-align:center;margin:0}
+.banner{background:var(--warn-soft);color:var(--warn);border-radius:8px;padding:8px 12px;font-size:13.5px}
+.tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+table{border-collapse:collapse;width:100%;min-width:640px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:14px}
+th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;text-align:right}
+.st{font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;white-space:nowrap}
+.st.ok{background:var(--inperson-soft);color:var(--inperson)}
+.st.fail{background:var(--bad-soft);color:var(--bad)}
+.st.no{background:var(--warn-soft);color:var(--warn)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:9px;padding:9px 16px;font-size:14px;font-weight:500;box-shadow:0 6px 24px rgba(0,0,0,.25);z-index:5;max-width:calc(100% - 32px)}
+[hidden]{display:none!important}
+@media (max-width:860px){
+  .cal{grid-template-columns:minmax(0,1fr)}
+  .card{grid-template-columns:58px minmax(0,1fr)}
+  .acts{grid-column:2;flex-wrap:wrap;margin-top:6px}
+  .spacer{display:none}
+  h1{font-size:24px}
+}
+@media (prefers-reduced-motion:no-preference){.btn,.cell,.seg button{transition:border-color .12s,background-color .12s,color .12s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <h1>Legal Events Tracker</h1>
+    <p id="sub">Lawyer events for the next 90 days, checked every morning.</p>
+  </header>
+
+  <div id="loadmsg" class="banner" hidden></div>
+
+  <nav class="tabs" role="tablist" aria-label="Views">
+    <button role="tab" id="tab-calendar" data-view="calendar" aria-selected="true">Calendar</button>
+    <button role="tab" id="tab-events" data-view="events" aria-selected="false">All events</button>
+    <button role="tab" id="tab-liked" data-view="liked" aria-selected="false">Liked</button>
+    <button role="tab" id="tab-sources" data-view="sources" aria-selected="false">Sources</button>
+  </nav>
+
+  <section class="filters" id="filters" aria-label="Filters">
+    <div class="seg" id="fmt" role="group" aria-label="Format"></div>
+    <div class="seg" id="region" role="group" aria-label="Area"></div>
+    <select class="field" id="group" aria-label="Host type"></select>
+    <input class="field search" id="q" type="search" placeholder="Search events or hosts" aria-label="Search events or hosts">
+    <span class="spacer"></span>
+    <p class="count" id="count" aria-live="polite"></p>
+    <button class="linkbtn" id="reset" hidden>Reset filters</button>
+  </section>
+  <p class="note" id="likenote" hidden></p>
+
+  <section id="view-calendar" class="cal">
+    <div class="panel">
+      <div class="calhead">
+        <h2 id="monthname"></h2>
+        <button class="btn" id="today">Today</button>
+        <button class="btn" id="prev" aria-label="Previous month">&larr;</button>
+        <button class="btn" id="next" aria-label="Next month">&rarr;</button>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="legend">
+        <span><i class="dot"></i>Has an in-person event</span>
+        <span><i class="dot w"></i>Online only</span>
+      </div>
+    </div>
+    <div class="day" id="day"></div>
+  </section>
+
+  <section id="view-events" hidden><div class="list" id="list"></div></section>
+
+  <section id="view-liked" hidden><div class="list" id="likedlist"></div></section>
+
+  <section id="view-sources" hidden>
+    <p class="note" id="srcnote" style="margin-bottom:10px"></p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Group</th><th>Status</th><th style="text-align:right">Events</th><th>Last checked</th><th>Notes</th></tr></thead>
+      <tbody id="srcbody"></tbody>
+    </table></div>
+  </section>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script type="application/json" id="seed"></script>
+<script>
+(function(){
+"use strict";
+var MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
+var DOW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+var VIEWS=["calendar","events","liked","sources"];
+var GROUPS={bar:"Bar associations",trial:"Trial and defense lawyers",affinity:"Affinity bars",school:"Law schools",statebar:"State Bar"};
+var FMT={in_person:["In person","in"],webinar:["Online","web"],hybrid:["In person + online","hyb"],unknown:["Format not listed","unk"]};
+var FORMATS=[["inperson","In person"],["online","Online"],["all","All formats"]];
+var REGIONS=[["bay","Bay Area"],["all","Everywhere"]];
+
+var S={data:null,events:[],runs:{},view:"calendar",fmt:"inperson",region:"bay",group:"",q:"",
+       month:null,day:null,likes:{},db:null,canWrite:true};
+
+function el(tag,attrs,kids){
+  var n=document.createElement(tag),k;
+  for(k in (attrs||{})){
+    if(k==="text") n.textContent=attrs[k];
+    else if(k==="class") n.className=attrs[k];
+    else if(k.slice(0,2)==="on") n.addEventListener(k.slice(2),attrs[k]);
+    else if(attrs[k]!==false&&attrs[k]!=null) n.setAttribute(k,attrs[k]);
+  }
+  (kids||[]).forEach(function(c){ if(c) n.appendChild(typeof c==="string"?document.createTextNode(c):c); });
+  return n;
+}
+function $(id){return document.getElementById(id);}
+function clear(n){while(n.firstChild) n.removeChild(n.firstChild);}
+function safeUrl(u){return typeof u==="string"&&u.indexOf("https://")===0?u:null;}
+function parts(s){var m=/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/.exec(s||"");return m?{y:+m[1],mo:+m[2],d:+m[3],h:+(m[4]||0),mi:+(m[5]||0)}:null;}
+function dkey(y,mo,d){return y+"-"+String(mo).padStart(2,"0")+"-"+String(d).padStart(2,"0");}
+function addDays(key,n){var p=parts(key),t=new Date(Date.UTC(p.y,p.mo-1,p.d+n));return dkey(t.getUTCFullYear(),t.getUTCMonth()+1,t.getUTCDate());}
+function dowOf(key){var p=parts(key);return new Date(Date.UTC(p.y,p.mo-1,p.d)).getUTCDay();}
+function hm(p){var h=p.h%12||12;return h+(p.mi?":"+String(p.mi).padStart(2,"0"):"");}
+function clock(p){return hm(p)+(p.h<12?" AM":" PM");}
+function timeText(e){
+  if(e.all_day) return "All day";
+  var a=parts(e.start),b=parts(e.end),t=clock(a);
+  if(b&&e.end.slice(0,10)===e.start.slice(0,10)) t+=" to "+clock(b);
+  return t+" PT";
+}
+function longDate(key){var p=parts(key);return ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][dowOf(key)]+", "+MON[p.mo-1]+" "+p.d;}
+function stampText(s){var p=parts(s);return p?MON[p.mo-1].slice(0,3)+" "+p.d+", "+clock(p):"";}
+function plural(n,w){return n+" "+w+(n===1?"":"s");}
+function inPerson(e){return e.format==="in_person"||e.format==="hybrid";}
+function place(e){
+  var v=e.venue||"";
+  if(v.length>60) v=v.slice(0,58)+"...";
+  if(v) return e.city&&v.indexOf(e.city)<0?v+", "+e.city:v;
+  if(e.city) return e.city;
+  if(e.format==="webinar") return "";
+  return e.region==="socal"?"Southern California":"";
+}
+
+function gcal(e){
+  var a=parts(e.start),z=function(n){return String(n).padStart(2,"0");},dates;
+  if(e.all_day){
+    var last=e.end?e.end.slice(0,10):e.start.slice(0,10);
+    dates=e.start.slice(0,10).replace(/-/g,"")+"/"+addDays(last,1).replace(/-/g,"");
+  }else{
+    var b=parts(e.end);
+    if(!b){var t=new Date(Date.UTC(a.y,a.mo-1,a.d,a.h+1,a.mi));b={y:t.getUTCFullYear(),mo:t.getUTCMonth()+1,d:t.getUTCDate(),h:t.getUTCHours(),mi:t.getUTCMinutes()};}
+    var f=function(p){return ""+p.y+z(p.mo)+z(p.d)+"T"+z(p.h)+z(p.mi)+"00";};
+    dates=f(a)+"/"+f(b);
+  }
+  var q=new URLSearchParams({action:"TEMPLATE",text:e.title,dates:dates,ctz:"America/Los_Angeles",
+    details:"Host: "+e.host+"\n"+(safeUrl(e.url)||"")});
+  var loc=[e.venue,e.city&&(e.venue||"").indexOf(e.city)<0?e.city:""].filter(Boolean).join(", ");
+  if(loc) q.set("location",loc);
+  return "https://calendar.google.com/calendar/render?"+q.toString();
+}
+
+function recent(dateStr){
+  if(!dateStr||!S.data) return false;
+  return dateStr>=addDays(S.data.generated.slice(0,10),-1);
+}
+function isNew(e){return !e.baseline&&recent(e.first_seen);}
+function isUpdated(e){return recent(e.changed_on);}
+
+function matches(e){
+  if(S.fmt==="inperson"&&!inPerson(e)) return false;
+  if(S.fmt==="online"&&!(e.format==="webinar"||e.format==="hybrid")) return false;
+  if(S.region==="bay"&&(e.region||"bay")!=="bay") return false;
+  if(S.group&&e.group!==S.group) return false;
+  if(S.q){var hay=(e.title+" "+e.host+" "+e.city+" "+e.venue+" "+e.category).toLowerCase();if(hay.indexOf(S.q)<0) return false;}
+  return true;
+}
+function isDefault(){return S.fmt==="inperson"&&S.region==="bay"&&!S.group&&!S.q;}
+
+var HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>';
+var CALICON='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M12 12.5v5M9.5 15h5"/></svg>';
+
+/* One event row. In the day panel the left column shows the time, elsewhere the date. */
+function card(e,inDay){
+  var p=parts(e.start),f=FMT[e.format]||FMT.unknown,url=safeUrl(e.url),liked=!!S.likes[e.id];
+  var host=e.host+(e.also&&e.also.length?" (also listed by "+e.also.join(", ")+")":"");
+  var meta=(inDay?[host,place(e)]:[timeText(e),host,place(e)]).filter(Boolean).join("  ·  ");
+  var tags=[el("span",{class:"tag "+f[1],text:f[0]})];
+  if(isNew(e)) tags.push(el("span",{class:"tag new",text:"New"}));
+  if(isUpdated(e)) tags.push(el("span",{class:"tag upd",text:(e.change||"Details")+" changed",title:"Changed on "+e.changed_on}));
+  var when;
+  if(inDay){
+    when=e.all_day?[el("div",{class:"time",text:"All day"})]:[el("div",{class:"time",text:hm(p)}),el("div",{class:"ampm",text:p.h<12?"AM":"PM"})];
+  }else{
+    when=[el("div",{class:"dow",text:DOW[dowOf(e.start.slice(0,10))]}),el("div",{class:"day",text:String(p.d)}),el("div",{class:"mon",text:MON[p.mo-1].slice(0,3)})];
+  }
+  var like=el("button",{class:"btn like","aria-pressed":liked?"true":"false","aria-label":(liked?"Remove like from ":"Like ")+e.title,
+    title:liked?"Remove from Liked":"Save to Liked",disabled:S.canWrite?null:"disabled",onclick:function(){toggleLike(e);}});
+  like.innerHTML=HEART;
+  var add=el("a",{class:"btn add",href:gcal(e),target:"_blank",rel:"noopener","aria-label":"Add "+e.title+" to Google Calendar",title:"Opens Google Calendar with this event filled in"});
+  add.innerHTML=CALICON;add.appendChild(document.createTextNode("Add to calendar"));
+  var titleNode=url?el("a",{class:"title",href:url,target:"_blank",rel:"noopener",text:e.title}):el("span",{class:"title",text:e.title});
+  return el("article",{class:"card"},[
+    el("div",{class:"when"},when),
+    el("div",{class:"main"},[titleNode,el("div",{class:"meta",text:meta}),el("div",{class:"tags"},tags)]),
+    el("div",{class:"acts"},[like,add,
+      url?el("a",{class:"btn",href:url,target:"_blank",rel:"noopener","aria-label":"Open the event page for "+e.title,text:"Event page \u2197"}):null])
+  ]);
+}
+
+function fillList(list,rows,emptyText){
+  clear(list);
+  var lastMonth="";
+  rows.forEach(function(e){
+    var p=parts(e.start),label=MON[p.mo-1]+" "+p.y;
+    if(label!==lastMonth){list.appendChild(el("h3",{class:"month-label",text:label}));lastMonth=label;}
+    list.appendChild(card(e));
+  });
+  if(!rows.length) list.appendChild(el("p",{class:"empty",text:emptyText}));
+}
+function renderList(){fillList($("list"),S.events.filter(matches),"No events match these filters. Try All formats or Everywhere, or reset the filters.");}
+function renderLiked(){
+  fillList($("likedlist"),S.events.filter(function(e){return S.likes[e.id];}),
+    "Nothing liked yet. Press the heart on any event to keep it here.");
+}
+
+function renderCal(){
+  var grid=$("grid");clear(grid);
+  var y=S.month.y,mo=S.month.mo,gen=S.data.generated.slice(0,10),end=addDays(gen,S.data.window_days);
+  $("monthname").textContent=MON[mo-1]+" "+y;
+  DOW.forEach(function(d){grid.appendChild(el("div",{class:"dowh",text:d}));});
+  var first=dowOf(dkey(y,mo,1)),days=new Date(Date.UTC(y,mo,0)).getUTCDate(),i,d;
+  for(i=0;i<first;i++) grid.appendChild(el("div",{class:"cell blank"}));
+  var by={};
+  S.events.filter(matches).forEach(function(e){var k=e.start.slice(0,10);(by[k]=by[k]||[]).push(e);});
+  for(d=1;d<=days;d++){(function(key){
+    var evs=by[key]||[],inp=evs.some(inPerson);
+    var out=key<gen||key>end;
+    var c=el("button",{class:"cell"+(evs.length?" has":"")+(key===gen?" today":""),"aria-pressed":key===S.day?"true":"false",
+      "aria-label":longDate(key)+", "+plural(evs.length,"event"),disabled:out&&!S.runs[key]?"disabled":null,
+      onclick:function(){S.day=key;renderCal();renderDay();}},[
+      el("span",{class:"n",text:String(parts(key).d)}),
+      el("span",{class:"c"},evs.length?[el("i",{class:"dot"+(inp?"":" w")}),String(evs.length)]:[])
+    ]);
+    grid.appendChild(c);
+  })(dkey(y,mo,d));}
+  var genP=parts(gen),endP=parts(end);
+  $("prev").disabled=(y===genP.y&&mo===genP.mo);
+  $("next").disabled=(y===endP.y&&mo===endP.mo);
+  $("today").disabled=(S.day===gen&&y===genP.y&&mo===genP.mo);
+}
+
+function renderDay(){
+  var box=$("day");clear(box);
+  var gen=S.data.generated.slice(0,10),key=S.day;
+  var all=S.events.filter(function(e){return e.start.slice(0,10)===key;}),rows=all.filter(matches);
+  box.appendChild(el("div",{class:"dayhead"},[
+    el("h2",{text:longDate(key)}),
+    el("span",{class:"note",text:(key===gen?"Today  ·  ":"")+plural(rows.length,"event")})]));
+  var list=el("div",{class:"list"});
+  rows.forEach(function(e){list.appendChild(card(e,true));});
+  if(!rows.length) list.appendChild(el("p",{class:"empty",text:all.length?plural(all.length,"event")+" on this day, hidden by the filters above.":"No events listed for this day."}));
+  box.appendChild(list);
+  var run=S.runs[key];
+  if(run){
+    var nw=run["new"]||[],ch=run.changed||[],gone=run.gone||[];
+    var sec=el("details",{class:"check"});
+    if(run.first_run){
+      sec.appendChild(el("summary",{text:"Daily check: first load"}));
+      sec.appendChild(el("p",{text:plural(run.total,"event")+" recorded as the starting point, so nothing was marked New."}));
+    }else{
+      sec.appendChild(el("summary",{text:"Daily check: "+nw.length+" new, "+ch.length+" changed, "+gone.length+" removed"}));
+      var byId={};S.events.forEach(function(e){byId[e.id]=e;});
+      var block=function(label,ids,isGone){
+        if(!ids.length) return;
+        var seen={},items=[];
+        ids.forEach(function(x){
+          var e=isGone?x:byId[x];if(!e) return;
+          var p=parts(e.start),t=(p?MON[p.mo-1].slice(0,3)+" "+p.d+": ":"")+e.title+(e.host?" ("+e.host+")":"");
+          if(!seen[t]){seen[t]=1;items.push(el("li",{text:t}));}
+        });
+        if(!items.length) return;
+        sec.appendChild(el("p",{text:label}));
+        sec.appendChild(el("ul",{},items));
+      };
+      block("New",nw);block("Changed",ch);block("No longer listed",gone,true);
+      if(!nw.length&&!ch.length&&!gone.length) sec.appendChild(el("p",{text:"Nothing new or changed. "+plural(run.total,"event")+" on the list."}));
+    }
+    if(run.sources_failed&&run.sources_failed.length)
+      sec.appendChild(el("p",{class:"banner",text:"Could not be read that day: "+run.sources_failed.join(", ")}));
+    box.appendChild(sec);
+  }
+}
+
+function renderSources(){
+  var body=$("srcbody");clear(body);
+  var src=S.data.sources,read=src.filter(function(s){return s.ok;}).length;
+  $("srcnote").textContent=read+" of "+src.length+" groups were read at the last check. Open the others by hand using the links below.";
+  src.forEach(function(s){
+    var cls=s.ok?"ok":(s.covered===false?"no":"fail"),label=s.ok?"Read":(s.covered===false?"Not covered":"Failed");
+    var u=safeUrl(s.url);
+    body.appendChild(el("tr",{},[
+      el("td",{},[u?el("a",{href:u,target:"_blank",rel:"noopener",text:s.name}):s.name,el("div",{class:"meta",text:GROUPS[s.group]||s.group})]),
+      el("td",{},[el("span",{class:"st "+cls,text:label})]),
+      el("td",{class:"num",text:s.ok?String(s.count):""}),
+      el("td",{text:stampText(s.checked)}),
+      el("td",{text:s.note||""})
+    ]));
+  });
+}
+
+function renderHead(){
+  var ev=S.events,src=S.data.sources;
+  var local=ev.filter(function(e){return inPerson(e)&&(e.region||"bay")==="bay";}).length;
+  $("sub").textContent=plural(ev.length,"event")+" in the next 90 days from "+src.filter(function(s){return s.ok;}).length+" lawyer groups, "+
+    local+" of them in person in the Bay Area. Checked "+stampText(S.data.generated)+" PT.";
+}
+
+function seg(id,options,key){
+  var box=$(id);clear(box);
+  options.forEach(function(o){
+    box.appendChild(el("button",{"aria-pressed":S[key]===o[0]?"true":"false",text:o[1],onclick:function(){S[key]=o[0];save();renderFilters();refresh();}}));
+  });
+}
+function renderFilters(){
+  seg("fmt",FORMATS,"fmt");seg("region",REGIONS,"region");
+  var g=$("group");
+  if(!g.options.length){
+    g.appendChild(el("option",{value:"",text:"All host types"}));
+    Object.keys(GROUPS).forEach(function(k){
+      if(S.events.some(function(e){return e.group===k;})) g.appendChild(el("option",{value:k,text:GROUPS[k]}));
+    });
+  }
+  g.value=S.group;
+  if($("q").value.trim().toLowerCase()!==S.q) $("q").value=S.q;
+  $("reset").hidden=isDefault();
+}
+function renderCount(){
+  var n=Object.keys(S.likes).filter(function(id){return S.events.some(function(e){return e.id===id;});}).length;
+  $("tab-liked").textContent=n?"Liked ("+n+")":"Liked";
+  $("count").textContent=plural(S.events.filter(matches).length,"event")+" shown";
+}
+
+function refresh(){
+  if(!S.data) return;
+  renderCount();
+  if(S.view==="calendar"){renderCal();renderDay();}
+  else if(S.view==="events") renderList();
+  else if(S.view==="liked") renderLiked();
+  else renderSources();
+}
+
+function show(view){
+  if(VIEWS.indexOf(view)<0) view="calendar";
+  S.view=view;
+  VIEWS.forEach(function(v){
+    $("view-"+v).hidden=v!==view;
+    $("tab-"+v).setAttribute("aria-selected",v===view?"true":"false");
+  });
+  $("filters").hidden=(view==="sources"||view==="liked");
+  refresh();
+}
+
+function save(){try{localStorage.setItem("let-filters2",JSON.stringify({fmt:S.fmt,region:S.region,group:S.group}));}catch(e){}}
+function loadPrefs(){
+  try{var p=JSON.parse(localStorage.getItem("let-filters2")||"null");
+    if(p){
+      if(FORMATS.some(function(f){return f[0]===p.fmt;})) S.fmt=p.fmt;
+      if(REGIONS.some(function(f){return f[0]===p.region;})) S.region=p.region;
+      if(typeof p.group==="string"&&(p.group===""||GROUPS[p.group])) S.group=p.group;
+    }
+  }catch(e){}
+  try{var l=JSON.parse(localStorage.getItem("let-likes")||"null");if(l&&!S.db) S.likes=l;}catch(e){}
+}
+
+var toastTimer=null;
+function toast(t){var n=$("toast");n.textContent=t;n.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(function(){n.hidden=true;},2600);}
+
+/* Likes: shared through the page's data store when it is available, otherwise kept in this browser. */
+function likeNote(t){var n=$("likenote");n.textContent=t||"";n.hidden=!t;}
+function toggleLike(e){
+  var on=!S.likes[e.id];
+  if(on) S.likes[e.id]=true; else delete S.likes[e.id];
+  refresh();
+  toast(on?"Saved to Liked":"Removed from Liked");
+  if(S.db){
+    var ref=S.db.collection("likes").doc(e.id);
+    (on?ref.set({title:e.title,start:e.start,host:e.host}):ref["delete"]()).catch(function(err){
+      if(on) delete S.likes[e.id]; else S.likes[e.id]=true;
+      if(err&&err.code==="invalid_argument"){S.canWrite=false;likeNote("You can see likes on this page but your access level cannot change them. Ask the owner for edit access.");toast("Your access level cannot change likes");}
+      else toast("That like could not be saved. Try again in a moment.");
+      refresh();
+    });
+  }else{
+    try{localStorage.setItem("let-likes",JSON.stringify(S.likes));}catch(x){}
+  }
+}
+function connectLikes(){
+  if(!window.claude||typeof window.claude.use!=="function"){likeNote("Likes are saved in this browser only.");return;}
+  window.claude.use("db").then(function(db){
+    if(!db){likeNote("Likes are saved in this browser only.");return;}
+    S.db=db;likeNote("");
+    db.collection("likes").onSnapshot(function(snap){
+      var next={};snap.docs.forEach(function(d){next[d.id]=true;});
+      S.likes=next;refresh();
+    },function(){S.db=null;likeNote("Shared likes are not reachable right now. Likes are saved in this browser only.");});
+  })["catch"](function(){likeNote("Likes are saved in this browser only.");});
+}
+
+function goToday(){var gen=parts(S.data.generated);S.month={y:gen.y,mo:gen.mo};S.day=S.data.generated.slice(0,10);}
+function start(data){
+  S.data=data;S.events=data.events||[];
+  (data.runs||[]).forEach(function(r){S.runs[r.date]=r;});
+  goToday();
+  var age=data.generated_utc?(Date.now()-Date.parse(data.generated_utc))/36e5:0;
+  if(age>36){var m=$("loadmsg");m.hidden=false;m.textContent="This list was last refreshed "+Math.floor(age/24)+" day"+(age>=48?"s":"")+" ago, so newer events may be missing. The daily refresh may have stopped.";}
+  loadPrefs();renderHead();renderFilters();
+  show((location.hash||"").replace("#","")||"calendar");
+  connectLikes();
+}
+
+document.querySelectorAll(".tabs button").forEach(function(b){
+  b.addEventListener("click",function(){location.hash=b.getAttribute("data-view");show(b.getAttribute("data-view"));});
+});
+window.addEventListener("hashchange",function(){show((location.hash||"").replace("#",""));});
+$("prev").addEventListener("click",function(){S.month.mo--;if(S.month.mo<1){S.month.mo=12;S.month.y--;}renderCal();});
+$("next").addEventListener("click",function(){S.month.mo++;if(S.month.mo>12){S.month.mo=1;S.month.y++;}renderCal();});
+$("today").addEventListener("click",function(){goToday();renderCal();renderDay();});
+$("group").addEventListener("change",function(ev){S.group=ev.target.value;save();renderFilters();refresh();});
+$("q").addEventListener("input",function(ev){S.q=ev.target.value.trim().toLowerCase();$("reset").hidden=isDefault();refresh();});
+$("reset").addEventListener("click",function(){S.fmt="inperson";S.region="bay";S.group="";S.q="";save();renderFilters();refresh();});
+
+/* Data comes from data.json beside the page. A single-file copy of the page carries the same data in the "seed" block instead. */
+function seed(){var t=($("seed").textContent||"").trim();if(!t) throw new Error("no seed");return JSON.parse(t);}
+fetch("data.json").then(function(r){if(!r.ok) throw new Error("HTTP "+r.status);return r.json();})["catch"](seed).then(start)["catch"](function(){
+  var m=$("loadmsg");m.hidden=false;m.textContent="The event data could not be loaded. Reload the page. If it still fails, the daily check may not have published yet.";
+});
+})();
+</script>
+</body>
+</html>
