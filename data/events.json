@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T13:09",
- "generated_utc": "2026-12-10T21:10:29Z",
+ "generated": "2026-12-10T14:36",
+ "generated_utc": "2026-12-10T22:37:49Z",
  "window_days": 90,
  "events": [
   {
@@ -898,7 +898,9 @@
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
    "region": "bay",
-   "also": [],
+   "also": [
+    "Consumer Attorneys of California"
+   ],
    "first_seen": "2026-12-09",
    "baseline": true,
    "changed_on": "",
@@ -1151,7 +1153,9 @@
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
    "region": "bay",
-   "also": [],
+   "also": [
+    "Consumer Attorneys of California"
+   ],
    "first_seen": "2026-12-09",
    "baseline": true,
    "changed_on": "",
@@ -1634,7 +1638,9 @@
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
    "region": "bay",
-   "also": [],
+   "also": [
+    "Consumer Attorneys of California"
+   ],
    "first_seen": "2026-12-09",
    "baseline": true,
    "changed_on": "",
@@ -1687,29 +1693,6 @@
    "change": ""
   },
   {
-   "id": "acba-19065",
-   "source": "acba",
-   "title": "Packaging EPR – Lessons Learned and How to Prepare for What Lies Ahead",
-   "start": "2027-01-13T17:00",
-   "end": "",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://members.acbanet.org/certifications/training/viewCourseOffering/18604",
-   "category": "",
-   "note": "Wed, Jan 13, 2027 · 5:00 pm · MCLE",
-   "host": "Alameda County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": false,
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "id": "acba-19063",
    "source": "acba",
    "title": "Packaging EPR – Lessons Learned and How to Prepare for What Lies Ahead",
@@ -1723,6 +1706,29 @@
    "url": "https://www.acbanet.org/calendar/",
    "category": "",
    "note": "Wed, Jan 13, 2027 · 5:00 pm · MCLE · One Bush Plaza Ste 900, San Francisco, CA 94104",
+   "host": "Alameda County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-10",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "acba-19065",
+   "source": "acba",
+   "title": "Packaging EPR – Lessons Learned and How to Prepare for What Lies Ahead",
+   "start": "2027-01-13T17:00",
+   "end": "",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://members.acbanet.org/certifications/training/viewCourseOffering/18604",
+   "category": "",
+   "note": "Wed, Jan 13, 2027 · 5:00 pm · MCLE",
    "host": "Alameda County Bar Association",
    "group": "bar",
    "region": "bay",
@@ -1864,7 +1870,9 @@
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
    "region": "bay",
-   "also": [],
+   "also": [
+    "Consumer Attorneys of California"
+   ],
    "first_seen": "2026-12-09",
    "baseline": true,
    "changed_on": "",
@@ -1936,6 +1944,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-784550",
+   "source": "berkeley",
+   "title": "Pro Bono Spring Leaders Training",
+   "start": "2027-01-14T12:50",
+   "end": "2027-01-14T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/pro-bono-spring-leaders-training/",
+   "category": "",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-10",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -2071,7 +2102,9 @@
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
    "region": "bay",
-   "also": [],
+   "also": [
+    "Consumer Attorneys of California"
+   ],
    "first_seen": "2026-12-09",
    "baseline": true,
    "changed_on": "",
@@ -2278,7 +2311,9 @@
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
    "region": "bay",
-   "also": [],
+   "also": [
+    "Consumer Attorneys of California"
+   ],
    "first_seen": "2026-12-09",
    "baseline": true,
    "changed_on": "",
@@ -2393,7 +2428,9 @@
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
    "region": "bay",
-   "also": [],
+   "also": [
+    "Consumer Attorneys of California"
+   ],
    "first_seen": "2026-12-09",
    "baseline": true,
    "changed_on": "",
@@ -2715,7 +2752,9 @@
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
    "region": "bay",
-   "also": [],
+   "also": [
+    "Consumer Attorneys of California"
+   ],
    "first_seen": "2026-12-09",
    "baseline": true,
    "changed_on": "",
@@ -3106,29 +3145,6 @@
    "host": "Consumer Attorneys of California",
    "group": "trial",
    "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "caoc-359773",
-   "source": "caoc",
-   "title": "Tort and Trial Seminar - San Mateo County 2027",
-   "start": "2027-01-27T14:45",
-   "end": "2027-01-27T18:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "San Mateo",
-   "venue": "",
-   "price": "",
-   "url": "https://www.caoc.org/?pg=events&evAction=showDetail&eid=359773",
-   "category": "CLE",
-   "note": "",
-   "host": "Consumer Attorneys of California",
-   "group": "trial",
-   "region": "bay",
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
@@ -3527,6 +3543,29 @@
    "change": ""
   },
   {
+   "id": "berkeley-784558",
+   "source": "berkeley",
+   "title": "Spring SLPS New Participant Legal Ethics Training",
+   "start": "2027-02-02T12:50",
+   "end": "2027-02-02T14:00",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/spring-slps-new-participant-legal-ethics-training/",
+   "category": "",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-10",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "queensbench-6922126",
    "source": "queensbench",
    "title": "2027 Induction Ceremony & Dinner",
@@ -3849,29 +3888,6 @@
    "change": ""
   },
   {
-   "id": "acba-19066",
-   "source": "acba",
-   "title": "ACBA Virtual MCLE Compliance Countdown Day 2",
-   "start": "2027-02-05T09:00",
-   "end": "",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://members.acbanet.org/certifications/training/viewCourseOffering/18579-LiP3LTLGg8kJOciVIaAGLfoNQ8d2SGTv",
-   "category": "",
-   "note": "Fri, Feb 5, 2027 · 9:00 am · 5 MCLE credits · Virtual",
-   "host": "Alameda County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": false,
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "id": "uclawsf-148250",
    "source": "uclawsf",
    "title": "Symposium: The First Year Curriculum on Trial",
@@ -3888,29 +3904,6 @@
    "host": "UC Law San Francisco",
    "group": "school",
    "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "caoc-360138",
-   "source": "caoc",
-   "title": "NLD Board Meeting",
-   "start": "2027-02-05T12:00",
-   "end": "2027-02-05T13:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.caoc.org/?pg=events&evAction=showDetail&eid=360138",
-   "category": "Meetings",
-   "note": "",
-   "host": "Consumer Attorneys of California",
-   "group": "trial",
-   "region": "wide",
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
@@ -4955,29 +4948,6 @@
    "change": ""
   },
   {
-   "id": "caoc-360139",
-   "source": "caoc",
-   "title": "NLD Board Meeting",
-   "start": "2027-03-05T12:00",
-   "end": "2027-03-05T13:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.caoc.org/?pg=events&evAction=showDetail&eid=360139",
-   "category": "Meetings",
-   "note": "",
-   "host": "Consumer Attorneys of California",
-   "group": "trial",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "id": "basf-G271613R",
    "source": "basf",
    "title": "How to Complete Your Annual CTAPP Compliance Reporting",
@@ -5056,7 +5026,7 @@
    "ok": true,
    "count": 66,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "smcba",
@@ -5066,7 +5036,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "acba",
@@ -5074,9 +5044,9 @@
    "group": "bar",
    "url": "https://www.acbanet.org/calendar/",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "cccba",
@@ -5086,7 +5056,7 @@
    "ok": true,
    "count": 12,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "marin",
@@ -5096,7 +5066,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "sftla",
@@ -5106,7 +5076,7 @@
    "ok": true,
    "count": 19,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "caoc",
@@ -5114,9 +5084,9 @@
    "group": "trial",
    "url": "https://www.caoc.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 15,
+   "count": 20,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "acctla",
@@ -5126,7 +5096,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "queensbench",
@@ -5136,7 +5106,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "calbar",
@@ -5146,7 +5116,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "berkeley",
@@ -5154,9 +5124,9 @@
    "group": "school",
    "url": "https://www.law.berkeley.edu/events/",
    "ok": true,
-   "count": 5,
+   "count": 7,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "stanford",
@@ -5166,7 +5136,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "uclawsf",
@@ -5176,7 +5146,7 @@
    "ok": true,
    "count": 6,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "cla",
@@ -5186,7 +5156,7 @@
    "ok": true,
    "count": 30,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "abtl",
@@ -5196,7 +5166,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "abtlla",
@@ -5206,7 +5176,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "abtloc",
@@ -5216,7 +5186,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "abtlsd",
@@ -5226,7 +5196,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "abtlsjv",
@@ -5236,7 +5206,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "sfabota",
@@ -5246,7 +5216,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "abota",
@@ -5256,7 +5226,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "ascdc",
@@ -5266,7 +5236,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "adcnc",
@@ -5276,7 +5246,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-10T13:09"
+   "checked": "2026-12-10T14:36"
   },
   {
    "key": "sccba",

@@ -1,17 +1,40 @@
 {
  "date": "2026-12-10",
- "generated": "2026-12-10T13:09",
+ "generated": "2026-12-10T14:36",
  "first_run": false,
- "total": 219,
+ "total": 217,
  "new": [
   "basf-G270501D",
   "acba-19065",
   "acba-19063",
   "acba-19064",
   "acba-19066",
-  "basf-G270504"
+  "basf-G270504",
+  "berkeley-784550",
+  "berkeley-784558"
  ],
  "changed": [],
- "gone": [],
+ "gone": [
+  {
+   "id": "caoc-359773",
+   "title": "Tort and Trial Seminar - San Mateo County 2027",
+   "start": "2027-01-27T14:45"
+  },
+  {
+   "id": "caoc-360138",
+   "title": "NLD Board Meeting",
+   "start": "2027-02-05T12:00"
+  },
+  {
+   "id": "caoc-360139",
+   "title": "NLD Board Meeting",
+   "start": "2027-03-05T12:00"
+  },
+  {
+   "id": "acba-19066",
+   "title": "ACBA Virtual MCLE Compliance Countdown Day 2",
+   "start": "2027-02-05T09:00"
+  }
+ ],
  "sources_failed": []
 }

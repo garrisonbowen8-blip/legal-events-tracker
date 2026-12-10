@@ -1918,7 +1918,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-10",
+   "gone_on": "2026-12-10"
   },
   "caoc-360138": {
    "first_seen": "2026-12-09",
@@ -1933,7 +1934,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-10",
+   "gone_on": "2026-12-10"
   },
   "caoc-360139": {
    "first_seen": "2026-12-09",
@@ -1948,7 +1950,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-10",
+   "gone_on": "2026-12-10"
   },
   "acctla-11053": {
    "first_seen": "2026-12-09",
@@ -2653,7 +2656,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-10",
+   "gone_on": "2026-12-10"
   },
   "cla-1295693": {
    "first_seen": "2026-12-10",
@@ -3386,6 +3390,36 @@
     "format": "webinar",
     "city": "",
     "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "berkeley-784550": {
+   "first_seen": "2026-12-10",
+   "baseline": false,
+   "fp": "ad41630fabaf",
+   "snap": {
+    "title": "Pro Bono Spring Leaders Training",
+    "start": "2027-01-14T12:50",
+    "end": "2027-01-14T14:00",
+    "format": "in_person",
+    "city": "Berkeley",
+    "venue": "Law Building",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
+  },
+  "berkeley-784558": {
+   "first_seen": "2026-12-10",
+   "baseline": false,
+   "fp": "bb122dc97e78",
+   "snap": {
+    "title": "Spring SLPS New Participant Legal Ethics Training",
+    "start": "2027-02-02T12:50",
+    "end": "2027-02-02T14:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "Law Building",
     "price": ""
    },
    "last_seen": "2026-12-10"
