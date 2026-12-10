@@ -37,7 +37,7 @@ NOW = datetime.now(PT)
 TODAY = NOW.date()
 HORIZON = TODAY + timedelta(days=90)
 UA = {"User-Agent": "events-tracker/0.1"}
-TIMEOUT = 30
+TIMEOUT = 60
 
 # Sources that could not be read automatically. Shown on the page so nobody
 # assumes they are covered.
@@ -640,17 +640,33 @@ def main():
     stamp = NOW.strftime("%Y-%m-%dT%H:%M")
     today = TODAY.isoformat()
 
+    prev_path = DATA / "events.json"
+    try:
+        previous = json.loads(prev_path.read_text()) if prev_path.exists() else []
+        previous = previous.get("events", []) if isinstance(previous, dict) else previous
+    except ValueError:
+        previous = []
     events, sources = [], []
     for key, name, group, url, reader in SOURCES:
         note = ""
-        try:
-            if key == "basf":
-                found, note = basf(state)
-            else:
-                found = reader()
-            ok = True
-        except Exception as ex:  # one broken site must not stop the others
-            found, ok, note = [], False, f"Could not be read this run ({type(ex).__name__}: {str(ex)[:120]})"
+        for attempt in range(3):  # a slow site gets two more tries
+            try:
+                if key == "basf":
+                    found, note = basf(state)
+                else:
+                    found = reader()
+                ok = True
+                break
+            except Exception as ex:  # one broken site must not stop the others
+                found, ok, note = [], False, f"Could not be read this run ({type(ex).__name__}: {str(ex)[:120]})"
+                if attempt < 2:
+                    time.sleep(20)
+        if not ok:
+            # keep the last list we had for this source, so its events do not vanish from the page
+            kept = [e for e in previous if e.get("source") == key and e["start"][:10] >= today]
+            if kept:
+                found = kept
+                note = f"Could not be read this run. Showing its last good list ({len(kept)} events)."
         for e in found:
             e["host"], e["group"] = name, group
             e["region"] = "bay" if e["city"] and e["city"] not in NOT_BAY else REGION.get(key, "bay")
