@@ -1,14 +1,15 @@
 {
  "date": "2026-12-10",
- "generated": "2026-12-10T12:38",
+ "generated": "2026-12-10T13:09",
  "first_run": false,
- "total": 218,
+ "total": 219,
  "new": [
   "basf-G270501D",
   "acba-19065",
   "acba-19063",
   "acba-19064",
-  "acba-19066"
+  "acba-19066",
+  "basf-G270504"
  ],
  "changed": [],
  "gone": [],

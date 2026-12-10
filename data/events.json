@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T12:38",
- "generated_utc": "2026-12-10T20:39:26Z",
+ "generated": "2026-12-10T13:09",
+ "generated_utc": "2026-12-10T21:10:29Z",
  "window_days": 90,
  "events": [
   {
@@ -4562,6 +4562,29 @@
    "change": ""
   },
   {
+   "id": "basf-G270504",
+   "source": "basf",
+   "title": "Year in Review",
+   "start": "2027-02-23T12:00",
+   "end": "2027-02-23T13:30",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://portal.sfbar.org/event.aspx?EventKey=G270504",
+   "category": "Estate Planning Probate and Trust Section",
+   "note": "",
+   "host": "Bar Association of San Francisco",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-10",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G271634",
    "source": "basf",
    "title": "BASF's Wellness Wednesday Membership Meetups",
@@ -5031,9 +5054,9 @@
    "group": "bar",
    "url": "https://portal.sfbar.org/SFBAR/Events/Event_List/Shared_Content/Events/Events_Home_Page.aspx",
    "ok": true,
-   "count": 65,
+   "count": 66,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "smcba",
@@ -5043,7 +5066,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "acba",
@@ -5053,7 +5076,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "cccba",
@@ -5063,7 +5086,7 @@
    "ok": true,
    "count": 12,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "marin",
@@ -5073,7 +5096,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "sftla",
@@ -5083,7 +5106,7 @@
    "ok": true,
    "count": 19,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "caoc",
@@ -5093,7 +5116,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "acctla",
@@ -5103,7 +5126,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "queensbench",
@@ -5113,7 +5136,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "calbar",
@@ -5123,7 +5146,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "berkeley",
@@ -5133,7 +5156,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "stanford",
@@ -5143,7 +5166,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "uclawsf",
@@ -5153,7 +5176,7 @@
    "ok": true,
    "count": 6,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "cla",
@@ -5163,7 +5186,7 @@
    "ok": true,
    "count": 30,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "abtl",
@@ -5173,7 +5196,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "abtlla",
@@ -5183,7 +5206,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "abtloc",
@@ -5193,7 +5216,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "abtlsd",
@@ -5203,7 +5226,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "abtlsjv",
@@ -5213,7 +5236,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "sfabota",
@@ -5223,7 +5246,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "abota",
@@ -5233,7 +5256,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "ascdc",
@@ -5243,7 +5266,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "adcnc",
@@ -5253,7 +5276,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-10T12:38"
+   "checked": "2026-12-10T13:09"
   },
   {
    "key": "sccba",

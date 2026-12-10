@@ -3374,6 +3374,21 @@
     "price": ""
    },
    "last_seen": "2026-12-10"
+  },
+  "basf-G270504": {
+   "first_seen": "2026-12-10",
+   "baseline": false,
+   "fp": "4ada8ba29902",
+   "snap": {
+    "title": "Year in Review",
+    "start": "2027-02-23T12:00",
+    "end": "2027-02-23T13:30",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-10"
   }
  },
  "basf_location": {
