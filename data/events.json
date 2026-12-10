@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T13:36",
- "generated_utc": "2026-12-10T21:38:05Z",
+ "generated": "2026-12-10T13:39",
+ "generated_utc": "2026-12-10T21:44:25Z",
  "window_days": 90,
  "events": [
   {
@@ -3505,8 +3505,8 @@
    "url": "https://portal.sfbar.org/SFBAR/Events/Event_List/Shared_Content/Events/Events_Home_Page.aspx",
    "ok": false,
    "count": 0,
-   "note": "Could not be read this run (ReadTimeout: HTTPSConnectionPool(host='portal.sfbar.org', port=443): Read timed out. (read timeout=30))",
-   "checked": "2026-12-10T13:36"
+   "note": "Could not be read this run (ReadTimeout: HTTPSConnectionPool(host='portal.sfbar.org', port=443): Read timed out. (read timeout=60))",
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "smcba",
@@ -3516,7 +3516,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "acba",
@@ -3526,7 +3526,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "cccba",
@@ -3536,7 +3536,7 @@
    "ok": true,
    "count": 12,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "marin",
@@ -3546,7 +3546,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "sftla",
@@ -3556,7 +3556,7 @@
    "ok": true,
    "count": 19,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "caoc",
@@ -3566,7 +3566,7 @@
    "ok": true,
    "count": 20,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "acctla",
@@ -3576,7 +3576,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "queensbench",
@@ -3586,7 +3586,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "calbar",
@@ -3596,7 +3596,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "berkeley",
@@ -3606,7 +3606,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "stanford",
@@ -3616,7 +3616,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "uclawsf",
@@ -3626,7 +3626,7 @@
    "ok": true,
    "count": 6,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "cla",
@@ -3636,7 +3636,7 @@
    "ok": true,
    "count": 30,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "abtl",
@@ -3646,7 +3646,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "abtlla",
@@ -3656,7 +3656,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "abtloc",
@@ -3666,7 +3666,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "abtlsd",
@@ -3676,7 +3676,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "abtlsjv",
@@ -3686,7 +3686,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "sfabota",
@@ -3696,7 +3696,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "abota",
@@ -3706,7 +3706,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "ascdc",
@@ -3716,7 +3716,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "adcnc",
@@ -3726,7 +3726,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-10T13:36"
+   "checked": "2026-12-10T13:39"
   },
   {
    "key": "sccba",
