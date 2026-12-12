@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T22:38",
+ "first_run": false,
+ "total": 216,
+ "new": [
+  "acba-19067",
+  "sftla-359071",
+  "stanford-595693",
+  "stanford-595101",
+  "stanford-595643",
+  "uclawsf-148383",
+  "cla-1299426",
+  "cla-1286687"
+ ],
+ "changed": [
+  "basf-G270504"
+ ],
+ "gone": [
+  {
+   "id": "sftla-28959",
+   "title": "Trauma-Informed Litigation Practices",
+   "start": "2026-12-11T12:00"
+  },
+  {
+   "id": "caoc-358538",
+   "title": "CAOIE Holiday Party - 2026",
+   "start": "2026-12-11T18:00"
+  }
+ ],
+ "sources_failed": []
+}
