@@ -1,54 +1,8 @@
 {
- "generated": "2026-12-11T22:38",
- "generated_utc": "2026-12-12T06:39:07Z",
+ "generated": "2026-12-12T21:17",
+ "generated_utc": "2026-12-13T05:18:45Z",
  "window_days": 90,
  "events": [
-  {
-   "id": "calbar-563",
-   "source": "calbar",
-   "title": "Lawyer Assistance Program Oversight Committee",
-   "start": "2026-12-11T14:00",
-   "end": "",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://calbar.primegov.com/public/portal",
-   "category": "Public meeting",
-   "note": "",
-   "host": "State Bar of California",
-   "group": "statebar",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "sfabota-annual-holiday-gala-2",
-   "source": "sfabota",
-   "title": "Annual Holiday Gala",
-   "start": "2026-12-11T18:00",
-   "end": "2026-12-11T23:00",
-   "all_day": false,
-   "format": "in_person",
-   "city": "San Francisco",
-   "venue": "Westin St. Francis Hotel, 335 Powell St, San Francisco",
-   "price": "",
-   "url": "https://www.sfabota.org/event-details/annual-holiday-gala-2",
-   "category": "",
-   "note": "",
-   "host": "ABOTA San Francisco chapter",
-   "group": "trial",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
   {
    "id": "cla-1298965",
    "source": "cla",
@@ -4877,6 +4831,29 @@
    "change": ""
   },
   {
+   "id": "uclawsf-149533",
+   "source": "uclawsf",
+   "title": "Fundamentals of Mediation",
+   "start": "2027-03-08T08:00",
+   "end": "2027-03-12T18:00",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "198-213",
+   "price": "",
+   "url": "https://www.uclawsf.edu/event/fundamentals-of-mediation-2/",
+   "category": "Public",
+   "note": "",
+   "host": "UC Law San Francisco",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-12",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G271613R",
    "source": "basf",
    "title": "How to Complete Your Annual CTAPP Compliance Reporting",
@@ -5001,7 +4978,7 @@
    "ok": true,
    "count": 64,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "smcba",
@@ -5011,7 +4988,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "acba",
@@ -5021,7 +4998,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "cccba",
@@ -5031,7 +5008,7 @@
    "ok": true,
    "count": 11,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "marin",
@@ -5041,7 +5018,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "sftla",
@@ -5051,7 +5028,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "caoc",
@@ -5061,7 +5038,7 @@
    "ok": true,
    "count": 20,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "acctla",
@@ -5071,7 +5048,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "queensbench",
@@ -5081,7 +5058,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "calbar",
@@ -5089,9 +5066,9 @@
    "group": "statebar",
    "url": "https://calbar.primegov.com/public/portal",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "berkeley",
@@ -5101,7 +5078,7 @@
    "ok": true,
    "count": 6,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "stanford",
@@ -5111,7 +5088,7 @@
    "ok": true,
    "count": 19,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "uclawsf",
@@ -5119,9 +5096,9 @@
    "group": "school",
    "url": "https://www.uclawsf.edu/events/",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "cla",
@@ -5131,7 +5108,7 @@
    "ok": true,
    "count": 29,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "abtl",
@@ -5141,7 +5118,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "abtlla",
@@ -5151,7 +5128,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "abtloc",
@@ -5161,7 +5138,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "abtlsd",
@@ -5171,7 +5148,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "abtlsjv",
@@ -5181,7 +5158,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "sfabota",
@@ -5189,9 +5166,9 @@
    "group": "trial",
    "url": "https://www.sfabota.org/events",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "abota",
@@ -5201,7 +5178,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "ascdc",
@@ -5211,7 +5188,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "adcnc",
@@ -5221,7 +5198,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-11T22:38"
+   "checked": "2026-12-12T21:17"
   },
   {
    "key": "sccba",
