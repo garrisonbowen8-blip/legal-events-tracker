@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T21:17",
- "generated_utc": "2026-12-13T05:18:45Z",
+ "generated": "2026-12-13T20:28",
+ "generated_utc": "2026-12-14T04:29:24Z",
  "window_days": 90,
  "events": [
   {
@@ -4978,7 +4978,7 @@
    "ok": true,
    "count": 64,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "smcba",
@@ -4988,7 +4988,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "acba",
@@ -4998,7 +4998,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "cccba",
@@ -5008,7 +5008,7 @@
    "ok": true,
    "count": 11,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "marin",
@@ -5018,7 +5018,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "sftla",
@@ -5028,7 +5028,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "caoc",
@@ -5038,7 +5038,7 @@
    "ok": true,
    "count": 20,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "acctla",
@@ -5048,7 +5048,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "queensbench",
@@ -5058,7 +5058,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "calbar",
@@ -5068,7 +5068,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "berkeley",
@@ -5078,7 +5078,7 @@
    "ok": true,
    "count": 6,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "stanford",
@@ -5088,7 +5088,7 @@
    "ok": true,
    "count": 19,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "uclawsf",
@@ -5098,7 +5098,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "cla",
@@ -5108,7 +5108,7 @@
    "ok": true,
    "count": 29,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "abtl",
@@ -5118,7 +5118,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "abtlla",
@@ -5128,7 +5128,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "abtloc",
@@ -5138,7 +5138,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "abtlsd",
@@ -5148,7 +5148,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "abtlsjv",
@@ -5158,7 +5158,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "sfabota",
@@ -5168,7 +5168,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "abota",
@@ -5178,7 +5178,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "ascdc",
@@ -5188,7 +5188,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "adcnc",
@@ -5198,7 +5198,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-12T21:17"
+   "checked": "2026-12-13T20:28"
   },
   {
    "key": "sccba",
