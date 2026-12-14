@@ -14,7 +14,7 @@
   --bg:#ffffff; --surface:#ffffff; --soft:#f2f4f9; --ink:#10162a; --muted:#4a5368; --line:#d3d9e5;
   --accent:#2536b8; --accent-soft:#e6e9fb;
   --inperson:#075f40; --inperson-soft:#d8f0e4;
-  --warn:#7a4500; --warn-soft:#fbefd9; --like:#c2255c; --bad:#a3262f; --bad-soft:#fbe4e5;
+  --warn:#7a4500; --warn-soft:#fbefd9; --school:#5b2386; --school-soft:#efe5f6; --like:#c2255c; --bad:#a3262f; --bad-soft:#fbe4e5;
   --display:"Bricolage Grotesque","Avenir Next","Segoe UI",sans-serif;
   --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
   --r:10px;
@@ -66,6 +66,7 @@ a.title:hover{text-decoration:underline}
 .tag.unk{border:1px dashed var(--muted);color:var(--muted)}
 .tag.new{background:var(--accent);color:#fff}
 .tag.upd{background:var(--warn-soft);color:var(--warn)}
+.tag.school{background:var(--school);color:#fff}
 .acts{display:flex;gap:6px;align-items:center}
 .btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:0 11px;height:36px;font-size:13.5px;font-weight:500;color:var(--ink);text-decoration:none;cursor:pointer;white-space:nowrap}
 .btn:hover{border-color:var(--accent);color:var(--accent)}
@@ -90,6 +91,7 @@ a.title:hover{text-decoration:underline}
 .cell .c{font-size:12px;font-weight:600;display:flex;align-items:center;gap:4px;min-height:14px}
 .cell .dot{width:7px;height:7px;border-radius:50%;background:var(--inperson);flex:none}
 .cell .dot.w{background:transparent;border:1.5px solid var(--muted)}
+.cell .sq{width:7px;height:7px;border-radius:2px;background:var(--school);flex:none}
 .cell.has{background:var(--soft);border-color:var(--line)}
 .cell.has .n{color:var(--ink);font-weight:600}
 .cell.today .n{color:var(--accent);font-weight:700}
@@ -99,6 +101,7 @@ a.title:hover{text-decoration:underline}
 .legend span{display:inline-flex;align-items:center;gap:6px}
 .legend .dot{width:8px;height:8px;border-radius:50%;background:var(--inperson)}
 .legend .dot.w{background:transparent;border:1.5px solid var(--muted)}
+.legend .sq{width:8px;height:8px;border-radius:2px;background:var(--school)}
 .day{display:flex;flex-direction:column;gap:12px;min-width:0}
 .dayhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
 .day .card{grid-template-columns:58px minmax(0,1fr)}
@@ -171,6 +174,7 @@ td.num{font-variant-numeric:tabular-nums;text-align:right}
       <div class="legend">
         <span><i class="dot"></i>Has an in-person event</span>
         <span><i class="dot w"></i>Online only</span>
+        <span><i class="sq"></i>Has a law school event</span>
       </div>
     </div>
     <div class="day" id="day"></div>
@@ -288,6 +292,7 @@ function card(e,inDay){
   var host=e.host+(e.also&&e.also.length?" (also listed by "+e.also.join(", ")+")":"");
   var meta=(inDay?[host,place(e)]:[timeText(e),host,place(e)]).filter(Boolean).join("  ·  ");
   var tags=[el("span",{class:"tag "+f[1],text:f[0]})];
+  if(e.group==="school") tags.unshift(el("span",{class:"tag school",text:"Law school"}));
   if(isNew(e)) tags.push(el("span",{class:"tag new",text:"New"}));
   if(isUpdated(e)) tags.push(el("span",{class:"tag upd",text:(e.change||"Details")+" changed",title:"Changed on "+e.changed_on}));
   var when;
@@ -336,13 +341,13 @@ function renderCal(){
   var by={};
   S.events.filter(matches).forEach(function(e){var k=e.start.slice(0,10);(by[k]=by[k]||[]).push(e);});
   for(d=1;d<=days;d++){(function(key){
-    var evs=by[key]||[],inp=evs.some(inPerson);
+    var evs=by[key]||[],inp=evs.some(inPerson),sch=evs.some(function(e){return e.group==="school";});
     var out=key<gen||key>end;
     var c=el("button",{class:"cell"+(evs.length?" has":"")+(key===gen?" today":""),"aria-pressed":key===S.day?"true":"false",
-      "aria-label":longDate(key)+", "+plural(evs.length,"event"),disabled:out&&!S.runs[key]?"disabled":null,
+      "aria-label":longDate(key)+", "+plural(evs.length,"event")+(sch?", including a law school event":""),disabled:out&&!S.runs[key]?"disabled":null,
       onclick:function(){S.day=key;renderCal();renderDay();}},[
       el("span",{class:"n",text:String(parts(key).d)}),
-      el("span",{class:"c"},evs.length?[el("i",{class:"dot"+(inp?"":" w")}),String(evs.length)]:[])
+      el("span",{class:"c"},evs.length?[el("i",{class:"dot"+(inp?"":" w")}),String(evs.length),sch?el("i",{class:"sq",title:"Includes a law school event"}):null]:[])
     ]);
     grid.appendChild(c);
   })(dkey(y,mo,d));}

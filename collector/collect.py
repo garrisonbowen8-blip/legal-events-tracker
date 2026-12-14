@@ -50,6 +50,8 @@ NOT_COVERED = [
      "Calendar only loads in a full browser. Not read yet."),
     ("fbandca", "Federal Bar Association, N.D. Cal. chapter", "bar", "https://fbandca.org/events/upcoming/",
      "No dated listing on the site. Open it by hand."),
+    ("usflaw", "USF School of Law", "school", "https://www.usfca.edu/law/alumni/events",
+     "No calendar feed; the page lists events by hand. Open it by hand."),
 ]
 
 
@@ -520,8 +522,64 @@ def jevents(source, base, itemid, note):
     return out
 
 
+# ---------- LiveWhale calendar iCal feed (Santa Clara Law) ----------
+def unfold_ics(text):
+    return re.sub(r"\r?\n[ \t]", "", text).splitlines()
+
+
+def ics_time(prop, value):
+    """DTSTART;TZID=America/Detroit:20270106T183000 -> Pacific datetime (naive), all_day flag."""
+    if "VALUE=DATE" in prop and "T" not in value:
+        return datetime.strptime(value[:8], "%Y%m%d"), True
+    tz = re.search(r"TZID=([^;:]+)", prop)
+    if value.endswith("Z"):
+        dt = datetime.strptime(value, "%Y%m%dT%H%M%SZ").replace(tzinfo=ZoneInfo("UTC"))
+    else:
+        dt = datetime.strptime(value[:15], "%Y%m%dT%H%M%S").replace(tzinfo=ZoneInfo(tz.group(1)) if tz else PT)
+    return dt.astimezone(PT).replace(tzinfo=None), False
+
+
+def ics_text(v):
+    return clean(v.replace("\\n", " ").replace("\\,", ",").replace("\\;", ";").replace("\\\\", "\\"))
+
+
+def livewhale(source, feed, skip_title=None):
+    out = []
+    for block in get(feed).text.split("BEGIN:VEVENT")[1:]:
+        props = {}
+        for line in unfold_ics(block.split("END:VEVENT")[0]):
+            if ":" in line:
+                k, v = line.split(":", 1)
+                props.setdefault(k.split(";")[0].upper(), (k, v))
+        if "DTSTART" not in props or "SUMMARY" not in props:
+            continue
+        title = ics_text(props["SUMMARY"][1])
+        if skip_title and skip_title.search(title):
+            continue
+        start, all_day = ics_time(*props["DTSTART"])
+        end = ics_time(*props["DTEND"])[0] if "DTEND" in props else None
+        if all_day and end:
+            end -= timedelta(days=1)  # iCal all-day ends the next morning
+        if not in_window(start):
+            continue
+        loc = ics_text(props.get("LOCATION", ("", ""))[1])
+        url = props.get("URL", ("", ""))[1].strip()
+        uid = re.search(r"-(\d+)@", props.get("UID", ("", ""))[1])
+        city = find_city(loc)
+        explicit = "webinar" if WEB_WORDS.search(f"{title} {loc}") and not city else ("in_person" if loc else None)
+        e = make(source, uid.group(1) if uid else f"{start:%Y%m%d}-{title[:40]}", title, start, end, all_day,
+                 guess_format(f"{title} {loc}", explicit), city,
+                 re.sub(r",?\s*(CA)?,?\s*\d{5}(-\d{4})?$", "", loc), url=url if url.startswith("https://") else "",
+                 category=ics_text(props.get("CATEGORIES", ("", ""))[1]))
+        if loc and not city and e["format"] != "webinar" and not re.search(r",\s*CA\b", loc):
+            e["region_hint"] = "wide"  # a listed place outside California
+        out.append(e)
+    return out
+
+
 STUDENT_NOISE = re.compile(
     r"exam|study break|no classes|holiday|reading period|classes (begin|end)|recess|office hours|"
+    r"info(rmation)? session|deadline|applications? open|MPRE|"
     r"commencement|orientation|registration|1L|2L|3L|admitted students|for students|student org|"
     r"yoga|meditation|wellness|rosh|yom kippur|diwali|eid |ramadan|hanukkah|christmas|kwanzaa|"
     r"passover|easter|juneteenth|thanksgiving|new year|alumni", re.I)
@@ -551,6 +609,8 @@ SOURCES = [
                     "Student Organizations", "Faculty Workshops", "Alumni", "Classes"))),
     ("uclawsf", "UC Law San Francisco", "school", "https://www.uclawsf.edu/events/",
      lambda: tribe("uclawsf", "https://www.uclawsf.edu", STUDENT_NOISE)),
+    ("scu", "Santa Clara Law", "school", "https://events.scu.edu/school-of-law",
+     lambda: livewhale("scu", "https://events.scu.edu/live/ical/events/group/School%20of%20Law/", STUDENT_NOISE)),
     ("cla", "California Lawyers Association", "bar", "https://calawyers.org/events/",
      lambda: tribe("cla", "https://calawyers.org")),
     ("abtl", "ABTL Northern California (business trial lawyers)", "trial",
@@ -576,7 +636,8 @@ SOURCES = [
 # An event with a Bay Area city always counts as Bay Area.
 REGION = {"abtlla": "socal", "abtloc": "socal", "abtlsd": "socal", "ascdc": "socal",
           "abtlsjv": "wide", "caoc": "wide", "cla": "wide", "abota": "wide", "calbar": "wide", "adcnc": "wide"}
-NOT_BAY = {"Sacramento", "Los Angeles", "San Diego"}
+NOT_BAY = {"Sacramento", "Los Angeles", "San Diego", "Fresno", "Washington", "New York", "Boston", "Chicago",
+           "Seattle", "Portland", "Las Vegas", "Denver", "Austin", "Phoenix", "La Jolla", "Honolulu"}
 
 WATCHED = ("title", "start", "end", "format", "city", "venue", "price")
 LABEL = {"title": "Title", "start": "Start time", "end": "End time", "format": "Format",
@@ -669,7 +730,13 @@ def main():
                 note = f"Could not be read this run. Showing its last good list ({len(kept)} events)."
         for e in found:
             e["host"], e["group"] = name, group
-            e["region"] = "bay" if e["city"] and e["city"] not in NOT_BAY else REGION.get(key, "bay")
+            hint = e.pop("region_hint", None)
+            if e["city"] in NOT_BAY:  # a listed city outside the Bay Area wins over the source's usual area
+                e["region"] = "socal" if e["city"] in ("Los Angeles", "San Diego", "La Jolla") else "wide"
+            elif e["city"]:
+                e["region"] = "bay"
+            else:
+                e["region"] = hint or REGION.get(key, "bay")
         events += found
         sources.append({"key": key, "name": name, "group": group, "url": url, "ok": ok,
                         "count": len(found), "note": note, "checked": stamp})
