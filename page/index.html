@@ -66,7 +66,8 @@ a.title:hover{text-decoration:underline}
 .tag.unk{border:1px dashed var(--muted);color:var(--muted)}
 .tag.new{background:var(--accent);color:#fff}
 .tag.upd{background:var(--warn-soft);color:var(--warn)}
-.tag.school{background:var(--school);color:#fff}
+.s-berkeley{--sc:#fdb515;--sct:#10162a}.s-stanford{--sc:#8c1515;--sct:#fff}.s-uclawsf{--sc:#00707a;--sct:#fff}.s-scu{--sc:#5b2386;--sct:#fff}
+.tag.school{background:var(--sc,var(--school));color:var(--sct,#fff)}
 .acts{display:flex;gap:6px;align-items:center}
 .btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:0 11px;height:36px;font-size:13.5px;font-weight:500;color:var(--ink);text-decoration:none;cursor:pointer;white-space:nowrap}
 .btn:hover{border-color:var(--accent);color:var(--accent)}
@@ -91,7 +92,8 @@ a.title:hover{text-decoration:underline}
 .cell .c{font-size:12px;font-weight:600;display:flex;align-items:center;gap:4px;min-height:14px}
 .cell .dot{width:7px;height:7px;border-radius:50%;background:var(--inperson);flex:none}
 .cell .dot.w{background:transparent;border:1.5px solid var(--muted)}
-.cell .sq{width:7px;height:7px;border-radius:2px;background:var(--school);flex:none}
+.cell .sq{width:7px;height:7px;border-radius:2px;background:var(--sc,var(--school));box-shadow:0 0 0 1px rgba(16,22,42,.25);flex:none}
+.cell .sqs{display:inline-flex;gap:2px;margin-left:2px}
 .cell.has{background:var(--soft);border-color:var(--line)}
 .cell.has .n{color:var(--ink);font-weight:600}
 .cell.today .n{color:var(--accent);font-weight:700}
@@ -101,7 +103,7 @@ a.title:hover{text-decoration:underline}
 .legend span{display:inline-flex;align-items:center;gap:6px}
 .legend .dot{width:8px;height:8px;border-radius:50%;background:var(--inperson)}
 .legend .dot.w{background:transparent;border:1.5px solid var(--muted)}
-.legend .sq{width:8px;height:8px;border-radius:2px;background:var(--school)}
+.legend .sq{width:8px;height:8px;border-radius:2px;background:var(--sc,var(--school));box-shadow:0 0 0 1px rgba(16,22,42,.25)}
 .day{display:flex;flex-direction:column;gap:12px;min-width:0}
 .dayhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
 .day .card{grid-template-columns:58px minmax(0,1fr)}
@@ -174,7 +176,10 @@ td.num{font-variant-numeric:tabular-nums;text-align:right}
       <div class="legend">
         <span><i class="dot"></i>Has an in-person event</span>
         <span><i class="dot w"></i>Online only</span>
-        <span><i class="sq"></i>Has a law school event</span>
+        <span><i class="sq s-berkeley"></i>Berkeley Law</span>
+        <span><i class="sq s-stanford"></i>Stanford Law</span>
+        <span><i class="sq s-uclawsf"></i>UC Law SF</span>
+        <span><i class="sq s-scu"></i>Santa Clara Law</span>
       </div>
     </div>
     <div class="day" id="day"></div>
@@ -203,6 +208,9 @@ var DOW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 var VIEWS=["calendar","events","liked","sources"];
 var GROUPS={bar:"Bar associations",trial:"Trial and defense lawyers",affinity:"Affinity bars",school:"Law schools",statebar:"State Bar"};
 var FMT={in_person:["In person","in"],webinar:["Online","web"],hybrid:["In person + online","hyb"],unknown:["Format not listed","unk"]};
+/* Each law school has its own colour (CSS .s-<source>) and a short name for its tag. */
+var SCHOOLS={berkeley:"Berkeley Law",stanford:"Stanford Law",uclawsf:"UC Law SF",scu:"Santa Clara Law"};
+function schoolTag(e){return el("span",{class:"tag school"+(SCHOOLS[e.source]?" s-"+e.source:""),text:SCHOOLS[e.source]||"Law school"});}
 var FORMATS=[["inperson","In person"],["online","Online"],["all","All formats"]];
 var REGIONS=[["bay","Bay Area"],["all","Everywhere"]];
 
@@ -292,7 +300,7 @@ function card(e,inDay){
   var host=e.host+(e.also&&e.also.length?" (also listed by "+e.also.join(", ")+")":"");
   var meta=(inDay?[host,place(e)]:[timeText(e),host,place(e)]).filter(Boolean).join("  ·  ");
   var tags=[el("span",{class:"tag "+f[1],text:f[0]})];
-  if(e.group==="school") tags.unshift(el("span",{class:"tag school",text:"Law school"}));
+  if(e.group==="school") tags.unshift(schoolTag(e));
   if(isNew(e)) tags.push(el("span",{class:"tag new",text:"New"}));
   if(isUpdated(e)) tags.push(el("span",{class:"tag upd",text:(e.change||"Details")+" changed",title:"Changed on "+e.changed_on}));
   var when;
@@ -341,13 +349,14 @@ function renderCal(){
   var by={};
   S.events.filter(matches).forEach(function(e){var k=e.start.slice(0,10);(by[k]=by[k]||[]).push(e);});
   for(d=1;d<=days;d++){(function(key){
-    var evs=by[key]||[],inp=evs.some(inPerson),sch=evs.some(function(e){return e.group==="school";});
+    var evs=by[key]||[],inp=evs.some(inPerson),sch=[];
+    evs.forEach(function(e){if(e.group==="school"&&sch.indexOf(e.source)<0) sch.push(e.source);});
     var out=key<gen||key>end;
     var c=el("button",{class:"cell"+(evs.length?" has":"")+(key===gen?" today":""),"aria-pressed":key===S.day?"true":"false",
-      "aria-label":longDate(key)+", "+plural(evs.length,"event")+(sch?", including a law school event":""),disabled:out&&!S.runs[key]?"disabled":null,
+      "aria-label":longDate(key)+", "+plural(evs.length,"event")+(sch.length?", including "+sch.map(function(k){return SCHOOLS[k]||"a law school";}).join(", "):""),disabled:out&&!S.runs[key]?"disabled":null,
       onclick:function(){S.day=key;renderCal();renderDay();}},[
       el("span",{class:"n",text:String(parts(key).d)}),
-      el("span",{class:"c"},evs.length?[el("i",{class:"dot"+(inp?"":" w")}),String(evs.length),sch?el("i",{class:"sq",title:"Includes a law school event"}):null]:[])
+      el("span",{class:"c"},evs.length?[el("i",{class:"dot"+(inp?"":" w")}),String(evs.length),sch.length?el("span",{class:"sqs"},sch.map(function(k){return el("i",{class:"sq"+(SCHOOLS[k]?" s-"+k:""),title:SCHOOLS[k]||"Law school"});})):null]:[])
     ]);
     grid.appendChild(c);
   })(dkey(y,mo,d));}

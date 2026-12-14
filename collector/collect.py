@@ -125,7 +125,8 @@ def in_window(dt):
 
 
 # ---------- The Events Calendar (WordPress) JSON ----------
-def tribe(source, base, skip_title=None, skip_cats=()):
+def tribe(source, base, skip_title=None, skip_cats=(), home_city=""):
+    """home_city: for a school, a room named with no city (e.g. "198 Auditorium") is on its own campus."""
     out, page = [], 1
     while page <= 8:
         r = get(f"{base}/wp-json/tribe/events/v1/events", params={
@@ -146,6 +147,8 @@ def tribe(source, base, skip_title=None, skip_cats=()):
             v = e.get("venue") if isinstance(e.get("venue"), dict) else {}
             vname, city = clean(v.get("venue")), clean(v.get("city"))
             text = f"{title} {vname}"
+            if home_city and vname and not city and not e.get("is_virtual") and not WEB_WORDS.search(text):
+                city = home_city
             explicit = None
             if e.get("is_virtual"):
                 explicit = "hybrid" if city else "webinar"
@@ -602,13 +605,13 @@ SOURCES = [
     ("queensbench", "Queen's Bench Bar Association", "affinity", "https://www.queensbench.org/Events", queensbench),
     ("calbar", "State Bar of California", "statebar", "https://calbar.primegov.com/public/portal", calbar),
     ("berkeley", "Berkeley Law", "school", "https://www.law.berkeley.edu/events/",
-     lambda: tribe("berkeley", "https://www.law.berkeley.edu", STUDENT_NOISE)),
+     lambda: tribe("berkeley", "https://www.law.berkeley.edu", STUDENT_NOISE, home_city="Berkeley")),
     ("stanford", "Stanford Law School", "school", "https://law.stanford.edu/events/",
      lambda: tribe("stanford", "https://law.stanford.edu", STUDENT_NOISE,
                    ("Social", "Academic Calendar", "Deadlines", "Religious Observances",
-                    "Student Organizations", "Faculty Workshops", "Alumni", "Classes"))),
+                    "Student Organizations", "Faculty Workshops", "Alumni", "Classes"), "Stanford")),
     ("uclawsf", "UC Law San Francisco", "school", "https://www.uclawsf.edu/events/",
-     lambda: tribe("uclawsf", "https://www.uclawsf.edu", STUDENT_NOISE)),
+     lambda: tribe("uclawsf", "https://www.uclawsf.edu", STUDENT_NOISE, home_city="San Francisco")),
     ("scu", "Santa Clara Law", "school", "https://events.scu.edu/school-of-law",
      lambda: livewhale("scu", "https://events.scu.edu/live/ical/events/group/School%20of%20Law/", STUDENT_NOISE)),
     ("cla", "California Lawyers Association", "bar", "https://calawyers.org/events/",
