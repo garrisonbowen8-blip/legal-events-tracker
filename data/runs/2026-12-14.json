@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-14T15:50",
+ "first_run": false,
+ "total": 225,
+ "new": [
+  "acba-19068",
+  "berkeley-784774",
+  "stanford-595741",
+  "cla-1298824",
+  "cla-1299700"
+ ],
+ "changed": [
+  "sftla-359185",
+  "berkeley-784558",
+  "uclawsf-148381",
+  "uclawsf-146534",
+  "uclawsf-146530",
+  "uclawsf-149533",
+  "uclawsf-148383"
+ ],
+ "gone": [
+  {
+   "id": "acba-18964",
+   "title": "Build It Where? The Legal and Environmental Challenges of Data Center Development",
+   "start": "2026-12-14T12:00"
+  }
+ ],
+ "sources_failed": []
+}

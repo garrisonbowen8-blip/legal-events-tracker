@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T20:28",
- "generated_utc": "2026-12-14T04:29:24Z",
+ "generated": "2026-12-14T15:50",
+ "generated_utc": "2026-12-14T23:51:25Z",
  "window_days": 90,
  "events": [
   {
@@ -22,29 +22,6 @@
    "region": "wide",
    "also": [],
    "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "acba-18964",
-   "source": "acba",
-   "title": "Build It Where? The Legal and Environmental Challenges of Data Center Development",
-   "start": "2026-12-14T12:00",
-   "end": "",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://members.acbanet.org/certifications/training/viewCourseOffering/18596",
-   "category": "",
-   "note": "Mon, Dec 14, 2026 · 12:00 pm · 1 MCLE credit · Virtual",
-   "host": "Alameda County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
    "baseline": true,
    "changed_on": "",
    "change": ""
@@ -408,7 +385,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.sftla.org/?pg=events&evAction=showDetail&eid=318000",
-   "category": "Other, Home Page",
+   "category": "Home Page, Other",
    "note": "",
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
@@ -1183,6 +1160,29 @@
    "change": ""
   },
   {
+   "id": "cla-1298824",
+   "source": "cla",
+   "title": "Solo Section – Dinner for a Dozen – January 2027",
+   "start": "2027-01-11T18:00",
+   "end": "2027-01-11T21:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://calawyers.org/event/solo-section-dinner-for-a-dozen-january-2027/",
+   "category": "Solo & Small Firm",
+   "note": "",
+   "host": "California Lawyers Association",
+   "group": "bar",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G271608B",
    "source": "basf",
    "title": "Guardrails and Gavels: Where Privacy Meets AI",
@@ -1302,7 +1302,7 @@
    "source": "sftla",
    "title": "Joint Employment Program",
    "start": "2027-01-13T11:00",
-   "end": "",
+   "end": "2027-01-13T12:00",
    "all_day": false,
    "format": "unknown",
    "city": "",
@@ -1317,8 +1317,8 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-14",
+   "change": "Changed: end time"
   },
   {
    "id": "acba-18965",
@@ -1415,29 +1415,6 @@
    "change": ""
   },
   {
-   "id": "acba-19063",
-   "source": "acba",
-   "title": "Packaging EPR – Lessons Learned and How to Prepare for What Lies Ahead",
-   "start": "2027-01-13T17:00",
-   "end": "",
-   "all_day": false,
-   "format": "unknown",
-   "city": "San Francisco",
-   "venue": "",
-   "price": "",
-   "url": "https://www.acbanet.org/calendar/",
-   "category": "",
-   "note": "Wed, Jan 13, 2027 · 5:00 pm · MCLE · One Bush Plaza Ste 900, San Francisco, CA 94104",
-   "host": "Alameda County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": false,
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "id": "acba-19065",
    "source": "acba",
    "title": "Packaging EPR – Lessons Learned and How to Prepare for What Lies Ahead",
@@ -1451,6 +1428,29 @@
    "url": "https://members.acbanet.org/certifications/training/viewCourseOffering/18604",
    "category": "",
    "note": "Wed, Jan 13, 2027 · 5:00 pm · MCLE",
+   "host": "Alameda County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-10",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "acba-19063",
+   "source": "acba",
+   "title": "Packaging EPR – Lessons Learned and How to Prepare for What Lies Ahead",
+   "start": "2027-01-13T17:00",
+   "end": "",
+   "all_day": false,
+   "format": "unknown",
+   "city": "San Francisco",
+   "venue": "",
+   "price": "",
+   "url": "https://www.acbanet.org/calendar/",
+   "category": "",
+   "note": "Wed, Jan 13, 2027 · 5:00 pm · MCLE · One Bush Plaza Ste 900, San Francisco, CA 94104",
    "host": "Alameda County Bar Association",
    "group": "bar",
    "region": "bay",
@@ -2782,6 +2782,29 @@
    "change": ""
   },
   {
+   "id": "berkeley-784774",
+   "source": "berkeley",
+   "title": "[LL.M.] OPT Presentation with Erin Skelly",
+   "start": "2027-01-27T13:00",
+   "end": "2027-01-27T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "105 Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/ll-m-opt-presentation-with-erin-skelly-2/",
+   "category": "",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "acctla-11949",
    "source": "acctla",
    "title": "45th Annual What’s New in Tort & Trial: 2026 in Review",
@@ -3073,7 +3096,7 @@
    "note": "",
    "host": "Berkeley Law",
    "group": "school",
-   "region": "bay",
+   "region": "wide",
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
@@ -3145,6 +3168,29 @@
    "region": "bay",
    "also": [],
    "first_seen": "2026-12-09",
+   "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "scu-521182",
+   "source": "scu",
+   "title": "Public Interest Networking Night",
+   "start": "2027-01-28T17:30",
+   "end": "2027-01-28T19:30",
+   "all_day": false,
+   "format": "in_person",
+   "city": "",
+   "venue": "Charney Hall - Grand Atrium",
+   "price": "",
+   "url": "https://events.scu.edu/school-of-law/event/521182-public-interest-networking-night",
+   "category": "School of Law",
+   "note": "",
+   "host": "Santa Clara Law",
+   "group": "school",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-14",
    "baseline": true,
    "changed_on": "",
    "change": ""
@@ -3363,8 +3409,8 @@
    "start": "2027-02-02T12:50",
    "end": "2027-02-02T14:00",
    "all_day": false,
-   "format": "unknown",
-   "city": "",
+   "format": "in_person",
+   "city": "Berkeley",
    "venue": "Law Building",
    "price": "",
    "url": "https://www.law.berkeley.edu/event/spring-slps-new-participant-legal-ethics-training/",
@@ -3376,8 +3422,8 @@
    "also": [],
    "first_seen": "2026-12-10",
    "baseline": false,
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-14",
+   "change": "Changed: format, city"
   },
   {
    "id": "queensbench-6922126",
@@ -3495,6 +3541,29 @@
    "change": ""
   },
   {
+   "id": "cla-1299700",
+   "source": "cla",
+   "title": "Free Webinar: Before You File: Tax-Saving Opportunities Every Attorney Should Know",
+   "start": "2027-02-03T12:00",
+   "end": "2027-02-03T13:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://calawyers.org/event/free-webinar-before-you-file-tax-saving-opportunities-every-attorney-should-know/",
+   "category": "California Lawyers Association",
+   "note": "",
+   "host": "California Lawyers Association",
+   "group": "bar",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G271613",
    "source": "basf",
    "title": "How to Complete Your Annual CTAPP Compliance Reporting",
@@ -3570,8 +3639,8 @@
    "start": "2027-02-04T08:00",
    "end": "2027-02-04T17:00",
    "all_day": false,
-   "format": "unknown",
-   "city": "",
+   "format": "in_person",
+   "city": "San Francisco",
    "venue": "198 Auditorium",
    "price": "",
    "url": "https://www.uclawsf.edu/event/housed-healthy-and-home-bringing-together-the-people-and-ideas-that-can-end-homelessness/",
@@ -3583,8 +3652,8 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-14",
+   "change": "Changed: format, city"
   },
   {
    "id": "acba-19056",
@@ -3656,6 +3725,29 @@
    "change": ""
   },
   {
+   "id": "scu-469808",
+   "source": "scu",
+   "title": "SCU-Stanford Conflict Resolution Panel",
+   "start": "2027-02-04T17:00",
+   "end": "2027-02-04T19:00",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://events.scu.edu/school-of-law/event/469808-scu-stanford-conflict-resolution-panel",
+   "category": "",
+   "note": "",
+   "host": "Santa Clara Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-14",
+   "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-X277215",
    "source": "basf",
    "title": "Mock Trial Competition Round 4",
@@ -3698,6 +3790,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "acba-19068",
+   "source": "acba",
+   "title": "ACBA Virtual Compliance Countdown 2026 Day Two",
+   "start": "2027-02-05T09:00",
+   "end": "",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://mcleday2.events.acbanet.org",
+   "category": "",
+   "note": "Fri, Feb 5, 2027 · 9:00 am · MCLE",
+   "host": "Alameda County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -3836,6 +3951,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "stanford-595741",
+   "source": "stanford",
+   "title": "Constitutional Converstion with Haley Proctor",
+   "start": "2027-02-08T17:00",
+   "end": "2027-02-08T18:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Stanford",
+   "venue": "@ SLS: Room 290",
+   "price": "",
+   "url": "https://law.stanford.edu/event/constitutional-converstion-with-haley-proctor/",
+   "category": "Programs & Centers, Speaker",
+   "note": "",
+   "host": "Stanford Law School",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -4099,8 +4237,8 @@
    "start": "2027-02-11T17:45",
    "end": "2027-02-11T20:00",
    "all_day": false,
-   "format": "unknown",
-   "city": "",
+   "format": "in_person",
+   "city": "San Francisco",
    "venue": "198 Auditorium",
    "price": "",
    "url": "https://www.uclawsf.edu/event/people-v-ebens-trial-reenactment-featuring-uc-law-sf-students-alum/",
@@ -4112,8 +4250,8 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-14",
+   "change": "Changed: format, city"
   },
   {
    "id": "uclawsf-146530",
@@ -4122,8 +4260,8 @@
    "start": "2027-02-12T09:00",
    "end": "2027-02-12T15:00",
    "all_day": false,
-   "format": "unknown",
-   "city": "",
+   "format": "in_person",
+   "city": "San Francisco",
    "venue": "198 Auditorium",
    "price": "",
    "url": "https://www.uclawsf.edu/event/the-continued-fight-for-racial-justice/",
@@ -4134,6 +4272,29 @@
    "region": "bay",
    "also": [],
    "first_seen": "2026-12-09",
+   "baseline": true,
+   "changed_on": "2026-12-14",
+   "change": "Changed: format, city"
+  },
+  {
+   "id": "scu-534839",
+   "source": "scu",
+   "title": "Launch Your Own Law Practice Workshop",
+   "start": "2027-02-13T10:00",
+   "end": "2027-02-13T16:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "",
+   "venue": "Charney Hall",
+   "price": "",
+   "url": "https://events.scu.edu/school-of-law/event/534839-launch-your-own-law-practice-workshop",
+   "category": "",
+   "note": "",
+   "host": "Santa Clara Law",
+   "group": "school",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-14",
    "baseline": true,
    "changed_on": "",
    "change": ""
@@ -4173,7 +4334,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.sftla.org/?pg=events&evAction=showDetail&eid=359071",
-   "category": "Home Page, Other",
+   "category": "Other, Home Page",
    "note": "",
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
@@ -4272,6 +4433,29 @@
    "region": "bay",
    "also": [],
    "first_seen": "2026-12-09",
+   "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "scu-509768",
+   "source": "scu",
+   "title": "Investor Protection Summit",
+   "start": "2027-02-19T00:00",
+   "end": "2027-02-19T00:00",
+   "all_day": true,
+   "format": "in_person",
+   "city": "",
+   "venue": "Charney Hall",
+   "price": "",
+   "url": "https://events.scu.edu/school-of-law/event/509768-investor-protection-summit",
+   "category": "School of Law",
+   "note": "",
+   "host": "Santa Clara Law",
+   "group": "school",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-14",
    "baseline": true,
    "changed_on": "",
    "change": ""
@@ -4548,6 +4732,29 @@
    "region": "wide",
    "also": [],
    "first_seen": "2026-12-10",
+   "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "scu-535152",
+   "source": "scu",
+   "title": "The 23rd Annual William A. Ingram American Inn of Court",
+   "start": "2027-02-24T17:00",
+   "end": "2027-02-24T18:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "",
+   "venue": "Charney Hall",
+   "price": "",
+   "url": "https://events.scu.edu/school-of-law/event/535152-the-23rd-annual-william-a-ingram-american-inn-of",
+   "category": "School of Law",
+   "note": "",
+   "host": "Santa Clara Law",
+   "group": "school",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-14",
    "baseline": true,
    "changed_on": "",
    "change": ""
@@ -4831,14 +5038,37 @@
    "change": ""
   },
   {
+   "id": "scu-521445",
+   "source": "scu",
+   "title": "2027 Internet Law Works in Progress",
+   "start": "2027-03-06T00:00",
+   "end": "2027-03-06T00:00",
+   "all_day": true,
+   "format": "in_person",
+   "city": "",
+   "venue": "Charney Hall",
+   "price": "",
+   "url": "https://events.scu.edu/school-of-law/event/521445-2027-internet-law-works-in-progress",
+   "category": "School of Law",
+   "note": "",
+   "host": "Santa Clara Law",
+   "group": "school",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-14",
+   "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "uclawsf-149533",
    "source": "uclawsf",
    "title": "Fundamentals of Mediation",
    "start": "2027-03-08T08:00",
    "end": "2027-03-12T18:00",
    "all_day": false,
-   "format": "unknown",
-   "city": "",
+   "format": "in_person",
+   "city": "San Francisco",
    "venue": "198-213",
    "price": "",
    "url": "https://www.uclawsf.edu/event/fundamentals-of-mediation-2/",
@@ -4850,8 +5080,8 @@
    "also": [],
    "first_seen": "2026-12-12",
    "baseline": false,
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-14",
+   "change": "Changed: format, city"
   },
   {
    "id": "basf-G271613R",
@@ -4952,8 +5182,8 @@
    "start": "2027-03-11T09:00",
    "end": "2027-03-11T17:00",
    "all_day": false,
-   "format": "unknown",
-   "city": "",
+   "format": "in_person",
+   "city": "San Francisco",
    "venue": "198 Auditorium",
    "price": "",
    "url": "https://www.uclawsf.edu/event/democratizing-and-decolonizing-psychedelic-assisted-therapies-expanding-access-and-preventing-biopiracy/",
@@ -4965,8 +5195,8 @@
    "also": [],
    "first_seen": "2026-12-11",
    "baseline": false,
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-14",
+   "change": "Changed: format, city"
   }
  ],
  "sources": [
@@ -4978,7 +5208,7 @@
    "ok": true,
    "count": 64,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "smcba",
@@ -4988,7 +5218,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "acba",
@@ -4998,7 +5228,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "cccba",
@@ -5008,7 +5238,7 @@
    "ok": true,
    "count": 11,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "marin",
@@ -5018,7 +5248,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "sftla",
@@ -5028,7 +5258,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "caoc",
@@ -5038,7 +5268,7 @@
    "ok": true,
    "count": 20,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "acctla",
@@ -5048,7 +5278,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "queensbench",
@@ -5058,7 +5288,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "calbar",
@@ -5068,7 +5298,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "berkeley",
@@ -5076,9 +5306,9 @@
    "group": "school",
    "url": "https://www.law.berkeley.edu/events/",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "stanford",
@@ -5086,9 +5316,9 @@
    "group": "school",
    "url": "https://law.stanford.edu/events/",
    "ok": true,
-   "count": 19,
+   "count": 20,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "uclawsf",
@@ -5098,7 +5328,17 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
+  },
+  {
+   "key": "scu",
+   "name": "Santa Clara Law",
+   "group": "school",
+   "url": "https://events.scu.edu/school-of-law",
+   "ok": true,
+   "count": 6,
+   "note": "",
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "cla",
@@ -5106,9 +5346,9 @@
    "group": "bar",
    "url": "https://calawyers.org/events/",
    "ok": true,
-   "count": 29,
+   "count": 31,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "abtl",
@@ -5118,7 +5358,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "abtlla",
@@ -5128,7 +5368,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "abtloc",
@@ -5138,7 +5378,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "abtlsd",
@@ -5148,7 +5388,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "abtlsjv",
@@ -5158,7 +5398,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "sfabota",
@@ -5168,7 +5408,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "abota",
@@ -5178,7 +5418,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "ascdc",
@@ -5188,7 +5428,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "adcnc",
@@ -5198,7 +5438,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-13T20:28"
+   "checked": "2026-12-14T15:50"
   },
   {
    "key": "sccba",
@@ -5241,6 +5481,17 @@
    "ok": false,
    "count": 0,
    "note": "No dated listing on the site. Open it by hand.",
+   "checked": "",
+   "covered": false
+  },
+  {
+   "key": "usflaw",
+   "name": "USF School of Law",
+   "group": "school",
+   "url": "https://www.usfca.edu/law/alumni/events",
+   "ok": false,
+   "count": 0,
+   "note": "No calendar feed; the page lists events by hand. Open it by hand.",
    "checked": "",
    "covered": false
   }
