@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-15",
+ "generated": "2026-12-15T02:53",
+ "first_run": false,
+ "total": 219,
+ "new": [],
+ "changed": [
+  "uclawsf-148381"
+ ],
+ "gone": [
+  {
+   "id": "abota-2027-01-20-2027-National-ABOTA-Annual-Meeting-Lea",
+   "title": "2027 National ABOTA Annual Meeting & Leadership Conference",
+   "start": "2027-01-20T00:00"
+  },
+  {
+   "id": "abota-2027-02-26-2027-Professional-Education-Program-in-J",
+   "title": "2027 Professional Education Program in Jamaica",
+   "start": "2027-02-26T00:00"
+  },
+  {
+   "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
+   "title": "From Clause to Courtroom: Drafting Choices and Litigation Risk in Entertainment Deals",
+   "start": "2027-01-06T00:00"
+  }
+ ],
+ "sources_failed": []
+}

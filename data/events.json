@@ -1,77 +1,8 @@
 {
- "generated": "2026-12-14T15:50",
- "generated_utc": "2026-12-14T23:51:25Z",
+ "generated": "2026-12-15T02:53",
+ "generated_utc": "2026-12-15T10:54:45Z",
  "window_days": 90,
  "events": [
-  {
-   "id": "cla-1298965",
-   "source": "cla",
-   "title": "New Lawyers Section Virtual Swearing-in Ceremony",
-   "start": "2026-12-14T04:00",
-   "end": "2026-12-14T16:30",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://calawyers.org/event/new-lawyers-section-virtual-swearing-in-ceremony/",
-   "category": "New Lawyers",
-   "note": "",
-   "host": "California Lawyers Association",
-   "group": "bar",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "berkeley-783087",
-   "source": "berkeley",
-   "title": "The Workforce and Economic Impacts of Scaling Nature-Based Solutions in California | Report Release Webinar",
-   "start": "2026-12-14T14:30",
-   "end": "2026-12-14T16:00",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "Webinar",
-   "price": "",
-   "url": "https://www.law.berkeley.edu/event/the-workforce-and-economic-impacts-of-scaling-nature-based-solutions-in-california-report-release-webinar/",
-   "category": "Center for Law, Energy & the Environment, Environmental & Energy",
-   "note": "",
-   "host": "Berkeley Law",
-   "group": "school",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "basf-G261628R",
-   "source": "basf",
-   "title": "AI Legal Tools: Promise and Pitfalls",
-   "start": "2026-12-14T15:30",
-   "end": "2026-12-14T16:30",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://portal.sfbar.org/event.aspx?EventKey=G261628R",
-   "category": "",
-   "note": "",
-   "host": "Bar Association of San Francisco",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
   {
    "id": "calbar-565",
    "source": "calbar",
@@ -762,29 +693,6 @@
    "region": "bay",
    "also": [],
    "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
-   "source": "abtloc",
-   "title": "From Clause to Courtroom: Drafting Choices and Litigation Risk in Entertainment Deals",
-   "start": "2027-01-06T00:00",
-   "end": "",
-   "all_day": true,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://abtl.org/orangecounty/events/from-clause-to-courtroom-drafting-choices-and-litigation-risk-in-entertainment-deals/",
-   "category": "",
-   "note": "",
-   "host": "ABTL Orange County",
-   "group": "trial",
-   "region": "socal",
-   "also": [],
-   "first_seen": "2026-12-10",
    "baseline": true,
    "changed_on": "",
    "change": ""
@@ -1849,29 +1757,6 @@
    "host": "California Lawyers Association",
    "group": "bar",
    "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "abota-2027-01-20-2027-National-ABOTA-Annual-Meeting-Lea",
-   "source": "abota",
-   "title": "2027 National ABOTA Annual Meeting & Leadership Conference",
-   "start": "2027-01-20T00:00",
-   "end": "2027-01-24T00:00",
-   "all_day": true,
-   "format": "in_person",
-   "city": "San Francisco",
-   "venue": "the Ritz-Carlton, San Francisco, 600 Stockton at California Street, San Francisco, California 94108, US",
-   "price": "",
-   "url": "https://www.abota.org/events/2027-national-abota-annual-meeting-leadership-conference/",
-   "category": "ABOTA National Board Meeting",
-   "note": "",
-   "host": "ABOTA national (American Board of Trial Advocates)",
-   "group": "trial",
-   "region": "bay",
    "also": [],
    "first_seen": "2026-12-10",
    "baseline": true,
@@ -3635,9 +3520,9 @@
   {
    "id": "uclawsf-148381",
    "source": "uclawsf",
-   "title": "Housed, Healthy, and Home: Bringing Together the People and Ideas That Can End Homelessness",
+   "title": "Health Starts at Home Conference",
    "start": "2027-02-04T08:00",
-   "end": "2027-02-04T17:00",
+   "end": "2027-02-04T16:00",
    "all_day": false,
    "format": "in_person",
    "city": "San Francisco",
@@ -3652,8 +3537,8 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
-   "changed_on": "2026-12-14",
-   "change": "Changed: format, city"
+   "changed_on": "2026-12-15",
+   "change": "Changed: title, end time"
   },
   {
    "id": "acba-19056",
@@ -4875,29 +4760,6 @@
    "change": ""
   },
   {
-   "id": "abota-2027-02-26-2027-Professional-Education-Program-in-J",
-   "source": "abota",
-   "title": "2027 Professional Education Program in Jamaica",
-   "start": "2027-02-26T00:00",
-   "end": "2027-02-28T00:00",
-   "all_day": true,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.abota.org/events/2027-professional-education-program-in-jamaica/",
-   "category": "International Issues",
-   "note": "",
-   "host": "ABOTA national (American Board of Trial Advocates)",
-   "group": "trial",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "id": "cccba-358000",
    "source": "cccba",
    "title": "Bridging the Gap 2027",
@@ -5206,9 +5068,9 @@
    "group": "bar",
    "url": "https://portal.sfbar.org/SFBAR/Events/Event_List/Shared_Content/Events/Events_Home_Page.aspx",
    "ok": true,
-   "count": 64,
+   "count": 63,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "smcba",
@@ -5218,7 +5080,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "acba",
@@ -5228,7 +5090,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "cccba",
@@ -5238,7 +5100,7 @@
    "ok": true,
    "count": 11,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "marin",
@@ -5248,7 +5110,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "sftla",
@@ -5258,7 +5120,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "caoc",
@@ -5268,7 +5130,7 @@
    "ok": true,
    "count": 20,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "acctla",
@@ -5278,7 +5140,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "queensbench",
@@ -5288,7 +5150,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "calbar",
@@ -5298,7 +5160,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "berkeley",
@@ -5306,9 +5168,9 @@
    "group": "school",
    "url": "https://www.law.berkeley.edu/events/",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "stanford",
@@ -5318,7 +5180,7 @@
    "ok": true,
    "count": 20,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "uclawsf",
@@ -5328,7 +5190,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "scu",
@@ -5338,7 +5200,7 @@
    "ok": true,
    "count": 6,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "cla",
@@ -5346,9 +5208,9 @@
    "group": "bar",
    "url": "https://calawyers.org/events/",
    "ok": true,
-   "count": 31,
+   "count": 30,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "abtl",
@@ -5358,7 +5220,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "abtlla",
@@ -5368,7 +5230,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "abtloc",
@@ -5376,9 +5238,9 @@
    "group": "trial",
    "url": "https://abtl.org/orangecounty/events/",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "abtlsd",
@@ -5388,7 +5250,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "abtlsjv",
@@ -5398,7 +5260,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "sfabota",
@@ -5408,7 +5270,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "abota",
@@ -5416,9 +5278,9 @@
    "group": "trial",
    "url": "https://www.abota.org/events/",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "ascdc",
@@ -5428,7 +5290,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "adcnc",
@@ -5438,7 +5300,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-14T15:50"
+   "checked": "2026-12-15T02:53"
   },
   {
    "key": "sccba",
