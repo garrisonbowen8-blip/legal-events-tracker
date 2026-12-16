@@ -1,9 +1,22 @@
 {
  "date": "2026-12-15",
- "generated": "2026-12-15T02:53",
+ "generated": "2026-12-15T22:39",
  "first_run": false,
- "total": 219,
- "new": [],
+ "total": 221,
+ "new": [
+  "sftla-359202",
+  "caoc-358365",
+  "berkeley-784883",
+  "berkeley-784814",
+  "berkeley-784888",
+  "berkeley-784819",
+  "berkeley-785074",
+  "scu-535536",
+  "cla-1299838",
+  "cla-1299849",
+  "cla-1299797",
+  "cla-1299770"
+ ],
  "changed": [
   "uclawsf-148381"
  ],
@@ -22,6 +35,61 @@
    "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
    "title": "From Clause to Courtroom: Drafting Choices and Litigation Risk in Entertainment Deals",
    "start": "2027-01-06T00:00"
+  },
+  {
+   "id": "smcba-356585",
+   "title": "Women Lawyers' Section - Holiday Judges’ Luncheon",
+   "start": "2026-12-15T12:00"
+  },
+  {
+   "id": "cccba-357875",
+   "title": "Family Law Section Holiday Party",
+   "start": "2026-12-15T17:30"
+  },
+  {
+   "id": "sftla-28960",
+   "title": "AI Tools, Work Product Privilege, and the AI-Assisted Expert",
+   "start": "2026-12-15T12:00"
+  },
+  {
+   "id": "caoc-319555",
+   "title": "CAOC Grassroots Committee Meeting",
+   "start": "2026-12-15T17:00"
+  },
+  {
+   "id": "caoc-359742",
+   "title": "Tort and Trial Seminar - 2027",
+   "start": "2027-01-27T14:45"
+  },
+  {
+   "id": "caoc-359767",
+   "title": "Tort and Trial Seminar - Central Valley 2027",
+   "start": "2027-01-27T14:45"
+  },
+  {
+   "id": "caoc-359769",
+   "title": "Tort and Trial Seminar - Inland Empire 2027",
+   "start": "2027-01-27T14:45"
+  },
+  {
+   "id": "caoc-359772",
+   "title": "Tort and Trial Seminar - San Joaquin County 2027",
+   "start": "2027-01-27T14:45"
+  },
+  {
+   "id": "caoc-359773",
+   "title": "Tort and Trial Seminar - San Mateo County 2027",
+   "start": "2027-01-27T14:45"
+  },
+  {
+   "id": "queensbench-6918097",
+   "title": "AFFILIATE EVENT: SMCBA Women Lawyers 50th Anniversary Holiday Luncheon",
+   "start": "2026-12-15T12:00"
+  },
+  {
+   "id": "ascdc-96-20261215",
+   "title": "Usual Suspects Seminar | Judicial and New Member Reception",
+   "start": "2026-12-15T14:30"
   }
  ],
  "sources_failed": []

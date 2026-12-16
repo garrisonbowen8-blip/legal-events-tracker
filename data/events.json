@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T02:53",
- "generated_utc": "2026-12-15T10:54:45Z",
+ "generated": "2026-12-15T22:39",
+ "generated_utc": "2026-12-16T06:40:51Z",
  "window_days": 90,
  "events": [
   {
@@ -50,54 +50,6 @@
    "change": ""
   },
   {
-   "id": "queensbench-6918097",
-   "source": "queensbench",
-   "title": "AFFILIATE EVENT: SMCBA Women Lawyers 50th Anniversary Holiday Luncheon",
-   "start": "2026-12-15T12:00",
-   "end": "",
-   "all_day": false,
-   "format": "in_person",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://queensbench.org/event-6918097",
-   "category": "",
-   "note": "Congratulations to our sister organization and fellow CWL Affiliate, SMCBA Women Lawyers, on celebrating its 50th anniversary! Join SMCBA Women Lawyers and JAMS",
-   "host": "Queen's Bench Bar Association",
-   "group": "affinity",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "sftla-28960",
-   "source": "sftla",
-   "title": "AI Tools, Work Product Privilege, and the AI-Assisted Expert",
-   "start": "2026-12-15T12:00",
-   "end": "2026-12-15T13:15",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.sftla.org/?pg=semwebCatalog&panel=showLive&seminarid=28960",
-   "category": "MCLE-Webinar",
-   "note": "",
-   "host": "San Francisco Trial Lawyers Association",
-   "group": "trial",
-   "region": "bay",
-   "also": [
-    "Consumer Attorneys of California"
-   ],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "id": "basf-G262805L",
    "source": "basf",
    "title": "Solo and Small Firm Roundtable Discussion",
@@ -112,98 +64,6 @@
    "category": "Solo and Small Firm Practitioners Section",
    "note": "",
    "host": "Bar Association of San Francisco",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "smcba-356585",
-   "source": "smcba",
-   "title": "Women Lawyers' Section - Holiday Judges’ Luncheon",
-   "start": "2026-12-15T12:00",
-   "end": "2026-12-15T13:30",
-   "all_day": false,
-   "format": "in_person",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.smcba.org/?pg=events&evAction=showDetail&eid=356585",
-   "category": "Networking & Non-MCLE Events",
-   "note": "In-Person Luncheon",
-   "host": "San Mateo County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "ascdc-96-20261215",
-   "source": "ascdc",
-   "title": "Usual Suspects Seminar | Judicial and New Member Reception",
-   "start": "2026-12-15T14:30",
-   "end": "2026-12-15T19:00",
-   "all_day": false,
-   "format": "in_person",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.ascdc.org/index.php?option=com_jevents&task=icalrepeat.detail&evid=96&Itemid=133&year=2026&month=12&day=15&title=usual-suspects-seminar--judicial-and-new-member-reception&uid=1b7073bc308e008092f4e9750648c01e",
-   "category": "ADC Events",
-   "note": "Southern California group. Location on the event page.",
-   "host": "Association of Southern California Defense Counsel",
-   "group": "trial",
-   "region": "socal",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "caoc-319555",
-   "source": "caoc",
-   "title": "CAOC Grassroots Committee Meeting",
-   "start": "2026-12-15T17:00",
-   "end": "2026-12-15T18:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.caoc.org/?pg=events&evAction=showDetail&eid=319555",
-   "category": "Meetings",
-   "note": "",
-   "host": "Consumer Attorneys of California",
-   "group": "trial",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "cccba-357875",
-   "source": "cccba",
-   "title": "Family Law Section Holiday Party",
-   "start": "2026-12-15T17:30",
-   "end": "2026-12-15T20:00",
-   "all_day": false,
-   "format": "in_person",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=357875",
-   "category": "Family Law Section",
-   "note": "",
-   "host": "Contra Costa County Bar Association",
    "group": "bar",
    "region": "bay",
    "also": [],
@@ -1438,6 +1298,52 @@
    "change": ""
   },
   {
+   "id": "scu-535536",
+   "source": "scu",
+   "title": "Annual First Gen Lunch With Dean Kaufman",
+   "start": "2027-01-14T12:00",
+   "end": "2027-01-14T13:30",
+   "all_day": false,
+   "format": "in_person",
+   "city": "",
+   "venue": "California Mission Room",
+   "price": "",
+   "url": "https://events.scu.edu/school-of-law/event/535536-annual-first-gen-lunch-with-dean-kaufman",
+   "category": "School of Law",
+   "note": "",
+   "host": "Santa Clara Law",
+   "group": "school",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "cla-1299838",
+   "source": "cla",
+   "title": "Free Webinar: Legislative Lens",
+   "start": "2027-01-14T12:00",
+   "end": "2027-01-14T13:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://calawyers.org/event/free-webinar-legislative-lens-10/",
+   "category": "Family Law",
+   "note": "",
+   "host": "California Lawyers Association",
+   "group": "bar",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G271624",
    "source": "basf",
    "title": "Intellectual Property Year-in-Review",
@@ -2251,6 +2157,29 @@
    "change": ""
   },
   {
+   "id": "cla-1299849",
+   "source": "cla",
+   "title": "Free Webinar: Mediation Advocacy for Real Estate Litigators",
+   "start": "2027-01-25T12:00",
+   "end": "2027-01-25T13:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://calawyers.org/event/free-webinar-mediation-advocacy-for-real-estate-litigators/",
+   "category": "Real Property Law",
+   "note": "",
+   "host": "California Lawyers Association",
+   "group": "bar",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G277022A",
    "source": "basf",
    "title": "Navigating Turbulence",
@@ -2479,6 +2408,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-784883",
+   "source": "berkeley",
+   "title": "[ASP] NextGen UBE Early Bar Study",
+   "start": "2027-01-26T13:00",
+   "end": "2027-01-26T14:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "Virtual (Zoom)",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/asp-nextgen-ube-early-bar-study/",
+   "category": "Academic Skills Program",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-15",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -2713,29 +2665,6 @@
    "change": ""
   },
   {
-   "id": "caoc-359742",
-   "source": "caoc",
-   "title": "Tort and Trial Seminar - 2027",
-   "start": "2027-01-27T14:45",
-   "end": "2027-01-27T18:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.caoc.org/?pg=events&evAction=showDetail&eid=359742",
-   "category": "CLE",
-   "note": "",
-   "host": "Consumer Attorneys of California",
-   "group": "trial",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "id": "caoc-359766",
    "source": "caoc",
    "title": "Tort and Trial Seminar - CAOC 2027",
@@ -2752,98 +2681,6 @@
    "host": "Consumer Attorneys of California",
    "group": "trial",
    "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "caoc-359767",
-   "source": "caoc",
-   "title": "Tort and Trial Seminar - Central Valley 2027",
-   "start": "2027-01-27T14:45",
-   "end": "2027-01-27T18:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.caoc.org/?pg=events&evAction=showDetail&eid=359767",
-   "category": "CLE",
-   "note": "",
-   "host": "Consumer Attorneys of California",
-   "group": "trial",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "caoc-359769",
-   "source": "caoc",
-   "title": "Tort and Trial Seminar - Inland Empire 2027",
-   "start": "2027-01-27T14:45",
-   "end": "2027-01-27T18:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.caoc.org/?pg=events&evAction=showDetail&eid=359769",
-   "category": "CLE",
-   "note": "",
-   "host": "Consumer Attorneys of California",
-   "group": "trial",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "caoc-359772",
-   "source": "caoc",
-   "title": "Tort and Trial Seminar - San Joaquin County 2027",
-   "start": "2027-01-27T14:45",
-   "end": "2027-01-27T18:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.caoc.org/?pg=events&evAction=showDetail&eid=359772",
-   "category": "CLE",
-   "note": "",
-   "host": "Consumer Attorneys of California",
-   "group": "trial",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "caoc-359773",
-   "source": "caoc",
-   "title": "Tort and Trial Seminar - San Mateo County 2027",
-   "start": "2027-01-27T14:45",
-   "end": "2027-01-27T18:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "San Mateo",
-   "venue": "",
-   "price": "",
-   "url": "https://www.caoc.org/?pg=events&evAction=showDetail&eid=359773",
-   "category": "CLE",
-   "note": "",
-   "host": "Consumer Attorneys of California",
-   "group": "trial",
-   "region": "bay",
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
@@ -3219,6 +3056,29 @@
    "change": ""
   },
   {
+   "id": "berkeley-784814",
+   "source": "berkeley",
+   "title": "[ASP] Rethinking Your Study Strategies",
+   "start": "2027-02-01T11:30",
+   "end": "2027-02-01T12:30",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "130 Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/asp-rethinking-your-study-strategies-2/",
+   "category": "Academic Skills Program",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G271620B",
    "source": "basf",
    "title": "Trial by Jury Series - Opening Statements",
@@ -3309,6 +3169,29 @@
    "baseline": false,
    "changed_on": "2026-12-14",
    "change": "Changed: format, city"
+  },
+  {
+   "id": "berkeley-784888",
+   "source": "berkeley",
+   "title": "[ASP] CA Bar & Legacy UBE Early Bar Study",
+   "start": "2027-02-02T13:00",
+   "end": "2027-02-02T14:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "Virtual (Zoom)",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/asp-ca-bar-legacy-ube-early-bar-study/",
+   "category": "Academic Skills Program",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
   },
   {
    "id": "queensbench-6922126",
@@ -3587,6 +3470,29 @@
    "change": ""
   },
   {
+   "id": "cla-1299797",
+   "source": "cla",
+   "title": "Webinar: Beyond the Numbers: The Tax Side of Employment Cases, From Demand Letter to Settlement",
+   "start": "2027-02-04T12:00",
+   "end": "2027-02-04T13:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://calawyers.org/event/webinar-beyond-the-numbers-the-tax-side-of-employment-cases-from-demand-letter-to-settlement/",
+   "category": "Labor and Employment Law",
+   "note": "",
+   "host": "California Lawyers Association",
+   "group": "bar",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "stanford-594089",
    "source": "stanford",
    "title": "AI Initiative Speaker Series – The Past and Future of Legal AI Benchmarking with Neel Guha, Columbia Law School",
@@ -3721,6 +3627,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-784819",
+   "source": "berkeley",
+   "title": "[ASP] Rethinking Your Study Strategies",
+   "start": "2027-02-05T11:30",
+   "end": "2027-02-05T12:30",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "170 Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/asp-rethinking-your-study-strategies-3/",
+   "category": "Academic Skills Program",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-15",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -3909,6 +3838,29 @@
    "change": ""
   },
   {
+   "id": "berkeley-785074",
+   "source": "berkeley",
+   "title": "Tax Filing 101",
+   "start": "2027-02-10T01:00",
+   "end": "2027-02-10T14:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "Virtual (Zoom)",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/tax-filing-101/",
+   "category": "",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "adcnc-310-20270210",
    "source": "adcnc",
    "title": "2027 Webinar Series: Strategic Leadership for Law Firm Sustainability",
@@ -3997,6 +3949,29 @@
    "also": [],
    "first_seen": "2026-12-10",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "cla-1299770",
+   "source": "cla",
+   "title": "Webinar: Navigating the New Rules on Statements of Decision",
+   "start": "2027-02-10T12:00",
+   "end": "2027-02-10T13:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://calawyers.org/event/webinar-navigating-the-new-rules-on-statements-of-decision/",
+   "category": "Litigation",
+   "note": "",
+   "host": "California Lawyers Association",
+   "group": "bar",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-15",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -4771,7 +4746,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=358000",
-   "category": "Barristers/Young Lawyers Section, MCLE",
+   "category": "MCLE, Barristers/Young Lawyers Section",
    "note": "Presented by the Barristers Section",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -4877,6 +4852,29 @@
    "change": ""
   },
   {
+   "id": "sftla-359202",
+   "source": "sftla",
+   "title": "BAWLN 2027 Annual Retreat",
+   "start": "2027-03-04T00:00",
+   "end": "2027-03-07T00:00",
+   "all_day": true,
+   "format": "unknown",
+   "city": "Napa",
+   "venue": "",
+   "price": "",
+   "url": "https://www.sftla.org/?pg=events&evAction=showDetail&eid=359202",
+   "category": "Home Page, Other",
+   "note": "Bay Area Women Lawyers' Network: Silverado Resort 1600 Atlas Peak Rd, Napa, CA 94558",
+   "host": "San Francisco Trial Lawyers Association",
+   "group": "trial",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G272203",
    "source": "basf",
    "title": "In-House Counsel Section Mixer",
@@ -4893,6 +4891,29 @@
    "host": "Bar Association of San Francisco",
    "group": "bar",
    "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "caoc-360139",
+   "source": "caoc",
+   "title": "NLD Board Meeting",
+   "start": "2027-03-05T12:00",
+   "end": "2027-03-05T13:00",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.caoc.org/?pg=events&evAction=showDetail&eid=360139",
+   "category": "Meetings",
+   "note": "",
+   "host": "Consumer Attorneys of California",
+   "group": "trial",
+   "region": "wide",
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
@@ -5059,6 +5080,29 @@
    "baseline": false,
    "changed_on": "2026-12-14",
    "change": "Changed: format, city"
+  },
+  {
+   "id": "caoc-358365",
+   "source": "caoc",
+   "title": "Sonoma Seminar 2027",
+   "start": "2027-03-12T00:00",
+   "end": "2027-03-13T00:00",
+   "all_day": true,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.caoc.org/?pg=events&evAction=showDetail&eid=358365",
+   "category": "CLE",
+   "note": "",
+   "host": "Consumer Attorneys of California",
+   "group": "trial",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
   }
  ],
  "sources": [
@@ -5070,7 +5114,7 @@
    "ok": true,
    "count": 63,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "smcba",
@@ -5078,9 +5122,9 @@
    "group": "bar",
    "url": "https://www.smcba.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "acba",
@@ -5090,7 +5134,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "cccba",
@@ -5098,9 +5142,9 @@
    "group": "bar",
    "url": "https://www.cccba.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "marin",
@@ -5110,7 +5154,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "sftla",
@@ -5120,7 +5164,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "caoc",
@@ -5128,9 +5172,9 @@
    "group": "trial",
    "url": "https://www.caoc.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 20,
+   "count": 15,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "acctla",
@@ -5140,7 +5184,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "queensbench",
@@ -5148,9 +5192,9 @@
    "group": "affinity",
    "url": "https://www.queensbench.org/Events",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "calbar",
@@ -5160,7 +5204,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "berkeley",
@@ -5168,9 +5212,9 @@
    "group": "school",
    "url": "https://www.law.berkeley.edu/events/",
    "ok": true,
-   "count": 6,
+   "count": 11,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "stanford",
@@ -5180,7 +5224,7 @@
    "ok": true,
    "count": 20,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "uclawsf",
@@ -5190,7 +5234,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "scu",
@@ -5198,9 +5242,9 @@
    "group": "school",
    "url": "https://events.scu.edu/school-of-law",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "cla",
@@ -5208,9 +5252,9 @@
    "group": "bar",
    "url": "https://calawyers.org/events/",
    "ok": true,
-   "count": 30,
+   "count": 34,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "abtl",
@@ -5220,7 +5264,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "abtlla",
@@ -5230,7 +5274,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "abtloc",
@@ -5240,7 +5284,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "abtlsd",
@@ -5250,7 +5294,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "abtlsjv",
@@ -5260,7 +5304,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "sfabota",
@@ -5270,7 +5314,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "abota",
@@ -5280,7 +5324,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "ascdc",
@@ -5288,9 +5332,9 @@
    "group": "trial",
    "url": "https://www.ascdc.org/calendar",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "adcnc",
@@ -5300,7 +5344,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-15T02:53"
+   "checked": "2026-12-15T22:39"
   },
   {
    "key": "sccba",

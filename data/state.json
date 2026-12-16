@@ -1033,7 +1033,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-15",
+   "gone_on": "2026-12-15"
   },
   "smcba-358953": {
    "first_seen": "2026-12-09",
@@ -1289,7 +1290,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-15",
+   "gone_on": "2026-12-15"
   },
   "cccba-360158": {
    "first_seen": "2026-12-09",
@@ -1515,7 +1517,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-15",
+   "gone_on": "2026-12-15"
   },
   "sftla-318000": {
    "first_seen": "2026-12-09",
@@ -1788,7 +1791,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-15",
+   "gone_on": "2026-12-15"
   },
   "caoc-353745": {
    "first_seen": "2026-12-09",
@@ -1848,7 +1852,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-15",
+   "gone_on": "2026-12-15"
   },
   "caoc-359766": {
    "first_seen": "2026-12-09",
@@ -1878,7 +1883,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-15",
+   "gone_on": "2026-12-15"
   },
   "caoc-359769": {
    "first_seen": "2026-12-09",
@@ -1893,7 +1899,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-15",
+   "gone_on": "2026-12-15"
   },
   "caoc-359772": {
    "first_seen": "2026-12-09",
@@ -1908,7 +1915,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-15",
+   "gone_on": "2026-12-15"
   },
   "caoc-359773": {
    "first_seen": "2026-12-09",
@@ -1923,7 +1931,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-15",
+   "gone_on": "2026-12-15"
   },
   "caoc-360138": {
    "first_seen": "2026-12-09",
@@ -1953,8 +1962,7 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-10",
-   "gone_on": "2026-12-10"
+   "last_seen": "2026-12-15"
   },
   "acctla-11053": {
    "first_seen": "2026-12-09",
@@ -2029,7 +2037,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-15",
+   "gone_on": "2026-12-15"
   },
   "queensbench-6775255": {
    "first_seen": "2026-12-09",
@@ -3193,7 +3202,8 @@
     "venue": "",
     "price": ""
    },
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-15",
+   "gone_on": "2026-12-15"
   },
   "ascdc-105-20270121": {
    "first_seen": "2026-12-10",
@@ -3737,6 +3747,186 @@
     "title": "Free Webinar: Before You File: Tax-Saving Opportunities Every Attorney Should Know",
     "start": "2027-02-03T12:00",
     "end": "2027-02-03T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-15"
+  },
+  "sftla-359202": {
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "fp": "b71c0254276b",
+   "snap": {
+    "title": "BAWLN 2027 Annual Retreat",
+    "start": "2027-03-04T00:00",
+    "end": "2027-03-07T00:00",
+    "format": "unknown",
+    "city": "Napa",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-15"
+  },
+  "caoc-358365": {
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "fp": "7c0cdf59334e",
+   "snap": {
+    "title": "Sonoma Seminar 2027",
+    "start": "2027-03-12T00:00",
+    "end": "2027-03-13T00:00",
+    "format": "unknown",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-15"
+  },
+  "berkeley-784883": {
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "fp": "d49514ef910d",
+   "snap": {
+    "title": "[ASP] NextGen UBE Early Bar Study",
+    "start": "2027-01-26T13:00",
+    "end": "2027-01-26T14:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "Virtual (Zoom)",
+    "price": ""
+   },
+   "last_seen": "2026-12-15"
+  },
+  "berkeley-784814": {
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "fp": "3f8df0a6fafe",
+   "snap": {
+    "title": "[ASP] Rethinking Your Study Strategies",
+    "start": "2027-02-01T11:30",
+    "end": "2027-02-01T12:30",
+    "format": "in_person",
+    "city": "Berkeley",
+    "venue": "130 Law Building",
+    "price": ""
+   },
+   "last_seen": "2026-12-15"
+  },
+  "berkeley-784888": {
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "fp": "a320c7e922e8",
+   "snap": {
+    "title": "[ASP] CA Bar & Legacy UBE Early Bar Study",
+    "start": "2027-02-02T13:00",
+    "end": "2027-02-02T14:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "Virtual (Zoom)",
+    "price": ""
+   },
+   "last_seen": "2026-12-15"
+  },
+  "berkeley-784819": {
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "fp": "188c5cc01795",
+   "snap": {
+    "title": "[ASP] Rethinking Your Study Strategies",
+    "start": "2027-02-05T11:30",
+    "end": "2027-02-05T12:30",
+    "format": "in_person",
+    "city": "Berkeley",
+    "venue": "170 Law Building",
+    "price": ""
+   },
+   "last_seen": "2026-12-15"
+  },
+  "berkeley-785074": {
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "fp": "fae6ad25004c",
+   "snap": {
+    "title": "Tax Filing 101",
+    "start": "2027-02-10T01:00",
+    "end": "2027-02-10T14:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "Virtual (Zoom)",
+    "price": ""
+   },
+   "last_seen": "2026-12-15"
+  },
+  "scu-535536": {
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "fp": "57498237a8ad",
+   "snap": {
+    "title": "Annual First Gen Lunch With Dean Kaufman",
+    "start": "2027-01-14T12:00",
+    "end": "2027-01-14T13:30",
+    "format": "in_person",
+    "city": "",
+    "venue": "California Mission Room",
+    "price": ""
+   },
+   "last_seen": "2026-12-15"
+  },
+  "cla-1299838": {
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "fp": "323bbf5da2e3",
+   "snap": {
+    "title": "Free Webinar: Legislative Lens",
+    "start": "2027-01-14T12:00",
+    "end": "2027-01-14T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-15"
+  },
+  "cla-1299849": {
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "fp": "cdf987bf11b1",
+   "snap": {
+    "title": "Free Webinar: Mediation Advocacy for Real Estate Litigators",
+    "start": "2027-01-25T12:00",
+    "end": "2027-01-25T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-15"
+  },
+  "cla-1299797": {
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "fp": "897b677d26aa",
+   "snap": {
+    "title": "Webinar: Beyond the Numbers: The Tax Side of Employment Cases, From Demand Letter to Settlement",
+    "start": "2027-02-04T12:00",
+    "end": "2027-02-04T13:00",
+    "format": "webinar",
+    "city": "",
+    "venue": "",
+    "price": ""
+   },
+   "last_seen": "2026-12-15"
+  },
+  "cla-1299770": {
+   "first_seen": "2026-12-15",
+   "baseline": false,
+   "fp": "f80a7dcf732b",
+   "snap": {
+    "title": "Webinar: Navigating the New Rules on Statements of Decision",
+    "start": "2027-02-10T12:00",
+    "end": "2027-02-10T13:00",
     "format": "webinar",
     "city": "",
     "venue": "",
