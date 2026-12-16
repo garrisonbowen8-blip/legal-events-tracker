@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-16T13:51",
+ "first_run": false,
+ "total": 227,
+ "new": [
+  "basf-G273501A",
+  "basf-G274101",
+  "sftla-29556",
+  "sftla-29557",
+  "sftla-29558",
+  "caoc-28957",
+  "caoc-29563",
+  "stanford-595903",
+  "scu-534284",
+  "cla-1298980"
+ ],
+ "changed": [],
+ "gone": [
+  {
+   "id": "sftla-359192",
+   "title": "Diversity Committee Game Night + Poker Tournament 2027",
+   "start": "2027-02-11T17:30"
+  },
+  {
+   "id": "sftla-359071",
+   "title": "War Room Wednesdays",
+   "start": "2027-02-17T12:00"
+  },
+  {
+   "id": "sftla-359202",
+   "title": "BAWLN 2027 Annual Retreat",
+   "start": "2027-03-04T00:00"
+  }
+ ],
+ "sources_failed": []
+}
