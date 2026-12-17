@@ -1,169 +1,8 @@
 {
- "generated": "2026-12-16T13:51",
- "generated_utc": "2026-12-16T21:52:18Z",
+ "generated": "2026-12-17T10:30",
+ "generated_utc": "2026-12-17T18:32:20Z",
  "window_days": 90,
  "events": [
-  {
-   "id": "cccba-360158",
-   "source": "cccba",
-   "title": "Bankruptcy Law Section Annual Meeting",
-   "start": "2026-12-16T12:00",
-   "end": "2026-12-16T13:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=360158",
-   "category": "Bankruptcy Law Section",
-   "note": "",
-   "host": "Contra Costa County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "caoc-353745",
-   "source": "caoc",
-   "title": "LSSG Lunch and Learn - December 2026",
-   "start": "2026-12-16T12:00",
-   "end": "2026-12-16T13:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.caoc.org/?pg=events&evAction=showDetail&eid=353745",
-   "category": "Special Events",
-   "note": "",
-   "host": "Consumer Attorneys of California",
-   "group": "trial",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "adcnc-304-20261216",
-   "source": "adcnc",
-   "title": "Useful Biomechanics Analyses in Transportation and Slip/Trip and Fall Cases",
-   "start": "2026-12-16T12:00",
-   "end": "2026-12-16T13:00",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.adcnc.org/index.php?option=com_jevents&task=icalrepeat.detail&evid=304&Itemid=132&year=2026&month=12&day=16&title=useful-biomechanics-analyses-in-transportation-and-sliptrip-and-fall-cases&uid=df2dc6af90e31a6f2805fb6f8f5d3f3e",
-   "category": "Webinars",
-   "note": "Location on the event page.",
-   "host": "Association of Defense Counsel of Northern California and Nevada",
-   "group": "trial",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "sftla-318000",
-   "source": "sftla",
-   "title": "War Room Wednesdays",
-   "start": "2026-12-16T12:00",
-   "end": "2026-12-16T13:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.sftla.org/?pg=events&evAction=showDetail&eid=318000",
-   "category": "Home Page, Other",
-   "note": "",
-   "host": "San Francisco Trial Lawyers Association",
-   "group": "trial",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "cla-1290969",
-   "source": "cla",
-   "title": "Webinar: David vs. Goliath: Adaptive Negotiation Tools for Solo/Small Firm Practitioners – Part 1",
-   "start": "2026-12-16T12:00",
-   "end": "2026-12-16T13:00",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://calawyers.org/event/webinar-david-vs-goliath-adaptive-negotiation-tools-for-solo-small-firm-practitioners-part-1/",
-   "category": "Solo & Small Firm",
-   "note": "",
-   "host": "California Lawyers Association",
-   "group": "bar",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "cla-1295806",
-   "source": "cla",
-   "title": "Webinar: Life Insurance is Living Insurance: How to Keep it Alive – No Beneficiaries Left Behind",
-   "start": "2026-12-16T12:00",
-   "end": "2026-12-16T13:00",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://calawyers.org/event/webinar-life-insurance-is-living-insurance-how-to-keep-it-alive-no-beneficiaries-left-behind/",
-   "category": "Trusts & Estates",
-   "note": "",
-   "host": "California Lawyers Association",
-   "group": "bar",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "cccba-357874",
-   "source": "cccba",
-   "title": "Solo & Small Firm Section Holiday Party",
-   "start": "2026-12-16T18:00",
-   "end": "2026-12-16T20:00",
-   "all_day": false,
-   "format": "in_person",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=357874",
-   "category": "Networking/Social, Solo Practice & Small Firm Section",
-   "note": "",
-   "host": "Contra Costa County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
   {
    "id": "smcba-358953",
    "source": "smcba",
@@ -970,6 +809,52 @@
    "also": [],
    "first_seen": "2026-12-10",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-785224",
+   "source": "berkeley",
+   "title": "Debevoise SF x BCLT Lunch Panel",
+   "start": "2027-01-12T13:00",
+   "end": "2027-01-12T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "100 Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/debevoise-sf-x-bclt-lunch-panel/",
+   "category": "Berkeley Center for Law and Technology",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-17",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-785165",
+   "source": "berkeley",
+   "title": "Moot Court General Body Meeting",
+   "start": "2027-01-12T13:00",
+   "end": "2027-01-12T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "140 Law Building (Moot Court Room)",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/moot-court-general-body-meeting/",
+   "category": "Advocacy Competitions Program",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-17",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -1890,7 +1775,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=357944",
-   "category": "Estate Planning & Probate Section, Featured, MCLE",
+   "category": "MCLE, Featured, Estate Planning & Probate Section",
    "note": "Presented by the Estate Planning and Probate Section",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -2076,7 +1961,7 @@
    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
    "price": "",
    "url": "https://portal.sfbar.org/event.aspx?EventKey=G273501A",
-   "category": "",
+   "category": "Paralegal Section",
    "note": "",
    "host": "Bar Association of San Francisco",
    "group": "bar",
@@ -2826,6 +2711,29 @@
    "change": ""
   },
   {
+   "id": "cccba-360868",
+   "source": "cccba",
+   "title": "Reviewing a Fiduciary Accounting: Pitfalls and Common Mistakes (Hybrid)",
+   "start": "2027-01-28T11:45",
+   "end": "2027-01-28T13:15",
+   "all_day": false,
+   "format": "hybrid",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=360868",
+   "category": "Taxation Section, MCLE",
+   "note": "Presented by the Tax Section",
+   "host": "Contra Costa County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-17",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G271627",
    "source": "basf",
    "title": "Legal Malpractice and Ethics - 2026 in Review",
@@ -2975,7 +2883,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=357948",
-   "category": "Networking/Social, Featured",
+   "category": "Featured, Networking/Social",
    "note": "",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -4160,6 +4068,29 @@
    "change": ""
   },
   {
+   "id": "sftla-359192",
+   "source": "sftla",
+   "title": "Diversity Committee Game Night + Poker Tournament 2027",
+   "start": "2027-02-11T17:30",
+   "end": "",
+   "all_day": false,
+   "format": "in_person",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.sftla.org/?pg=events&evAction=showDetail&eid=359192",
+   "category": "Cocktail Reception, Home Page",
+   "note": "",
+   "host": "San Francisco Trial Lawyers Association",
+   "group": "trial",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-09",
+   "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-X277217",
    "source": "basf",
    "title": "Mock Trial Competition Championship",
@@ -4884,7 +4815,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=358000",
-   "category": "MCLE, Barristers/Young Lawyers Section",
+   "category": "Barristers/Young Lawyers Section, MCLE",
    "note": "Presented by the Barristers Section",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -5252,7 +5183,7 @@
    "ok": true,
    "count": 63,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "smcba",
@@ -5262,7 +5193,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "acba",
@@ -5272,7 +5203,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "cccba",
@@ -5280,9 +5211,9 @@
    "group": "bar",
    "url": "https://www.cccba.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "marin",
@@ -5292,7 +5223,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "sftla",
@@ -5302,7 +5233,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "caoc",
@@ -5310,9 +5241,9 @@
    "group": "trial",
    "url": "https://www.caoc.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "acctla",
@@ -5322,7 +5253,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "queensbench",
@@ -5332,7 +5263,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "calbar",
@@ -5342,7 +5273,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "berkeley",
@@ -5350,9 +5281,9 @@
    "group": "school",
    "url": "https://www.law.berkeley.edu/events/",
    "ok": true,
-   "count": 11,
+   "count": 13,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "stanford",
@@ -5362,7 +5293,7 @@
    "ok": true,
    "count": 21,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "uclawsf",
@@ -5372,7 +5303,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "scu",
@@ -5382,17 +5313,17 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "cla",
    "name": "California Lawyers Association",
    "group": "bar",
    "url": "https://calawyers.org/events/",
-   "ok": true,
-   "count": 35,
-   "note": "",
-   "checked": "2026-12-16T13:51"
+   "ok": false,
+   "count": 33,
+   "note": "Could not be read this run. Showing its last good list (33 events).",
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "abtl",
@@ -5402,7 +5333,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "abtlla",
@@ -5412,7 +5343,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "abtloc",
@@ -5422,7 +5353,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "abtlsd",
@@ -5432,7 +5363,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "abtlsjv",
@@ -5442,7 +5373,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "sfabota",
@@ -5452,7 +5383,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "abota",
@@ -5462,7 +5393,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "ascdc",
@@ -5472,7 +5403,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "adcnc",
@@ -5480,9 +5411,9 @@
    "group": "trial",
    "url": "https://www.adcnc.org/calendar",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "note": "",
-   "checked": "2026-12-16T13:51"
+   "checked": "2026-12-17T10:30"
   },
   {
    "key": "sccba",
