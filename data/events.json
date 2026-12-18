@@ -1,217 +1,8 @@
 {
- "generated": "2026-12-17T10:30",
- "generated_utc": "2026-12-17T18:32:20Z",
+ "generated": "2026-12-18T10:13",
+ "generated_utc": "2026-12-18T18:14:50Z",
  "window_days": 90,
  "events": [
-  {
-   "id": "smcba-358953",
-   "source": "smcba",
-   "title": "Estate Planning & Probate Section: Updates from the bench with Judge Novak",
-   "start": "2026-12-17T11:50",
-   "end": "2026-12-17T13:15",
-   "all_day": false,
-   "format": "in_person",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.smcba.org/?pg=events&evAction=showDetail&eid=358953",
-   "category": "Section MCLE Events",
-   "note": "In- Person",
-   "host": "San Mateo County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "marin-740",
-   "source": "marin",
-   "title": "Fair Housing Law and Practice",
-   "start": "2026-12-17T12:00",
-   "end": "2026-12-17T13:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://marinbar.org/events/?type=event&id=740",
-   "category": "Real Property",
-   "note": "",
-   "host": "Marin County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "cla-1297729",
-   "source": "cla",
-   "title": "Free Webinar: What It Means To Do Business in California",
-   "start": "2026-12-17T12:00",
-   "end": "2026-12-17T13:00",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://calawyers.org/event/free-webinar-what-it-means-to-do-business-in-california/",
-   "category": "Taxation",
-   "note": "",
-   "host": "California Lawyers Association",
-   "group": "bar",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "cla-1298880",
-   "source": "cla",
-   "title": "Free Webinar: What’s Up With Us!",
-   "start": "2026-12-17T12:00",
-   "end": "2026-12-17T13:00",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://calawyers.org/event/free-webinar-whats-up-with-us-8/",
-   "category": "Real Property Law",
-   "note": "",
-   "host": "California Lawyers Association",
-   "group": "bar",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "sftla-29339",
-   "source": "sftla",
-   "title": "Medical Records and HIPAA in 2027",
-   "start": "2026-12-17T12:00",
-   "end": "2026-12-17T13:15",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.sftla.org/?pg=semwebCatalog&panel=showLive&seminarid=29339",
-   "category": "MCLE-Webinar",
-   "note": "What Plaintiff Attorneys Need to Know",
-   "host": "San Francisco Trial Lawyers Association",
-   "group": "trial",
-   "region": "bay",
-   "also": [
-    "Consumer Attorneys of California"
-   ],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "cla-1295696",
-   "source": "cla",
-   "title": "Webinar: 2026 Legislation: New Laws That Trust and Estate Practitioners Should Know",
-   "start": "2026-12-17T12:00",
-   "end": "2026-12-17T13:00",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://calawyers.org/event/webinar-2026-legislation-new-laws-that-trust-and-estate-practitioners-should-know/",
-   "category": "Trusts & Estates",
-   "note": "",
-   "host": "California Lawyers Association",
-   "group": "bar",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "calbar-567",
-   "source": "calbar",
-   "title": "Board of Trustees",
-   "start": "2026-12-17T14:00",
-   "end": "",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://calbar.primegov.com/public/portal",
-   "category": "Public meeting",
-   "note": "",
-   "host": "State Bar of California",
-   "group": "statebar",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "queensbench-6775255",
-   "source": "queensbench",
-   "title": "2026 Mentorship Committee Meeting",
-   "start": "2026-12-17T17:30",
-   "end": "",
-   "all_day": false,
-   "format": "hybrid",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://queensbench.org/event-6775255",
-   "category": "",
-   "note": "Visit the Mentorship Committee page to learn more about our committee! We meet on the third Thursday of each month via Zoom from 5:30 p.m. to 6:30 p.m. Upcoming",
-   "host": "Queen's Bench Bar Association",
-   "group": "affinity",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "smcba-356604",
-   "source": "smcba",
-   "title": "Barristers Section: LifeMoves Holiday Dinner",
-   "start": "2026-12-17T17:30",
-   "end": "2026-12-17T20:00",
-   "all_day": false,
-   "format": "in_person",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.smcba.org/?pg=events&evAction=showDetail&eid=356604",
-   "category": "Networking & Non-MCLE Events",
-   "note": "In-person",
-   "host": "San Mateo County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
   {
    "id": "calbar-528",
    "source": "calbar",
@@ -579,6 +370,29 @@
    "also": [],
    "first_seen": "2026-12-10",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "stanford-596023",
+   "source": "stanford",
+   "title": "Elements of Policy Analysis Bootcamp",
+   "start": "2027-01-09T09:00",
+   "end": "2027-01-09T16:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Stanford",
+   "venue": "@ SLS: Room 280A",
+   "price": "",
+   "url": "https://law.stanford.edu/event/elements-of-policy-analysis-bootcamp/",
+   "category": "Workshop",
+   "note": "",
+   "host": "Stanford Law School",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -1463,6 +1277,29 @@
    "change": ""
   },
   {
+   "id": "marin-744",
+   "source": "marin",
+   "title": "The Value Challenge",
+   "start": "2027-01-19T12:00",
+   "end": "2027-01-19T13:00",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://marinbar.org/events/?type=event&id=744",
+   "category": "Family Law",
+   "note": "What's It Really Worth? An Interactive Look at Art, Collectibles & Equitable Division in Divorce",
+   "host": "Marin County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "cla-1299212",
    "source": "cla",
    "title": "Webinar: Tap into Your Nervous System’s Hidden Off Switch – Skills for High-Performing Lawyers",
@@ -1881,6 +1718,29 @@
    "change": ""
   },
   {
+   "id": "stanford-596016",
+   "source": "stanford",
+   "title": "Policy Lab Workshop | Introduction to Administrative Law Research",
+   "start": "2027-01-21T12:45",
+   "end": "2027-01-21T14:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "Zoom (virtual location)",
+   "price": "",
+   "url": "https://law.stanford.edu/event/policy-lab-workshop-introduction-to-administrative-law-research-2/",
+   "category": "Workshop",
+   "note": "",
+   "host": "Stanford Law School",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "acctla-11421",
    "source": "acctla",
    "title": "56th Annual Judges’ Night Gala",
@@ -2228,6 +2088,52 @@
    "change": ""
   },
   {
+   "id": "cccba-360882",
+   "source": "cccba",
+   "title": "Bankruptcy Section CLE",
+   "start": "2027-01-26T12:00",
+   "end": "2027-01-26T13:15",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=360882",
+   "category": "MCLE, Bankruptcy Law Section",
+   "note": "",
+   "host": "Contra Costa County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "marin-745",
+   "source": "marin",
+   "title": "Business Tax Outlook 2027",
+   "start": "2027-01-26T12:00",
+   "end": "2027-01-26T13:00",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://marinbar.org/events/?type=event&id=745",
+   "category": "Tax Law",
+   "note": "Key Developments and Planning Considerations",
+   "host": "Marin County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "acba-18966",
    "source": "acba",
    "title": "Call Detail Records: Testing Timelines, Location Claims, and Witness Accounts",
@@ -2270,6 +2176,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "stanford-596018",
+   "source": "stanford",
+   "title": "Policy Lab Workshop | Designing Effective Research Surveys",
+   "start": "2027-01-26T12:45",
+   "end": "2027-01-26T14:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "Zoom (virtual location)",
+   "price": "",
+   "url": "https://law.stanford.edu/event/policy-lab-workshop-designing-effective-research-surveys/",
+   "category": "Workshop",
+   "note": "",
+   "host": "Stanford Law School",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -2339,6 +2268,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "cccba-360884",
+   "source": "cccba",
+   "title": "Northern California Legal Update",
+   "start": "2027-01-27T08:00",
+   "end": "2027-01-27T18:00",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=360884",
+   "category": "MCLE",
+   "note": "Presented by HR Executive Compliance Counsil",
+   "host": "Contra Costa County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -2642,6 +2594,29 @@
    "change": ""
   },
   {
+   "id": "basf-B277308",
+   "source": "basf",
+   "title": "Annual Barristers Club Leadership Orientation and Reception",
+   "start": "2027-01-27T17:00",
+   "end": "2027-01-27T19:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "San Francisco",
+   "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+   "price": "",
+   "url": "https://portal.sfbar.org/event.aspx?EventKey=B277308",
+   "category": "",
+   "note": "",
+   "host": "Bar Association of San Francisco",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G271614",
    "source": "basf",
    "title": "Annual Section Leadership Orientation Reception",
@@ -2780,6 +2755,29 @@
    "change": ""
   },
   {
+   "id": "stanford-596021",
+   "source": "stanford",
+   "title": "Policy Lab Workshop | Using AI in Law and Policy Research",
+   "start": "2027-01-28T12:45",
+   "end": "2027-01-28T14:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "Zoom (virtual location)",
+   "price": "",
+   "url": "https://law.stanford.edu/event/policy-lab-workshop-using-ai-in-law-and-policy-research-2/",
+   "category": "Workshop",
+   "note": "",
+   "host": "Stanford Law School",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-X277213",
    "source": "basf",
    "title": "Mock Trial Competition Round 2",
@@ -2891,6 +2889,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "stanford-596027",
+   "source": "stanford",
+   "title": "Policy Lab Workshop | Introduction to Systems Thinking",
+   "start": "2027-01-29T12:45",
+   "end": "2027-01-29T14:30",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Stanford",
+   "venue": "@ SLS: Room 14",
+   "price": "",
+   "url": "https://law.stanford.edu/event/policy-lab-workshop-introduction-to-systems-thinking-2/",
+   "category": "Workshop",
+   "note": "",
+   "host": "Stanford Law School",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -3792,6 +3813,29 @@
    "change": ""
   },
   {
+   "id": "basf-G277021",
+   "source": "basf",
+   "title": "BASF's Basketball League - Spring 2027",
+   "start": "2027-02-08T18:00",
+   "end": "2027-02-08T21:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "San Francisco",
+   "venue": "Hamilton Gym 1900 Geary Boulevard San Francisco",
+   "price": "",
+   "url": "https://portal.sfbar.org/event.aspx?EventKey=G277021",
+   "category": "",
+   "note": "",
+   "host": "Bar Association of San Francisco",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "cla-1294377",
    "source": "cla",
    "title": "Webinar: Recent Developments re Prop 65 Food Claims",
@@ -4183,8 +4227,31 @@
    "change": ""
   },
   {
-   "id": "caoc-28957",
-   "source": "caoc",
+   "id": "cccba-360907",
+   "source": "cccba",
+   "title": "Social Security Workshop: How Can You Potentially Maximize Your Social Security Benefits",
+   "start": "2027-02-13T11:00",
+   "end": "2027-02-13T13:00",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=360907",
+   "category": "Networking/Social",
+   "note": "",
+   "host": "Contra Costa County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "sftla-28957",
+   "source": "sftla",
    "title": "Litigating Lithium-ion Battery Damages Cases",
    "start": "2027-02-16T12:00",
    "end": "2027-02-16T13:15",
@@ -4193,14 +4260,16 @@
    "city": "",
    "venue": "",
    "price": "",
-   "url": "https://www.caoc.org/?pg=semwebCatalog&panel=showLive&seminarid=28957",
-   "category": "CLE",
+   "url": "https://www.sftla.org/?pg=semwebCatalog&panel=showLive&seminarid=28957",
+   "category": "MCLE-Webinar",
    "note": "",
-   "host": "Consumer Attorneys of California",
+   "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-16",
+   "region": "bay",
+   "also": [
+    "Consumer Attorneys of California"
+   ],
+   "first_seen": "2026-12-18",
    "baseline": false,
    "changed_on": "",
    "change": ""
@@ -4225,6 +4294,29 @@
    "also": [],
    "first_seen": "2026-12-10",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "stanford-596066",
+   "source": "stanford",
+   "title": "Clerking in the Capitol",
+   "start": "2027-02-17T12:45",
+   "end": "2027-02-17T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Stanford",
+   "venue": "@ SLS: Room 180",
+   "price": "",
+   "url": "https://law.stanford.edu/event/clerking-in-the-capitol/",
+   "category": "Lunchtime Speakers",
+   "note": "",
+   "host": "Stanford Law School",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -4827,6 +4919,29 @@
    "change": ""
   },
   {
+   "id": "stanford-596025",
+   "source": "stanford",
+   "title": "Policy Lab Workshop | Writing Policy Reports & Using AI for Drafts & Decks",
+   "start": "2027-02-26T12:45",
+   "end": "2027-02-26T14:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "Zoom (virtual location)",
+   "price": "",
+   "url": "https://law.stanford.edu/event/policy-lab-workshop-writing-policy-reports-using-ai-for-drafts-decks/",
+   "category": "Workshop",
+   "note": "",
+   "host": "Stanford Law School",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G271619A",
    "source": "basf",
    "title": "Legal Ethics Lessons Learned from Fictional Attorneys - 2026",
@@ -5172,6 +5287,29 @@
    "baseline": false,
    "changed_on": "",
    "change": ""
+  },
+  {
+   "id": "acctla-12062",
+   "source": "acctla",
+   "title": "“A Jug is Filled Drop by Drop” – Practicing Calm When Litigation Gets Toxic",
+   "start": "2027-03-18T12:00",
+   "end": "2027-03-18T13:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "Zoom",
+   "price": "",
+   "url": "https://acctla.org/event/a-jug-is-filled-drop-by-drop-practicing-calm-when-litigation-gets-toxic/",
+   "category": "MCLE",
+   "note": "",
+   "host": "Alameda-Contra Costa Trial Lawyers Association",
+   "group": "trial",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
   }
  ],
  "sources": [
@@ -5181,9 +5319,9 @@
    "group": "bar",
    "url": "https://portal.sfbar.org/SFBAR/Events/Event_List/Shared_Content/Events/Events_Home_Page.aspx",
    "ok": true,
-   "count": 63,
+   "count": 65,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "smcba",
@@ -5191,9 +5329,9 @@
    "group": "bar",
    "url": "https://www.smcba.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 3,
+   "count": 1,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "acba",
@@ -5203,7 +5341,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "cccba",
@@ -5211,9 +5349,9 @@
    "group": "bar",
    "url": "https://www.cccba.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 9,
+   "count": 12,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "marin",
@@ -5221,9 +5359,9 @@
    "group": "bar",
    "url": "https://marinbar.org/events/calendar/",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "sftla",
@@ -5233,7 +5371,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "caoc",
@@ -5241,9 +5379,9 @@
    "group": "trial",
    "url": "https://www.caoc.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "acctla",
@@ -5251,9 +5389,9 @@
    "group": "trial",
    "url": "https://acctla.org/events-mcle/",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "queensbench",
@@ -5261,9 +5399,9 @@
    "group": "affinity",
    "url": "https://www.queensbench.org/Events",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "calbar",
@@ -5271,9 +5409,9 @@
    "group": "statebar",
    "url": "https://calbar.primegov.com/public/portal",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "berkeley",
@@ -5283,7 +5421,7 @@
    "ok": true,
    "count": 13,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "stanford",
@@ -5291,9 +5429,9 @@
    "group": "school",
    "url": "https://law.stanford.edu/events/",
    "ok": true,
-   "count": 21,
+   "count": 28,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "uclawsf",
@@ -5303,7 +5441,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "scu",
@@ -5313,7 +5451,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "cla",
@@ -5321,9 +5459,9 @@
    "group": "bar",
    "url": "https://calawyers.org/events/",
    "ok": false,
-   "count": 33,
-   "note": "Could not be read this run. Showing its last good list (33 events).",
-   "checked": "2026-12-17T10:30"
+   "count": 30,
+   "note": "Could not be read this run. Showing its last good list (30 events).",
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "abtl",
@@ -5333,7 +5471,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "abtlla",
@@ -5343,7 +5481,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "abtloc",
@@ -5353,7 +5491,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "abtlsd",
@@ -5363,7 +5501,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "abtlsjv",
@@ -5373,7 +5511,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "sfabota",
@@ -5383,7 +5521,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "abota",
@@ -5393,7 +5531,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "ascdc",
@@ -5403,7 +5541,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "adcnc",
@@ -5413,7 +5551,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-17T10:30"
+   "checked": "2026-12-18T10:13"
   },
   {
    "key": "sccba",

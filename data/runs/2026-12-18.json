@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T10:13",
+ "first_run": false,
+ "total": 230,
+ "new": [
+  "basf-B277308",
+  "basf-G277021",
+  "cccba-360882",
+  "cccba-360884",
+  "cccba-360907",
+  "marin-744",
+  "marin-745",
+  "sftla-28957",
+  "acctla-12062",
+  "stanford-596023",
+  "stanford-596016",
+  "stanford-596018",
+  "stanford-596021",
+  "stanford-596027",
+  "stanford-596066",
+  "stanford-596025"
+ ],
+ "changed": [],
+ "gone": [
+  {
+   "id": "caoc-28957",
+   "title": "Litigating Lithium-ion Battery Damages Cases",
+   "start": "2027-02-16T12:00"
+  }
+ ],
+ "sources_failed": [
+  "California Lawyers Association"
+ ]
+}
