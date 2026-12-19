@@ -1,54 +1,8 @@
 {
- "generated": "2026-12-18T10:13",
- "generated_utc": "2026-12-18T18:14:50Z",
+ "generated": "2026-12-19T09:43",
+ "generated_utc": "2026-12-19T17:44:15Z",
  "window_days": 90,
  "events": [
-  {
-   "id": "calbar-528",
-   "source": "calbar",
-   "title": "California Board of Legal Specialization",
-   "start": "2026-12-18T10:00",
-   "end": "",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://calbar.primegov.com/public/portal",
-   "category": "Public meeting",
-   "note": "",
-   "host": "State Bar of California",
-   "group": "statebar",
-   "region": "wide",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "marin-742",
-   "source": "marin",
-   "title": "Under New Management—Congressman Jared Huffman on what the blue wave means for Congress, for the White House, and you.",
-   "start": "2026-12-18T12:00",
-   "end": "2026-12-18T13:00",
-   "all_day": false,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://marinbar.org/events/?type=event&id=742",
-   "category": "General",
-   "note": "General Membership Event",
-   "host": "Marin County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
   {
    "id": "basf-G267022L",
    "source": "basf",
@@ -1783,6 +1737,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "basf-B271440",
+   "source": "basf",
+   "title": "Barristers Litigation Section Happy Hour",
+   "start": "2027-01-21T17:30",
+   "end": "2027-01-21T19:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "San Francisco",
+   "venue": "Patriot House 2 Embarcadero Center 3rd Floor San Francisco",
+   "price": "",
+   "url": "https://portal.sfbar.org/event.aspx?EventKey=B271440",
+   "category": "",
+   "note": "",
+   "host": "Bar Association of San Francisco",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-19",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -3732,7 +3709,7 @@
    "venue": "",
    "price": "",
    "url": "https://calawyers.org/event/webinar-series-done-in-two-days-3/",
-   "category": "",
+   "category": "Workers' Compensation",
    "note": "",
    "host": "California Lawyers Association",
    "group": "bar",
@@ -4270,6 +4247,29 @@
     "Consumer Attorneys of California"
    ],
    "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "basf-G271617",
+   "source": "basf",
+   "title": "Managing Client Anxiety in Depositions",
+   "start": "2027-02-16T12:00",
+   "end": "2027-02-16T13:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://portal.sfbar.org/event.aspx?EventKey=G271617",
+   "category": "",
+   "note": "",
+   "host": "Bar Association of San Francisco",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-19",
    "baseline": false,
    "changed_on": "",
    "change": ""
@@ -5036,6 +5036,29 @@
    "change": ""
   },
   {
+   "id": "cla-1299841",
+   "source": "cla",
+   "title": "10th Annual Celebrating Women in Competition Law in California",
+   "start": "2027-03-04T17:00",
+   "end": "2027-03-04T20:00",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://calawyers.org/event/10th-annual-celebrating-women-in-competition-law-in-california/",
+   "category": "Antitrust and Consumer Protection Section",
+   "note": "",
+   "host": "California Lawyers Association",
+   "group": "bar",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-19",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G272203",
    "source": "basf",
    "title": "In-House Counsel Section Mixer",
@@ -5289,6 +5312,52 @@
    "change": ""
   },
   {
+   "id": "basf-G271601",
+   "source": "basf",
+   "title": "Warriors - Legal Professionals Night at Chase Center",
+   "start": "2027-03-16T16:45",
+   "end": "2027-03-16T21:30",
+   "all_day": false,
+   "format": "in_person",
+   "city": "San Francisco",
+   "venue": "Chase Center 1 Warrior Way San Francisco",
+   "price": "",
+   "url": "https://portal.sfbar.org/event.aspx?EventKey=G271601",
+   "category": "",
+   "note": "",
+   "host": "Bar Association of San Francisco",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-19",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "cla-1270415",
+   "source": "cla",
+   "title": "Second Annual Public Law Conference",
+   "start": "2027-03-17T00:00",
+   "end": "2027-03-19T23:59",
+   "all_day": true,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://calawyers.org/event/second-annual-public-law-conference/",
+   "category": "Conference, Public Law",
+   "note": "",
+   "host": "California Lawyers Association",
+   "group": "bar",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-19",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "acctla-12062",
    "source": "acctla",
    "title": "“A Jug is Filled Drop by Drop” – Practicing Calm When Litigation Gets Toxic",
@@ -5310,6 +5379,29 @@
    "baseline": false,
    "changed_on": "",
    "change": ""
+  },
+  {
+   "id": "cla-1291202",
+   "source": "cla",
+   "title": "25th Annual Student Negotiations Competition",
+   "start": "2027-03-19T01:00",
+   "end": "2027-03-19T23:59",
+   "all_day": true,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://calawyers.org/event/25th-annual-student-negotiations-competition/",
+   "category": "Environmental Law",
+   "note": "",
+   "host": "California Lawyers Association",
+   "group": "bar",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-19",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
   }
  ],
  "sources": [
@@ -5319,9 +5411,9 @@
    "group": "bar",
    "url": "https://portal.sfbar.org/SFBAR/Events/Event_List/Shared_Content/Events/Events_Home_Page.aspx",
    "ok": true,
-   "count": 65,
+   "count": 68,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "smcba",
@@ -5331,7 +5423,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "acba",
@@ -5341,7 +5433,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "cccba",
@@ -5351,7 +5443,7 @@
    "ok": true,
    "count": 12,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "marin",
@@ -5359,9 +5451,9 @@
    "group": "bar",
    "url": "https://marinbar.org/events/calendar/",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "sftla",
@@ -5371,7 +5463,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "caoc",
@@ -5381,7 +5473,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "acctla",
@@ -5391,7 +5483,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "queensbench",
@@ -5401,7 +5493,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "calbar",
@@ -5409,9 +5501,9 @@
    "group": "statebar",
    "url": "https://calbar.primegov.com/public/portal",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "berkeley",
@@ -5421,7 +5513,7 @@
    "ok": true,
    "count": 13,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "stanford",
@@ -5431,7 +5523,7 @@
    "ok": true,
    "count": 28,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "uclawsf",
@@ -5441,7 +5533,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "scu",
@@ -5451,17 +5543,17 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "cla",
    "name": "California Lawyers Association",
    "group": "bar",
    "url": "https://calawyers.org/events/",
-   "ok": false,
-   "count": 30,
-   "note": "Could not be read this run. Showing its last good list (30 events).",
-   "checked": "2026-12-18T10:13"
+   "ok": true,
+   "count": 33,
+   "note": "",
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "abtl",
@@ -5471,7 +5563,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "abtlla",
@@ -5481,7 +5573,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "abtloc",
@@ -5491,7 +5583,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "abtlsd",
@@ -5501,7 +5593,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "abtlsjv",
@@ -5511,7 +5603,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "sfabota",
@@ -5521,7 +5613,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "abota",
@@ -5531,7 +5623,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "ascdc",
@@ -5541,7 +5633,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "adcnc",
@@ -5551,7 +5643,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-18T10:13"
+   "checked": "2026-12-19T09:43"
   },
   {
    "key": "sccba",
