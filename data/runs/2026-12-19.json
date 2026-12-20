@@ -1,8 +1,8 @@
 {
  "date": "2026-12-19",
- "generated": "2026-12-19T16:41",
+ "generated": "2026-12-19T16:43",
  "first_run": false,
- "total": 234,
+ "total": 233,
  "new": [
   "basf-B271440",
   "basf-G271617",
@@ -12,6 +12,12 @@
   "cla-1291202"
  ],
  "changed": [],
- "gone": [],
+ "gone": [
+  {
+   "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
+   "title": "From Clause to Courtroom: Drafting Choices and Litigation Risk in Entertainment Deals",
+   "start": "2027-01-06T00:00"
+  }
+ ],
  "sources_failed": []
 }
