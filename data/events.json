@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T09:51",
- "generated_utc": "2026-12-20T17:52:03Z",
+ "generated": "2026-12-21T13:44",
+ "generated_utc": "2026-12-21T21:45:18Z",
  "window_days": 90,
  "events": [
   {
@@ -45,29 +45,6 @@
    "region": "bay",
    "also": [],
    "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
-   "source": "abtloc",
-   "title": "From Clause to Courtroom: Drafting Choices and Litigation Risk in Entertainment Deals",
-   "start": "2027-01-06T00:00",
-   "end": "",
-   "all_day": true,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://abtl.org/orangecounty/events/from-clause-to-courtroom-drafting-choices-and-litigation-risk-in-entertainment-deals/",
-   "category": "",
-   "note": "",
-   "host": "ABTL Orange County",
-   "group": "trial",
-   "region": "socal",
-   "also": [],
-   "first_seen": "2026-12-10",
    "baseline": true,
    "changed_on": "",
    "change": ""
@@ -740,6 +717,29 @@
    "also": [],
    "first_seen": "2026-12-10",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "cla-1300335",
+   "source": "cla",
+   "title": "Webinar: Important Rulings and Cases that Shaped Modern Estate Planning",
+   "start": "2027-01-13T12:00",
+   "end": "2027-01-13T13:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://calawyers.org/event/webinar-important-rulings-and-cases-that-shaped-modern-estate-planning/",
+   "category": "Trusts & Estates",
+   "note": "",
+   "host": "California Lawyers Association",
+   "group": "bar",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-21",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -1603,6 +1603,29 @@
    "change": ""
   },
   {
+   "id": "cla-1300339",
+   "source": "cla",
+   "title": "Free Webinar: What’s Up With Us!",
+   "start": "2027-01-21T12:00",
+   "end": "2027-01-21T13:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://calawyers.org/event/free-webinar-whats-up-with-us-9/",
+   "category": "Real Property Law",
+   "note": "",
+   "host": "California Lawyers Association",
+   "group": "bar",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-21",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G272201",
    "source": "basf",
    "title": "In-House Counsel Conference - 2027",
@@ -1690,6 +1713,29 @@
    "region": "bay",
    "also": [],
    "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-785789",
+   "source": "berkeley",
+   "title": "[CDO] Clerkships Kickoff – Introduction to OSCAR",
+   "start": "2027-01-21T12:50",
+   "end": "2027-01-21T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "Room 105",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/cdo-clerkships-kickoff-introduction-to-oscar-2/",
+   "category": "Career Development Office",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-21",
    "baseline": false,
    "changed_on": "",
    "change": ""
@@ -5413,7 +5459,7 @@
    "ok": true,
    "count": 68,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "smcba",
@@ -5423,7 +5469,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "acba",
@@ -5433,7 +5479,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "cccba",
@@ -5443,7 +5489,7 @@
    "ok": true,
    "count": 12,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "marin",
@@ -5453,7 +5499,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "sftla",
@@ -5463,7 +5509,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "caoc",
@@ -5473,7 +5519,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "acctla",
@@ -5483,7 +5529,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "queensbench",
@@ -5493,7 +5539,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "calbar",
@@ -5503,7 +5549,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "berkeley",
@@ -5511,9 +5557,9 @@
    "group": "school",
    "url": "https://www.law.berkeley.edu/events/",
    "ok": true,
-   "count": 13,
+   "count": 14,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "stanford",
@@ -5523,7 +5569,7 @@
    "ok": true,
    "count": 28,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "uclawsf",
@@ -5533,7 +5579,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "scu",
@@ -5543,7 +5589,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "cla",
@@ -5551,9 +5597,9 @@
    "group": "bar",
    "url": "https://calawyers.org/events/",
    "ok": true,
-   "count": 33,
+   "count": 35,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "abtl",
@@ -5563,7 +5609,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "abtlla",
@@ -5573,7 +5619,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "abtloc",
@@ -5581,9 +5627,9 @@
    "group": "trial",
    "url": "https://abtl.org/orangecounty/events/",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "abtlsd",
@@ -5593,7 +5639,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "abtlsjv",
@@ -5603,7 +5649,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "sfabota",
@@ -5613,7 +5659,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "abota",
@@ -5623,7 +5669,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "ascdc",
@@ -5633,7 +5679,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "adcnc",
@@ -5643,7 +5689,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-20T09:51"
+   "checked": "2026-12-21T13:44"
   },
   {
    "key": "sccba",
