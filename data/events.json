@@ -1,31 +1,8 @@
 {
- "generated": "2026-12-21T13:44",
- "generated_utc": "2026-12-21T21:45:18Z",
+ "generated": "2026-12-22T11:57",
+ "generated_utc": "2026-12-22T19:58:18Z",
  "window_days": 90,
  "events": [
-  {
-   "id": "basf-G267022L",
-   "source": "basf",
-   "title": "Custody Cases with Care: A Trauma-Informed Approach",
-   "start": "2026-12-21T12:00",
-   "end": "2026-12-21T13:15",
-   "all_day": false,
-   "format": "webinar",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://portal.sfbar.org/event.aspx?EventKey=G267022L",
-   "category": "",
-   "note": "",
-   "host": "Bar Association of San Francisco",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
   {
    "id": "cccba-359837",
    "source": "cccba",
@@ -45,6 +22,29 @@
    "region": "bay",
    "also": [],
    "first_seen": "2026-12-09",
+   "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
+   "source": "abtloc",
+   "title": "From Clause to Courtroom: Drafting Choices and Litigation Risk in Entertainment Deals",
+   "start": "2027-01-06T00:00",
+   "end": "",
+   "all_day": true,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://abtl.org/orangecounty/events/from-clause-to-courtroom-drafting-choices-and-litigation-risk-in-entertainment-deals/",
+   "category": "",
+   "note": "",
+   "host": "ABTL Orange County",
+   "group": "trial",
+   "region": "socal",
+   "also": [],
+   "first_seen": "2026-12-10",
    "baseline": true,
    "changed_on": "",
    "change": ""
@@ -744,6 +744,29 @@
    "change": ""
   },
   {
+   "id": "berkeley-785820",
+   "source": "berkeley",
+   "title": "[LL.M.] Pursuing Your Goals: How to Further Your Job Search During Your Second Semester",
+   "start": "2027-01-13T13:00",
+   "end": "2027-01-13T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "110 Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/ll-m-pursuing-your-goals-how-to-further-your-job-search-during-your-second-semester/",
+   "category": "Career Development Office, LL.M.",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-22",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-G272901",
    "source": "basf",
    "title": "Packaging EPR",
@@ -900,6 +923,29 @@
    "region": "wide",
    "also": [],
    "first_seen": "2026-12-15",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "smcba-361133",
+   "source": "smcba",
+   "title": "Family Law Section- Settlement Officer Training",
+   "start": "2027-01-14T12:00",
+   "end": "2027-01-14T13:30",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.smcba.org/?pg=events&evAction=showDetail&eid=361133",
+   "category": "Section MCLE Events",
+   "note": "Via Zoom",
+   "host": "San Mateo County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-22",
    "baseline": false,
    "changed_on": "",
    "change": ""
@@ -1720,7 +1766,7 @@
   {
    "id": "berkeley-785789",
    "source": "berkeley",
-   "title": "[CDO] Clerkships Kickoff – Introduction to OSCAR",
+   "title": "[CDO] Navigate: Clerkships Kickoff – Introduction to OSCAR",
    "start": "2027-01-21T12:50",
    "end": "2027-01-21T14:00",
    "all_day": false,
@@ -1737,8 +1783,8 @@
    "also": [],
    "first_seen": "2026-12-21",
    "baseline": false,
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-22",
+   "change": "Changed: title"
   },
   {
    "id": "acctla-11421",
@@ -2475,6 +2521,29 @@
    "also": [],
    "first_seen": "2026-12-10",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-10005699",
+   "source": "berkeley",
+   "title": "[LL.M.] Application Study Hall",
+   "start": "2027-01-27T13:00",
+   "end": "2027-01-27T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "10 Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/ll-m-application-study-hall/2027-01-27/",
+   "category": "Career Development Office, LL.M.",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-22",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -4321,6 +4390,29 @@
    "change": ""
   },
   {
+   "id": "marin-746",
+   "source": "marin",
+   "title": "QDRO",
+   "start": "2027-02-16T12:00",
+   "end": "2027-02-16T13:00",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://marinbar.org/events/?type=event&id=746",
+   "category": "Family Law",
+   "note": "Basics and Retirement Division Pitfalls",
+   "host": "Marin County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-22",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "adcnc-311-20270217",
    "source": "adcnc",
    "title": "2027 Webinar Series: Strategic Leadership for Law Firm Sustainability",
@@ -4362,6 +4454,29 @@
    "region": "bay",
    "also": [],
    "first_seen": "2026-12-18",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-10005705",
+   "source": "berkeley",
+   "title": "[LL.M.] Application Study Hall",
+   "start": "2027-02-17T13:00",
+   "end": "2027-02-17T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "10 Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/ll-m-application-study-hall/2027-02-17/",
+   "category": "Career Development Office, LL.M.",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-22",
    "baseline": false,
    "changed_on": "",
    "change": ""
@@ -4455,6 +4570,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "uclawsf-149716",
+   "source": "uclawsf",
+   "title": "Haiti Justice Partnership Annual Trivia Night",
+   "start": "2027-02-18T17:30",
+   "end": "2027-02-18T20:30",
+   "all_day": false,
+   "format": "in_person",
+   "city": "San Francisco",
+   "venue": "333-501",
+   "price": "",
+   "url": "https://www.uclawsf.edu/event/haiti-justice-partnership-annual-trivia-night/",
+   "category": "",
+   "note": "",
+   "host": "UC Law San Francisco",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-22",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -4754,6 +4892,29 @@
    "also": [],
    "first_seen": "2026-12-10",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-785834",
+   "source": "berkeley",
+   "title": "[LL.M.] Making the Ask",
+   "start": "2027-02-24T13:00",
+   "end": "2027-02-24T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "110 Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/ll-m-making-the-ask-2/",
+   "category": "Career Development Office, LL.M.",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-22",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -5404,6 +5565,29 @@
    "change": ""
   },
   {
+   "id": "berkeley-10005706",
+   "source": "berkeley",
+   "title": "[LL.M.] Application Study Hall",
+   "start": "2027-03-17T13:00",
+   "end": "2027-03-17T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "10 Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/ll-m-application-study-hall/2027-03-17/",
+   "category": "Career Development Office, LL.M.",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-22",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "acctla-12062",
    "source": "acctla",
    "title": "“A Jug is Filled Drop by Drop” – Practicing Calm When Litigation Gets Toxic",
@@ -5448,6 +5632,29 @@
    "baseline": false,
    "changed_on": "",
    "change": ""
+  },
+  {
+   "id": "basf-G270909B",
+   "source": "basf",
+   "title": "BASF's Family Law Executive Committee Meeting",
+   "start": "2027-03-22T17:00",
+   "end": "2027-03-22T18:00",
+   "all_day": false,
+   "format": "hybrid",
+   "city": "San Francisco",
+   "venue": "Unified Family Court Superior County of San Francisco 400 McAllister Street San Francisco",
+   "price": "",
+   "url": "https://portal.sfbar.org/event.aspx?EventKey=G270909B",
+   "category": "Family Law Section",
+   "note": "",
+   "host": "Bar Association of San Francisco",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-22",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
   }
  ],
  "sources": [
@@ -5459,7 +5666,7 @@
    "ok": true,
    "count": 68,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "smcba",
@@ -5467,9 +5674,9 @@
    "group": "bar",
    "url": "https://www.smcba.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "acba",
@@ -5479,7 +5686,7 @@
    "ok": true,
    "count": 16,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "cccba",
@@ -5489,7 +5696,7 @@
    "ok": true,
    "count": 12,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "marin",
@@ -5497,9 +5704,9 @@
    "group": "bar",
    "url": "https://marinbar.org/events/calendar/",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "sftla",
@@ -5509,7 +5716,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "caoc",
@@ -5519,7 +5726,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "acctla",
@@ -5529,7 +5736,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "queensbench",
@@ -5539,7 +5746,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "calbar",
@@ -5549,7 +5756,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "berkeley",
@@ -5557,9 +5764,9 @@
    "group": "school",
    "url": "https://www.law.berkeley.edu/events/",
    "ok": true,
-   "count": 14,
+   "count": 19,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "stanford",
@@ -5569,7 +5776,7 @@
    "ok": true,
    "count": 28,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "uclawsf",
@@ -5577,9 +5784,9 @@
    "group": "school",
    "url": "https://www.uclawsf.edu/events/",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "scu",
@@ -5589,7 +5796,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "cla",
@@ -5599,7 +5806,7 @@
    "ok": true,
    "count": 35,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "abtl",
@@ -5609,7 +5816,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "abtlla",
@@ -5619,7 +5826,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "abtloc",
@@ -5627,9 +5834,9 @@
    "group": "trial",
    "url": "https://abtl.org/orangecounty/events/",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "abtlsd",
@@ -5639,7 +5846,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "abtlsjv",
@@ -5649,7 +5856,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "sfabota",
@@ -5659,7 +5866,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "abota",
@@ -5669,7 +5876,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "ascdc",
@@ -5679,7 +5886,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "adcnc",
@@ -5689,7 +5896,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-21T13:44"
+   "checked": "2026-12-22T11:57"
   },
   {
    "key": "sccba",

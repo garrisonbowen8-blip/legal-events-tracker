@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-22",
+ "generated": "2026-12-22T11:57",
+ "first_run": false,
+ "total": 245,
+ "new": [
+  "basf-G270909B",
+  "smcba-361133",
+  "marin-746",
+  "berkeley-785820",
+  "berkeley-10005699",
+  "berkeley-10005705",
+  "berkeley-785834",
+  "berkeley-10005706",
+  "uclawsf-149716"
+ ],
+ "changed": [
+  "berkeley-785789"
+ ],
+ "gone": [],
+ "sources_failed": []
+}
