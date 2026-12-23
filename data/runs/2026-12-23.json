@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23T11:38",
+ "first_run": false,
+ "total": 245,
+ "new": [
+  "basf-G271616B"
+ ],
+ "changed": [],
+ "gone": [
+  {
+   "id": "acba-19063",
+   "title": "Packaging EPR – Lessons Learned and How to Prepare for What Lies Ahead",
+   "start": "2027-01-13T17:00"
+  }
+ ],
+ "sources_failed": []
+}

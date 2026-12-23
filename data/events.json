@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T11:57",
- "generated_utc": "2026-12-22T19:58:18Z",
+ "generated": "2026-12-23T11:38",
+ "generated_utc": "2026-12-23T19:39:37Z",
  "window_days": 90,
  "events": [
   {
@@ -803,29 +803,6 @@
    "url": "https://members.acbanet.org/certifications/training/viewCourseOffering/18604",
    "category": "",
    "note": "Wed, Jan 13, 2027 · 5:00 pm · MCLE",
-   "host": "Alameda County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": false,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "acba-19063",
-   "source": "acba",
-   "title": "Packaging EPR – Lessons Learned and How to Prepare for What Lies Ahead",
-   "start": "2027-01-13T17:00",
-   "end": "",
-   "all_day": false,
-   "format": "unknown",
-   "city": "San Francisco",
-   "venue": "",
-   "price": "",
-   "url": "https://www.acbanet.org/calendar/",
-   "category": "",
-   "note": "Wed, Jan 13, 2027 · 5:00 pm · MCLE · One Bush Plaza Ste 900, San Francisco, CA 94104",
    "host": "Alameda County Bar Association",
    "group": "bar",
    "region": "bay",
@@ -2467,7 +2444,7 @@
    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
    "price": "",
    "url": "https://portal.sfbar.org/event.aspx?EventKey=G270501A",
-   "category": "",
+   "category": "Estate Planning Probate and Trust Litigation Subsection, Estate Planning Probate and Trust Section",
    "note": "",
    "host": "Bar Association of San Francisco",
    "group": "bar",
@@ -4054,7 +4031,7 @@
    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
    "price": "",
    "url": "https://portal.sfbar.org/event.aspx?EventKey=G270501B",
-   "category": "",
+   "category": "Estate Planning Probate and Trust Litigation Subsection, Estate Planning Probate and Trust Section",
    "note": "",
    "host": "Bar Association of San Francisco",
    "group": "bar",
@@ -4838,7 +4815,7 @@
    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
    "price": "",
    "url": "https://portal.sfbar.org/event.aspx?EventKey=G270501C",
-   "category": "",
+   "category": "Estate Planning Probate and Trust Litigation Subsection, Estate Planning Probate and Trust Section",
    "note": "",
    "host": "Bar Association of San Francisco",
    "group": "bar",
@@ -5438,7 +5415,7 @@
    "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
    "price": "",
    "url": "https://portal.sfbar.org/event.aspx?EventKey=G270501D",
-   "category": "",
+   "category": "Estate Planning Probate and Trust Litigation Subsection, Estate Planning Probate and Trust Section",
    "note": "",
    "host": "Bar Association of San Francisco",
    "group": "bar",
@@ -5655,6 +5632,29 @@
    "baseline": false,
    "changed_on": "",
    "change": ""
+  },
+  {
+   "id": "basf-G271616B",
+   "source": "basf",
+   "title": "BASF’s Legal Ethics Committee Meeting",
+   "start": "2027-03-23T12:00",
+   "end": "2027-03-23T13:00",
+   "all_day": false,
+   "format": "hybrid",
+   "city": "San Francisco",
+   "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+   "price": "",
+   "url": "https://portal.sfbar.org/event.aspx?EventKey=G271616B",
+   "category": "Legal Ethics Committee",
+   "note": "",
+   "host": "Bar Association of San Francisco",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-23",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
   }
  ],
  "sources": [
@@ -5664,9 +5664,9 @@
    "group": "bar",
    "url": "https://portal.sfbar.org/SFBAR/Events/Event_List/Shared_Content/Events/Events_Home_Page.aspx",
    "ok": true,
-   "count": 68,
+   "count": 69,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "smcba",
@@ -5676,7 +5676,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "acba",
@@ -5684,9 +5684,9 @@
    "group": "bar",
    "url": "https://www.acbanet.org/calendar/",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "cccba",
@@ -5696,7 +5696,7 @@
    "ok": true,
    "count": 12,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "marin",
@@ -5706,7 +5706,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "sftla",
@@ -5716,7 +5716,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "caoc",
@@ -5726,7 +5726,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "acctla",
@@ -5736,7 +5736,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "queensbench",
@@ -5746,7 +5746,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "calbar",
@@ -5756,7 +5756,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "berkeley",
@@ -5766,7 +5766,7 @@
    "ok": true,
    "count": 19,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "stanford",
@@ -5776,7 +5776,7 @@
    "ok": true,
    "count": 28,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "uclawsf",
@@ -5786,7 +5786,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "scu",
@@ -5796,7 +5796,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "cla",
@@ -5806,7 +5806,7 @@
    "ok": true,
    "count": 35,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "abtl",
@@ -5816,7 +5816,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "abtlla",
@@ -5826,7 +5826,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "abtloc",
@@ -5836,7 +5836,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "abtlsd",
@@ -5846,7 +5846,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "abtlsjv",
@@ -5856,7 +5856,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "sfabota",
@@ -5866,7 +5866,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "abota",
@@ -5876,7 +5876,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "ascdc",
@@ -5886,7 +5886,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "adcnc",
@@ -5896,7 +5896,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-22T11:57"
+   "checked": "2026-12-23T11:38"
   },
   {
    "key": "sccba",
