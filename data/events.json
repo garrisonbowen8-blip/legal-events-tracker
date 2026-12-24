@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T11:38",
- "generated_utc": "2026-12-23T19:39:37Z",
+ "generated": "2026-12-24T11:35",
+ "generated_utc": "2026-12-24T19:36:38Z",
  "window_days": 90,
  "events": [
   {
@@ -554,6 +554,29 @@
    "also": [],
    "first_seen": "2026-12-10",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "acba-19097",
+   "source": "acba",
+   "title": "Temporary Judge Training",
+   "start": "2027-01-12T12:15",
+   "end": "",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://members.acbanet.org/certifications/training/viewCourseOffering/TEMPORARY-JUDGE-TRAINING-YOjNpm8KSYaQFPim4SqQOc74lmlYX0tf",
+   "category": "",
+   "note": "Tue, Jan 12, 2027 · 12:15 pm · MCLE · Virtual",
+   "host": "Alameda County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-24",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -1225,6 +1248,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-786116",
+   "source": "berkeley",
+   "title": "[LL.M.] Navigating the New Frontier: Legal Careers in AI, Hard Tech and Life Sciences",
+   "start": "2027-01-15T13:00",
+   "end": "2027-01-15T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "100 Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/ll-m-navigating-the-new-frontier-legal-careers-in-ai-hard-tech-and-life-sciences/",
+   "category": "Artificial Intelligence, Career Development Office, LL.M.",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-24",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -2935,6 +2981,29 @@
    "also": [],
    "first_seen": "2026-12-10",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "acba-19098",
+   "source": "acba",
+   "title": "2027 Gender Justice Summit: Conference on Gender Discrimination and Harassment Law",
+   "start": "2027-01-29T08:30",
+   "end": "",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://members.acbanet.org/certifications/training/viewCourseOffering/2027-GENDER-JUSTICE-SUMMIT-CONFERENCE-ON-GENDER-DISCRIMINATION-AND-HARASSMENT-LAW-2027-YKW9U3H6w1lA1U3xUJTUCm6e8SIXwhuX",
+   "category": "",
+   "note": "Fri, Jan 29, 2027 · 8:30 am · MCLE",
+   "host": "Alameda County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-24",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -5057,6 +5126,29 @@
    "change": ""
   },
   {
+   "id": "ascdc-106-20270225",
+   "source": "ascdc",
+   "title": "SAVE THE DATE - Attorney Competence Burnout and Impairment - Protecting Performance In Legal Practice",
+   "start": "2027-02-25T12:00",
+   "end": "2027-02-25T13:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.ascdc.org/index.php?option=com_jevents&task=icalrepeat.detail&evid=106&Itemid=133&year=2027&month=02&day=25&title=save-the-date-attorney-competence-burnout-and-impairment-protecting-performance-in-legal-practice&uid=bdd4e2edd0711d58d71fb983352bd4d4",
+   "category": "Webinars",
+   "note": "Southern California group. Location on the event page.",
+   "host": "Association of Southern California Defense Counsel",
+   "group": "trial",
+   "region": "socal",
+   "also": [],
+   "first_seen": "2026-12-24",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "abota-2027-02-26-2027-Professional-Education-Program-in-J",
    "source": "abota",
    "title": "2027 Professional Education Program in Jamaica",
@@ -5655,6 +5747,29 @@
    "baseline": false,
    "changed_on": "",
    "change": ""
+  },
+  {
+   "id": "basf-G270701",
+   "source": "basf",
+   "title": "Tax Perspectives: Supreme Court of California Symposium",
+   "start": "2027-03-24T12:00",
+   "end": "2027-03-24T15:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://portal.sfbar.org/event.aspx?EventKey=G270701",
+   "category": "Tax Section",
+   "note": "",
+   "host": "Bar Association of San Francisco",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-24",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
   }
  ],
  "sources": [
@@ -5664,9 +5779,9 @@
    "group": "bar",
    "url": "https://portal.sfbar.org/SFBAR/Events/Event_List/Shared_Content/Events/Events_Home_Page.aspx",
    "ok": true,
-   "count": 69,
+   "count": 70,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "smcba",
@@ -5676,7 +5791,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "acba",
@@ -5684,9 +5799,9 @@
    "group": "bar",
    "url": "https://www.acbanet.org/calendar/",
    "ok": true,
-   "count": 15,
+   "count": 17,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "cccba",
@@ -5696,7 +5811,7 @@
    "ok": true,
    "count": 12,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "marin",
@@ -5706,7 +5821,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "sftla",
@@ -5716,7 +5831,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "caoc",
@@ -5726,7 +5841,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "acctla",
@@ -5736,7 +5851,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "queensbench",
@@ -5746,7 +5861,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "calbar",
@@ -5756,7 +5871,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "berkeley",
@@ -5764,9 +5879,9 @@
    "group": "school",
    "url": "https://www.law.berkeley.edu/events/",
    "ok": true,
-   "count": 19,
+   "count": 20,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "stanford",
@@ -5776,7 +5891,7 @@
    "ok": true,
    "count": 28,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "uclawsf",
@@ -5786,7 +5901,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "scu",
@@ -5796,7 +5911,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "cla",
@@ -5806,7 +5921,7 @@
    "ok": true,
    "count": 35,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "abtl",
@@ -5816,7 +5931,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "abtlla",
@@ -5826,7 +5941,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "abtloc",
@@ -5836,7 +5951,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "abtlsd",
@@ -5846,7 +5961,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "abtlsjv",
@@ -5856,7 +5971,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "sfabota",
@@ -5866,7 +5981,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "abota",
@@ -5876,7 +5991,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "ascdc",
@@ -5884,9 +5999,9 @@
    "group": "trial",
    "url": "https://www.ascdc.org/calendar",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "adcnc",
@@ -5896,7 +6011,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-23T11:38"
+   "checked": "2026-12-24T11:35"
   },
   {
    "key": "sccba",

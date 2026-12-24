@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-24T11:35",
+ "first_run": false,
+ "total": 250,
+ "new": [
+  "basf-G270701",
+  "acba-19097",
+  "acba-19098",
+  "berkeley-786116",
+  "ascdc-106-20270225"
+ ],
+ "changed": [],
+ "gone": [],
+ "sources_failed": []
+}
