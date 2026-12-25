@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-25T11:22",
+ "first_run": false,
+ "total": 251,
+ "new": [
+  "basf-ADR272043",
+  "basf-G270503"
+ ],
+ "changed": [],
+ "gone": [],
+ "sources_failed": []
+}

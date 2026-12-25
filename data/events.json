@@ -1,31 +1,8 @@
 {
- "generated": "2026-12-24T11:35",
- "generated_utc": "2026-12-24T19:36:38Z",
+ "generated": "2026-12-25T11:22",
+ "generated_utc": "2026-12-25T19:23:50Z",
  "window_days": 90,
  "events": [
-  {
-   "id": "cccba-359837",
-   "source": "cccba",
-   "title": "*** CCCBA OFFICE CLOSED *** HAPPY HOLIDAYS ***",
-   "start": "2026-12-24T00:00",
-   "end": "2027-01-01T00:00",
-   "all_day": true,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=359837",
-   "category": "Featured",
-   "note": "",
-   "host": "Contra Costa County Bar Association",
-   "group": "bar",
-   "region": "bay",
-   "also": [],
-   "first_seen": "2026-12-09",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
   {
    "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
    "source": "abtloc",
@@ -5770,6 +5747,52 @@
    "baseline": false,
    "changed_on": "",
    "change": ""
+  },
+  {
+   "id": "basf-ADR272043",
+   "source": "basf",
+   "title": "Mastering the Art of Facilitation",
+   "start": "2027-03-25T09:00",
+   "end": "2027-03-25T17:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "San Francisco",
+   "venue": "BASF Offices 50 Fremont Street, Suite 1700 San Francisco",
+   "price": "",
+   "url": "https://portal.sfbar.org/event.aspx?EventKey=ADR272043",
+   "category": "",
+   "note": "",
+   "host": "Bar Association of San Francisco",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-25",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "basf-G270503",
+   "source": "basf",
+   "title": "Death Before Divorce",
+   "start": "2027-03-25T12:00",
+   "end": "2027-03-25T13:30",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://portal.sfbar.org/event.aspx?EventKey=G270503",
+   "category": "Estate Planning Probate and Trust Section",
+   "note": "",
+   "host": "Bar Association of San Francisco",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-25",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
   }
  ],
  "sources": [
@@ -5779,9 +5802,9 @@
    "group": "bar",
    "url": "https://portal.sfbar.org/SFBAR/Events/Event_List/Shared_Content/Events/Events_Home_Page.aspx",
    "ok": true,
-   "count": 70,
+   "count": 72,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "smcba",
@@ -5791,7 +5814,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "acba",
@@ -5801,7 +5824,7 @@
    "ok": true,
    "count": 17,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "cccba",
@@ -5809,9 +5832,9 @@
    "group": "bar",
    "url": "https://www.cccba.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 12,
+   "count": 11,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "marin",
@@ -5821,7 +5844,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "sftla",
@@ -5831,7 +5854,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "caoc",
@@ -5841,7 +5864,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "acctla",
@@ -5851,7 +5874,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "queensbench",
@@ -5861,7 +5884,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "calbar",
@@ -5871,7 +5894,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "berkeley",
@@ -5881,7 +5904,7 @@
    "ok": true,
    "count": 20,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "stanford",
@@ -5891,7 +5914,7 @@
    "ok": true,
    "count": 28,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "uclawsf",
@@ -5901,7 +5924,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "scu",
@@ -5911,7 +5934,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "cla",
@@ -5921,7 +5944,7 @@
    "ok": true,
    "count": 35,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "abtl",
@@ -5931,7 +5954,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "abtlla",
@@ -5941,7 +5964,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "abtloc",
@@ -5951,7 +5974,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "abtlsd",
@@ -5961,7 +5984,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "abtlsjv",
@@ -5971,7 +5994,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "sfabota",
@@ -5981,7 +6004,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "abota",
@@ -5991,7 +6014,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "ascdc",
@@ -6001,7 +6024,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "adcnc",
@@ -6011,7 +6034,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-24T11:35"
+   "checked": "2026-12-25T11:22"
   },
   {
    "key": "sccba",
