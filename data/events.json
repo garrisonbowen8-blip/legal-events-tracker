@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T11:22",
- "generated_utc": "2026-12-25T19:23:50Z",
+ "generated": "2026-12-26T10:13",
+ "generated_utc": "2026-12-26T18:15:00Z",
  "window_days": 90,
  "events": [
   {
@@ -5749,6 +5749,29 @@
    "change": ""
   },
   {
+   "id": "cla-1294756",
+   "source": "cla",
+   "title": "2027 Estate & Gift Tax Conference",
+   "start": "2027-03-25T00:00",
+   "end": "2027-03-26T23:59",
+   "all_day": true,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://calawyers.org/event/2027-estate-gift-tax-conference/",
+   "category": "Taxation, Trusts & Estates",
+   "note": "",
+   "host": "California Lawyers Association",
+   "group": "bar",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2026-12-26",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "basf-ADR272043",
    "source": "basf",
    "title": "Mastering the Art of Facilitation",
@@ -5804,7 +5827,7 @@
    "ok": true,
    "count": 72,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "smcba",
@@ -5814,7 +5837,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "acba",
@@ -5823,8 +5846,8 @@
    "url": "https://www.acbanet.org/calendar/",
    "ok": true,
    "count": 17,
-   "note": "",
-   "checked": "2026-12-25T11:22"
+   "note": "Could not be read this run (HTTPError: 502 Server Error: Bad Gateway for url: https://www.acbanet.org/calendar/)",
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "cccba",
@@ -5834,7 +5857,7 @@
    "ok": true,
    "count": 11,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "marin",
@@ -5844,7 +5867,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "sftla",
@@ -5854,7 +5877,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "caoc",
@@ -5864,7 +5887,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "acctla",
@@ -5874,7 +5897,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "queensbench",
@@ -5884,7 +5907,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "calbar",
@@ -5894,7 +5917,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "berkeley",
@@ -5904,7 +5927,7 @@
    "ok": true,
    "count": 20,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "stanford",
@@ -5914,7 +5937,7 @@
    "ok": true,
    "count": 28,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "uclawsf",
@@ -5924,7 +5947,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "scu",
@@ -5934,7 +5957,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "cla",
@@ -5942,9 +5965,9 @@
    "group": "bar",
    "url": "https://calawyers.org/events/",
    "ok": true,
-   "count": 35,
+   "count": 36,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "abtl",
@@ -5954,7 +5977,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "abtlla",
@@ -5964,7 +5987,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "abtloc",
@@ -5974,7 +5997,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "abtlsd",
@@ -5984,7 +6007,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "abtlsjv",
@@ -5994,7 +6017,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "sfabota",
@@ -6004,7 +6027,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "abota",
@@ -6014,7 +6037,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "ascdc",
@@ -6024,7 +6047,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "adcnc",
@@ -6034,7 +6057,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-25T11:22"
+   "checked": "2026-12-26T10:13"
   },
   {
    "key": "sccba",
