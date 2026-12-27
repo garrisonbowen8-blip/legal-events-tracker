@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T10:13",
- "generated_utc": "2026-12-26T18:15:00Z",
+ "generated": "2026-12-27T10:30",
+ "generated_utc": "2026-12-27T18:31:44Z",
  "window_days": 90,
  "events": [
   {
@@ -5827,7 +5827,7 @@
    "ok": true,
    "count": 72,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "smcba",
@@ -5837,7 +5837,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "acba",
@@ -5846,8 +5846,8 @@
    "url": "https://www.acbanet.org/calendar/",
    "ok": true,
    "count": 17,
-   "note": "Could not be read this run (HTTPError: 502 Server Error: Bad Gateway for url: https://www.acbanet.org/calendar/)",
-   "checked": "2026-12-26T10:13"
+   "note": "",
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "cccba",
@@ -5857,7 +5857,7 @@
    "ok": true,
    "count": 11,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "marin",
@@ -5867,7 +5867,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "sftla",
@@ -5877,7 +5877,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "caoc",
@@ -5887,7 +5887,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "acctla",
@@ -5897,7 +5897,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "queensbench",
@@ -5907,7 +5907,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "calbar",
@@ -5917,7 +5917,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "berkeley",
@@ -5927,7 +5927,7 @@
    "ok": true,
    "count": 20,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "stanford",
@@ -5937,7 +5937,7 @@
    "ok": true,
    "count": 28,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "uclawsf",
@@ -5947,7 +5947,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "scu",
@@ -5957,7 +5957,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "cla",
@@ -5967,7 +5967,7 @@
    "ok": true,
    "count": 36,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "abtl",
@@ -5977,7 +5977,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "abtlla",
@@ -5987,7 +5987,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "abtloc",
@@ -5997,7 +5997,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "abtlsd",
@@ -6007,7 +6007,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "abtlsjv",
@@ -6017,7 +6017,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "sfabota",
@@ -6027,7 +6027,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "abota",
@@ -6037,7 +6037,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "ascdc",
@@ -6047,7 +6047,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "adcnc",
@@ -6057,7 +6057,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-26T10:13"
+   "checked": "2026-12-27T10:30"
   },
   {
    "key": "sccba",
