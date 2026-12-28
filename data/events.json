@@ -1,31 +1,8 @@
 {
- "generated": "2026-12-27T10:30",
- "generated_utc": "2026-12-27T18:31:44Z",
+ "generated": "2026-12-28T15:26",
+ "generated_utc": "2026-12-28T23:27:05Z",
  "window_days": 90,
  "events": [
-  {
-   "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
-   "source": "abtloc",
-   "title": "From Clause to Courtroom: Drafting Choices and Litigation Risk in Entertainment Deals",
-   "start": "2027-01-06T00:00",
-   "end": "",
-   "all_day": true,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://abtl.org/orangecounty/events/from-clause-to-courtroom-drafting-choices-and-litigation-risk-in-entertainment-deals/",
-   "category": "",
-   "note": "",
-   "host": "ABTL Orange County",
-   "group": "trial",
-   "region": "socal",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
-   "changed_on": "",
-   "change": ""
-  },
   {
    "id": "basf-G271612",
    "source": "basf",
@@ -5450,6 +5427,29 @@
    "change": ""
   },
   {
+   "id": "berkeley-786292",
+   "source": "berkeley",
+   "title": "[CDO] Fundamentals of AI and the Practice of Law (Part 1)",
+   "start": "2027-03-09T12:50",
+   "end": "2027-03-09T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "Booth Auditorium",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/cdo-fundamentals-of-ai-and-the-practice-of-law-part-1/",
+   "category": "Career Development Office",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-28",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "adcnc-314-20270310",
    "source": "adcnc",
    "title": "2027 Webinar Series: Strategic Leadership for Law Firm Sustainability",
@@ -5560,6 +5560,29 @@
    "region": "bay",
    "also": [],
    "first_seen": "2026-12-16",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-786296",
+   "source": "berkeley",
+   "title": "[CDO] Fundamentals of AI and the Practice of Law (Part 2)",
+   "start": "2027-03-16T12:50",
+   "end": "2027-03-16T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "Booth Auditorium",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/cdo-fundamentals-of-ai-and-the-practice-of-law-part-2/",
+   "category": "Career Development Office",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-28",
    "baseline": false,
    "changed_on": "",
    "change": ""
@@ -5827,7 +5850,7 @@
    "ok": true,
    "count": 72,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "smcba",
@@ -5837,7 +5860,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "acba",
@@ -5847,7 +5870,7 @@
    "ok": true,
    "count": 17,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "cccba",
@@ -5857,7 +5880,7 @@
    "ok": true,
    "count": 11,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "marin",
@@ -5867,7 +5890,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "sftla",
@@ -5877,7 +5900,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "caoc",
@@ -5887,7 +5910,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "acctla",
@@ -5897,7 +5920,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "queensbench",
@@ -5907,7 +5930,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "calbar",
@@ -5917,7 +5940,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "berkeley",
@@ -5925,9 +5948,9 @@
    "group": "school",
    "url": "https://www.law.berkeley.edu/events/",
    "ok": true,
-   "count": 20,
+   "count": 22,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "stanford",
@@ -5937,7 +5960,7 @@
    "ok": true,
    "count": 28,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "uclawsf",
@@ -5947,7 +5970,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "scu",
@@ -5957,7 +5980,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "cla",
@@ -5967,7 +5990,7 @@
    "ok": true,
    "count": 36,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "abtl",
@@ -5977,7 +6000,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "abtlla",
@@ -5987,7 +6010,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "abtloc",
@@ -5995,9 +6018,9 @@
    "group": "trial",
    "url": "https://abtl.org/orangecounty/events/",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "abtlsd",
@@ -6007,7 +6030,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "abtlsjv",
@@ -6017,7 +6040,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "sfabota",
@@ -6027,7 +6050,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "abota",
@@ -6037,7 +6060,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "ascdc",
@@ -6047,7 +6070,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "adcnc",
@@ -6057,7 +6080,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-27T10:30"
+   "checked": "2026-12-28T15:26"
   },
   {
    "key": "sccba",

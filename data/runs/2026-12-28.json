@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28T15:26",
+ "first_run": false,
+ "total": 253,
+ "new": [
+  "berkeley-786292",
+  "berkeley-786296"
+ ],
+ "changed": [],
+ "gone": [
+  {
+   "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
+   "title": "From Clause to Courtroom: Drafting Choices and Litigation Risk in Entertainment Deals",
+   "start": "2027-01-06T00:00"
+  }
+ ],
+ "sources_failed": []
+}
