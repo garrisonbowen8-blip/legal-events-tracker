@@ -1,8 +1,31 @@
 {
- "generated": "2026-12-28T15:26",
- "generated_utc": "2026-12-28T23:27:05Z",
+ "generated": "2026-12-29T12:52",
+ "generated_utc": "2026-12-29T20:53:45Z",
  "window_days": 90,
  "events": [
+  {
+   "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
+   "source": "abtloc",
+   "title": "From Clause to Courtroom: Drafting Choices and Litigation Risk in Entertainment Deals",
+   "start": "2027-01-06T00:00",
+   "end": "",
+   "all_day": true,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://abtl.org/orangecounty/events/from-clause-to-courtroom-drafting-choices-and-litigation-risk-in-entertainment-deals/",
+   "category": "",
+   "note": "",
+   "host": "ABTL Orange County",
+   "group": "trial",
+   "region": "socal",
+   "also": [],
+   "first_seen": "2026-12-10",
+   "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
   {
    "id": "basf-G271612",
    "source": "basf",
@@ -2705,6 +2728,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "abtlla-20270128-A-Fireside-Chat-with-United-States-Supre",
+   "source": "abtlla",
+   "title": "A Fireside Chat with United States Supreme Court Justice Ketanji Brown Jackson",
+   "start": "2027-01-28T00:00",
+   "end": "",
+   "all_day": true,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://abtl.org/losangeles/events/a-fireside-chat-with-united-states-supreme-court-justice-ketanji-brown-jackson/",
+   "category": "",
+   "note": "",
+   "host": "ABTL Los Angeles",
+   "group": "trial",
+   "region": "socal",
+   "also": [],
+   "first_seen": "2026-12-29",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -5839,6 +5885,29 @@
    "baseline": false,
    "changed_on": "",
    "change": ""
+  },
+  {
+   "id": "basf-G277022C",
+   "source": "basf",
+   "title": "AI Legal Tools: Promise and Pitfalls",
+   "start": "2027-03-29T12:00",
+   "end": "2027-03-29T13:15",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://portal.sfbar.org/event.aspx?EventKey=G277022C",
+   "category": "",
+   "note": "",
+   "host": "Bar Association of San Francisco",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-29",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
   }
  ],
  "sources": [
@@ -5848,9 +5917,9 @@
    "group": "bar",
    "url": "https://portal.sfbar.org/SFBAR/Events/Event_List/Shared_Content/Events/Events_Home_Page.aspx",
    "ok": true,
-   "count": 72,
+   "count": 73,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "smcba",
@@ -5860,7 +5929,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "acba",
@@ -5870,7 +5939,7 @@
    "ok": true,
    "count": 17,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "cccba",
@@ -5880,7 +5949,7 @@
    "ok": true,
    "count": 11,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "marin",
@@ -5890,7 +5959,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "sftla",
@@ -5900,7 +5969,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "caoc",
@@ -5910,7 +5979,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "acctla",
@@ -5920,7 +5989,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "queensbench",
@@ -5930,7 +5999,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "calbar",
@@ -5940,7 +6009,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "berkeley",
@@ -5950,7 +6019,7 @@
    "ok": true,
    "count": 22,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "stanford",
@@ -5960,7 +6029,7 @@
    "ok": true,
    "count": 28,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "uclawsf",
@@ -5970,7 +6039,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "scu",
@@ -5980,7 +6049,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "cla",
@@ -5990,7 +6059,7 @@
    "ok": true,
    "count": 36,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "abtl",
@@ -6000,7 +6069,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "abtlla",
@@ -6008,9 +6077,9 @@
    "group": "trial",
    "url": "https://abtl.org/losangeles/events/",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "abtloc",
@@ -6018,9 +6087,9 @@
    "group": "trial",
    "url": "https://abtl.org/orangecounty/events/",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "abtlsd",
@@ -6030,7 +6099,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "abtlsjv",
@@ -6040,7 +6109,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "sfabota",
@@ -6050,7 +6119,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "abota",
@@ -6060,7 +6129,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "ascdc",
@@ -6070,7 +6139,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "adcnc",
@@ -6080,7 +6149,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-28T15:26"
+   "checked": "2026-12-29T12:52"
   },
   {
    "key": "sccba",
