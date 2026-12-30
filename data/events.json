@@ -1,8 +1,31 @@
 {
- "generated": "2026-12-29T12:52",
- "generated_utc": "2026-12-29T20:53:45Z",
+ "generated": "2026-12-30T12:19",
+ "generated_utc": "2026-12-30T20:20:09Z",
  "window_days": 90,
  "events": [
+  {
+   "id": "smcba-361309",
+   "source": "smcba",
+   "title": "The Barristers Section - Monthly Meeting",
+   "start": "2027-01-05T12:00",
+   "end": "2027-01-05T13:00",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.smcba.org/?pg=events&evAction=showDetail&eid=361309",
+   "category": "Networking & Non-MCLE Events",
+   "note": "January Meeting",
+   "host": "San Mateo County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-30",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
   {
    "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
    "source": "abtloc",
@@ -1620,6 +1643,29 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "smcba-361306",
+   "source": "smcba",
+   "title": "Estate Planning & Probate Section: The Three Wisemen: 2026 Update and View of 2027",
+   "start": "2027-01-21T11:45",
+   "end": "2027-01-21T13:30",
+   "all_day": false,
+   "format": "in_person",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.smcba.org/?pg=events&evAction=showDetail&eid=361306",
+   "category": "Section MCLE Events",
+   "note": "In- Person",
+   "host": "San Mateo County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-30",
+   "baseline": false,
    "changed_on": "",
    "change": ""
   },
@@ -4574,6 +4620,29 @@
    "change": ""
   },
   {
+   "id": "smcba-361307",
+   "source": "smcba",
+   "title": "Estate Planning Section: Heckerling Review",
+   "start": "2027-02-18T12:00",
+   "end": "2027-02-18T13:00",
+   "all_day": false,
+   "format": "webinar",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.smcba.org/?pg=events&evAction=showDetail&eid=361307",
+   "category": "Section MCLE Events",
+   "note": "Via Zoom",
+   "host": "San Mateo County Bar Association",
+   "group": "bar",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-30",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "stanford-594093",
    "source": "stanford",
    "title": "AI Initiative Speaker Series – Liability and the Use of AI in War with Beth George, Freshfields",
@@ -5919,7 +5988,7 @@
    "ok": true,
    "count": 73,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "smcba",
@@ -5927,9 +5996,9 @@
    "group": "bar",
    "url": "https://www.smcba.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 2,
+   "count": 5,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "acba",
@@ -5939,7 +6008,7 @@
    "ok": true,
    "count": 17,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "cccba",
@@ -5949,7 +6018,7 @@
    "ok": true,
    "count": 11,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "marin",
@@ -5959,7 +6028,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "sftla",
@@ -5969,7 +6038,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "caoc",
@@ -5979,7 +6048,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "acctla",
@@ -5989,7 +6058,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "queensbench",
@@ -5999,7 +6068,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "calbar",
@@ -6009,7 +6078,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "berkeley",
@@ -6019,7 +6088,7 @@
    "ok": true,
    "count": 22,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "stanford",
@@ -6029,7 +6098,7 @@
    "ok": true,
    "count": 28,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "uclawsf",
@@ -6039,7 +6108,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "scu",
@@ -6049,7 +6118,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "cla",
@@ -6059,7 +6128,7 @@
    "ok": true,
    "count": 36,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "abtl",
@@ -6069,7 +6138,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "abtlla",
@@ -6079,7 +6148,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "abtloc",
@@ -6089,7 +6158,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "abtlsd",
@@ -6099,7 +6168,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "abtlsjv",
@@ -6109,7 +6178,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "sfabota",
@@ -6119,7 +6188,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "abota",
@@ -6129,7 +6198,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "ascdc",
@@ -6139,7 +6208,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "adcnc",
@@ -6149,7 +6218,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-29T12:52"
+   "checked": "2026-12-30T12:19"
   },
   {
    "key": "sccba",

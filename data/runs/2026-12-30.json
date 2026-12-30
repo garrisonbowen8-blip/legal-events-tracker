@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T12:19",
+ "first_run": false,
+ "total": 259,
+ "new": [
+  "smcba-361309",
+  "smcba-361306",
+  "smcba-361307"
+ ],
+ "changed": [],
+ "gone": [],
+ "sources_failed": []
+}
