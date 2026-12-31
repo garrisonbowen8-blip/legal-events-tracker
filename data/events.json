@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T12:19",
- "generated_utc": "2026-12-30T20:20:09Z",
+ "generated": "2026-12-31T12:36",
+ "generated_utc": "2026-12-31T20:37:39Z",
  "window_days": 90,
  "events": [
   {
@@ -1194,7 +1194,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=357993",
-   "category": "Networking/Social, Featured, Barristers/Young Lawyers Section",
+   "category": "Networking/Social, Barristers/Young Lawyers Section, Featured",
    "note": "Presented by the Barristers Section",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -1589,7 +1589,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.sftla.org/?pg=events&evAction=showDetail&eid=359068",
-   "category": "Other, Home Page",
+   "category": "Home Page, Other",
    "note": "",
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
@@ -1635,7 +1635,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=357944",
-   "category": "MCLE, Featured, Estate Planning & Probate Section",
+   "category": "MCLE, Estate Planning & Probate Section, Featured",
    "note": "Presented by the Estate Planning and Probate Section",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -2858,7 +2858,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=360868",
-   "category": "Taxation Section, MCLE",
+   "category": "MCLE, Taxation Section",
    "note": "Presented by the Tax Section",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -2987,7 +2987,7 @@
   {
    "id": "sftla-359189",
    "source": "sftla",
-   "title": "Board Dinner Meeting",
+   "title": "Board of Directors Installation Dinner",
    "start": "2027-01-28T18:00",
    "end": "",
    "all_day": false,
@@ -3004,8 +3004,8 @@
    "also": [],
    "first_seen": "2026-12-09",
    "baseline": true,
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-31",
+   "change": "Changed: title"
   },
   {
    "id": "cla-1286424",
@@ -3065,7 +3065,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=357948",
-   "category": "Featured, Networking/Social",
+   "category": "Networking/Social, Featured",
    "note": "",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -3548,7 +3548,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.sftla.org/?pg=events&evAction=showDetail&eid=359187",
-   "category": "MCLE, Conference, Home Page",
+   "category": "Conference, MCLE, Home Page",
    "note": "",
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
@@ -5252,7 +5252,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=358000",
-   "category": "Barristers/Young Lawyers Section, MCLE",
+   "category": "MCLE, Barristers/Young Lawyers Section",
    "note": "Presented by the Barristers Section",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -5977,6 +5977,29 @@
    "baseline": false,
    "changed_on": "",
    "change": ""
+  },
+  {
+   "id": "berkeley-785845",
+   "source": "berkeley",
+   "title": "[LL.M.] Planning for Your Post-Grad Job Search",
+   "start": "2027-03-31T13:00",
+   "end": "2027-03-31T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "100 Law Building",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/ll-m-planning-for-your-post-grad-job-search-3/",
+   "category": "Career Development Office, LL.M.",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-31",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
   }
  ],
  "sources": [
@@ -5988,7 +6011,7 @@
    "ok": true,
    "count": 73,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "smcba",
@@ -5998,7 +6021,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "acba",
@@ -6008,7 +6031,7 @@
    "ok": true,
    "count": 17,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "cccba",
@@ -6018,7 +6041,7 @@
    "ok": true,
    "count": 11,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "marin",
@@ -6028,7 +6051,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "sftla",
@@ -6038,7 +6061,7 @@
    "ok": true,
    "count": 18,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "caoc",
@@ -6048,7 +6071,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "acctla",
@@ -6058,7 +6081,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "queensbench",
@@ -6068,7 +6091,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "calbar",
@@ -6078,7 +6101,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "berkeley",
@@ -6086,9 +6109,9 @@
    "group": "school",
    "url": "https://www.law.berkeley.edu/events/",
    "ok": true,
-   "count": 22,
+   "count": 23,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "stanford",
@@ -6098,7 +6121,7 @@
    "ok": true,
    "count": 28,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "uclawsf",
@@ -6108,7 +6131,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "scu",
@@ -6118,7 +6141,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "cla",
@@ -6128,7 +6151,7 @@
    "ok": true,
    "count": 36,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "abtl",
@@ -6138,7 +6161,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "abtlla",
@@ -6148,7 +6171,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "abtloc",
@@ -6158,7 +6181,7 @@
    "ok": true,
    "count": 1,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "abtlsd",
@@ -6168,7 +6191,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "abtlsjv",
@@ -6178,7 +6201,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "sfabota",
@@ -6188,7 +6211,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "abota",
@@ -6198,7 +6221,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "ascdc",
@@ -6208,7 +6231,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "adcnc",
@@ -6218,7 +6241,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-30T12:19"
+   "checked": "2026-12-31T12:36"
   },
   {
    "key": "sccba",
