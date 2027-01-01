@@ -1,0 +1,26 @@
+{
+ "date": "2027-01-01",
+ "generated": "2027-01-01T12:55",
+ "first_run": false,
+ "total": 263,
+ "new": [
+  "berkeley-785256",
+  "berkeley-786299",
+  "stanford-593111",
+  "abota-2027-04-01-2027-ABOTA-National-Women-s-Leadership-S"
+ ],
+ "changed": [],
+ "gone": [
+  {
+   "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
+   "title": "From Clause to Courtroom: Drafting Choices and Litigation Risk in Entertainment Deals",
+   "start": "2027-01-06T00:00"
+  },
+  {
+   "id": "abtlla-20270128-A-Fireside-Chat-with-United-States-Supre",
+   "title": "A Fireside Chat with United States Supreme Court Justice Ketanji Brown Jackson",
+   "start": "2027-01-28T00:00"
+  }
+ ],
+ "sources_failed": []
+}

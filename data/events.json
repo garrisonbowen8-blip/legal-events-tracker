@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T12:36",
- "generated_utc": "2026-12-31T20:37:39Z",
+ "generated": "2027-01-01T12:55",
+ "generated_utc": "2027-01-01T20:56:30Z",
  "window_days": 90,
  "events": [
   {
@@ -23,29 +23,6 @@
    "also": [],
    "first_seen": "2026-12-30",
    "baseline": false,
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "id": "abtloc-20270106-From-Clause-to-Courtroom-Drafting-Choic",
-   "source": "abtloc",
-   "title": "From Clause to Courtroom: Drafting Choices and Litigation Risk in Entertainment Deals",
-   "start": "2027-01-06T00:00",
-   "end": "",
-   "all_day": true,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://abtl.org/orangecounty/events/from-clause-to-courtroom-drafting-choices-and-litigation-risk-in-entertainment-deals/",
-   "category": "",
-   "note": "",
-   "host": "ABTL Orange County",
-   "group": "trial",
-   "region": "socal",
-   "also": [],
-   "first_seen": "2026-12-10",
-   "baseline": true,
    "changed_on": "",
    "change": ""
   },
@@ -1194,7 +1171,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=357993",
-   "category": "Networking/Social, Barristers/Young Lawyers Section, Featured",
+   "category": "Networking/Social, Featured, Barristers/Young Lawyers Section",
    "note": "Presented by the Barristers Section",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -1589,7 +1566,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.sftla.org/?pg=events&evAction=showDetail&eid=359068",
-   "category": "Home Page, Other",
+   "category": "Other, Home Page",
    "note": "",
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
@@ -1635,7 +1612,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=357944",
-   "category": "MCLE, Estate Planning & Probate Section, Featured",
+   "category": "MCLE, Featured, Estate Planning & Probate Section",
    "note": "Presented by the Estate Planning and Probate Section",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -2778,29 +2755,6 @@
    "change": ""
   },
   {
-   "id": "abtlla-20270128-A-Fireside-Chat-with-United-States-Supre",
-   "source": "abtlla",
-   "title": "A Fireside Chat with United States Supreme Court Justice Ketanji Brown Jackson",
-   "start": "2027-01-28T00:00",
-   "end": "",
-   "all_day": true,
-   "format": "unknown",
-   "city": "",
-   "venue": "",
-   "price": "",
-   "url": "https://abtl.org/losangeles/events/a-fireside-chat-with-united-states-supreme-court-justice-ketanji-brown-jackson/",
-   "category": "",
-   "note": "",
-   "host": "ABTL Los Angeles",
-   "group": "trial",
-   "region": "socal",
-   "also": [],
-   "first_seen": "2026-12-29",
-   "baseline": false,
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "id": "cla-1294961",
    "source": "cla",
    "title": "2027 Employment Law Practitioner Conference",
@@ -2858,7 +2812,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=360868",
-   "category": "MCLE, Taxation Section",
+   "category": "Taxation Section, MCLE",
    "note": "Presented by the Tax Section",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -3065,7 +3019,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=357948",
-   "category": "Networking/Social, Featured",
+   "category": "Featured, Networking/Social",
    "note": "",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -3548,7 +3502,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.sftla.org/?pg=events&evAction=showDetail&eid=359187",
-   "category": "Conference, MCLE, Home Page",
+   "category": "MCLE, Conference, Home Page",
    "note": "",
    "host": "San Francisco Trial Lawyers Association",
    "group": "trial",
@@ -4528,6 +4482,29 @@
    "change": ""
   },
   {
+   "id": "sftla-359071",
+   "source": "sftla",
+   "title": "War Room Wednesdays",
+   "start": "2027-02-17T12:00",
+   "end": "",
+   "all_day": false,
+   "format": "unknown",
+   "city": "",
+   "venue": "",
+   "price": "",
+   "url": "https://www.sftla.org/?pg=events&evAction=showDetail&eid=359071",
+   "category": "Other, Home Page",
+   "note": "",
+   "host": "San Francisco Trial Lawyers Association",
+   "group": "trial",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2026-12-11",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "id": "stanford-596066",
    "source": "stanford",
    "title": "Clerking in the Capitol",
@@ -5252,7 +5229,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.cccba.org/?pg=events&evAction=showDetail&eid=358000",
-   "category": "MCLE, Barristers/Young Lawyers Section",
+   "category": "Barristers/Young Lawyers Section, MCLE",
    "note": "Presented by the Barristers Section",
    "host": "Contra Costa County Bar Association",
    "group": "bar",
@@ -6000,6 +5977,98 @@
    "baseline": false,
    "changed_on": "",
    "change": ""
+  },
+  {
+   "id": "abota-2027-04-01-2027-ABOTA-National-Women-s-Leadership-S",
+   "source": "abota",
+   "title": "2027 ABOTA National Women’s Leadership Summit",
+   "start": "2027-04-01T00:00",
+   "end": "2027-04-04T00:00",
+   "all_day": true,
+   "format": "in_person",
+   "city": "",
+   "venue": "the Arizona Biltmore Hotel, 2400 E. Missouri Avenue, Phoenix, Arizona 85016, US",
+   "price": "",
+   "url": "https://www.abota.org/events/2027-abota-national-womens-leadership-summit/",
+   "category": "Women's Summit",
+   "note": "",
+   "host": "ABOTA national (American Board of Trial Advocates)",
+   "group": "trial",
+   "region": "wide",
+   "also": [],
+   "first_seen": "2027-01-01",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "stanford-593111",
+   "source": "stanford",
+   "title": "FutureLaw 2027",
+   "start": "2027-04-01T00:00",
+   "end": "2027-04-01T23:59",
+   "all_day": true,
+   "format": "in_person",
+   "city": "Stanford",
+   "venue": "@ Stanford: Paul Brest Hall",
+   "price": "",
+   "url": "https://law.stanford.edu/event/futurelaw-2027/",
+   "category": "Conferences, Programs & Centers",
+   "note": "",
+   "host": "Stanford Law School",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2027-01-01",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-785256",
+   "source": "berkeley",
+   "title": "Library Party and Scavenger Hunt",
+   "start": "2027-04-01T12:45",
+   "end": "2027-04-01T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "Berkeley Law Library",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/library-party-and-scavenger-hunt/",
+   "category": "",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2027-01-01",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "id": "berkeley-786299",
+   "source": "berkeley",
+   "title": "[CDO] Fundamentals of AI and the Practice of Law (Part 3)",
+   "start": "2027-04-01T12:50",
+   "end": "2027-04-01T14:00",
+   "all_day": false,
+   "format": "in_person",
+   "city": "Berkeley",
+   "venue": "Booth Auditorium",
+   "price": "",
+   "url": "https://www.law.berkeley.edu/event/cdo-fundamentals-of-ai-and-the-practice-of-law-part-3/",
+   "category": "Career Development Office",
+   "note": "",
+   "host": "Berkeley Law",
+   "group": "school",
+   "region": "bay",
+   "also": [],
+   "first_seen": "2027-01-01",
+   "baseline": false,
+   "changed_on": "",
+   "change": ""
   }
  ],
  "sources": [
@@ -6011,7 +6080,7 @@
    "ok": true,
    "count": 73,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "smcba",
@@ -6021,7 +6090,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "acba",
@@ -6031,7 +6100,7 @@
    "ok": true,
    "count": 17,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "cccba",
@@ -6041,7 +6110,7 @@
    "ok": true,
    "count": 11,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "marin",
@@ -6051,7 +6120,7 @@
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "sftla",
@@ -6059,9 +6128,9 @@
    "group": "trial",
    "url": "https://www.sftla.org/?pg=events&evAction=listAll",
    "ok": true,
-   "count": 18,
+   "count": 19,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "caoc",
@@ -6071,7 +6140,7 @@
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "acctla",
@@ -6081,7 +6150,7 @@
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "queensbench",
@@ -6091,7 +6160,7 @@
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "calbar",
@@ -6101,7 +6170,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "berkeley",
@@ -6109,9 +6178,9 @@
    "group": "school",
    "url": "https://www.law.berkeley.edu/events/",
    "ok": true,
-   "count": 23,
+   "count": 25,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "stanford",
@@ -6119,9 +6188,9 @@
    "group": "school",
    "url": "https://law.stanford.edu/events/",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "uclawsf",
@@ -6131,7 +6200,7 @@
    "ok": true,
    "count": 9,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "scu",
@@ -6141,7 +6210,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "cla",
@@ -6151,7 +6220,7 @@
    "ok": true,
    "count": 36,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "abtl",
@@ -6161,7 +6230,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "abtlla",
@@ -6169,9 +6238,9 @@
    "group": "trial",
    "url": "https://abtl.org/losangeles/events/",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "abtloc",
@@ -6179,9 +6248,9 @@
    "group": "trial",
    "url": "https://abtl.org/orangecounty/events/",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "abtlsd",
@@ -6191,7 +6260,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "abtlsjv",
@@ -6201,7 +6270,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "sfabota",
@@ -6211,7 +6280,7 @@
    "ok": true,
    "count": 0,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "abota",
@@ -6219,9 +6288,9 @@
    "group": "trial",
    "url": "https://www.abota.org/events/",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "ascdc",
@@ -6231,7 +6300,7 @@
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "adcnc",
@@ -6241,7 +6310,7 @@
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-31T12:36"
+   "checked": "2027-01-01T12:55"
   },
   {
    "key": "sccba",
